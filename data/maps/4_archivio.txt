@@ -1,0 +1,217 @@
+@@arc_ingresso tiles=archivio music=archivio fx=polvere light=c8bce8 dark=0.35 amb=cripta life=topo:3,carta:2,falena:2
+title Archivio — Accettazione
+---
+######################################
+######################################
+##*########2###q#####q#########3####*#
+#..........==..................=.....#
+#s..s..s...==...s..s..s..s.....=...s.#
+#..........==..................=.....#
+#...U......=====================.....#
+#...d......=====================.....#
+#..........==.........=..............#
+#..S.......==.........=.....T........#
+#..........==.........=..............#
+#i....!....==.........=...n.....N...i#
+#..........==.........=..............#
+#......B...==.........=.....!........#
+#....................................#
+######################################
+---
+S save
+2 door to=arc_corsie:1 dir=down
+3 door to=arc_teatro:1 dir=down
+U npc spr=usciere dlg=arc_usciere dir=down
+T npc spr=nessuno dlg=arc_picchetto dir=down
+N npc spr=dente dlg=arc_spaccio dir=down
+B obj spr=cartello dlg=arc_bacheca
+* prop id=ragnatela wall=1
+! prop id=libri
+
+@@arc_corsie tiles=archivio music=archivio light=b0a0e0 dark=0.74 amb=cripta life=topo:6,lucciola:4
+title Archivio — Corsie A-Z
+---
+####################################################
+#######################################2############
+##......#............#.......#.........=.......#####
+##.P....#..######....#..###..#..####...=.......#####
+##......#..#....#.......#....#..#......=.......#####
+##..#####..#.E..#..######....#..#..#########...#####
+##..#......#....#..#.........#..#..#.......#...#####
+##..#..##..###.##..#..########..#..#..Q....#...#####
+##.....##...........#...........#..#.......#...#####
+##..#..##..######...#...#########..####.####...#####
+##..#......#.....#..#...#......................#####
+##..########..S..#..#...#..A...#####...#####...#####
+##...........#...#......#......#...#...#.......#####
+##..####..........###...####.###.R.#...#.......#####
+##..#..#..####......#..........................#####
+##..#..#..#..#..C...#...########...#.....B.....#####
+##.....#.....#......#.........K#...#...........#####
+#####.##################.#######...#################
+#####.##################1###########################
+#####......#########################################
+#####..V...#########################################
+#####......#########################################
+####################################################
+---
+K chest item=liquirizia
+1 door to=arc_ingresso:2 dir=up
+2 door to=arc_scuola:1 dir=down spr=porta need=arc_codice dlg=arc_portaok lock=arc_portacodice
+P obj spr=leggio dlg=arc_targa1
+Q obj spr=leggio dlg=arc_targa2
+R obj spr=leggio dlg=arc_targa3
+A enemy id=corridoio
+B enemy id=ritardo
+C enemy id=denti
+E enemy id=denti
+V chest item=gesso
+S save
+
+@@arc_teatro tiles=casino music=archivio light=d8b0d0 dark=0.4 amb=cripta life=falena:3,topo:2
+title Archivio — Il Teatro
+---
+################################
+################################
+##%#%#%#%#%#%#%#%#%#%#%#%#####2#
+#,,,,,,,,,,,,,,,,,,,,,,,,,#..==#
+#,,,,,,,A,,,,,,,,,,B,,,,,,#..==#
+#,,,,,,,,,,,,,,,,,,,,,,,,,#..==#
+####,,,####!######!###,,,##..==#
+#............................==#
+#..c.c.c.c.c.c.c.c.c.c.c.....==#
+#............................==#
+#..c.c.c.c.c...c.c.c.c.c.....==#
+#.............E..............==#
+#..c.c.c.c.c.V.c.c.c.c.c.....==#
+#............................==#
+#..============================#
+#..============================#
+####11##########################
+---
+1 door to=arc_ingresso:3
+2 door to=arc_letto:1 dir=down
+A npc spr=nessuno dlg=arc_attore dir=down
+B enemy id=appendino
+E enemy id=appendino
+V chest item=latte
+% prop id=sipario wall=1 w=0
+! prop id=faretto wall=1
+
+@@arc_letto tiles=archivio music=archivio light=a898e0 dark=0.5 amb=cripta life=topo:3,lucciola:5
+title Archivio — Sotto il Letto Grande
+---
+##############################
+##############################
+##*########################*##
+#............................#
+#............................#
+#............................#
+#..........W.................#
+#.............D..............#
+#............................#
+#...........K.G..............#
+#............................#
+#.!......................!...#
+#............................#
+#.....E..............S.......#
+#............................#
+##############11##############
+---
+1 door to=arc_teatro:2
+W obj spr=lettone w=6 dlg=arc_lettone
+G npc spr=gregorio dlg=arc_gregorio if=!greg_firmato
+D obj spr=disegno flat=1 dlg=arc_disegno if=arc_fatto&!dis_4
+E enemy id=denti
+S save
+* prop id=ragnatela wall=1
+! prop id=candela
+// a occhi chiusi: Elio bambino che parla di dinosauri con Gregorio
+K eco spr=eco_elio dlg=arc_eco
+
+@@arc_scuola tiles=archivio music=archivio light=d0c0d8 dark=0.3 amb=cripta life=carta:4
+title Archivio — La Scuola
+---
+#############################################
+#############################################
+##w####2#####w###*####w####w###*###w####w####
+#......=....................................#
+#......=.......S............................#
+#......=.....F.............A................#
+#===========================================#
+#===========================================#
+#...........................................#
+####xx#########xx###########xx########xx#####
+####xx#########xx###########xx########xx#####
+#......#...........#...........#............#
+#.&.&..#.&.&.&.&...#.&.&.&.&...#..&.&.&.&.&.#
+#......#...........#...........#............#
+#.&.&..#.&.&.&.&...#.&.&.&.&...#..&.&.&.&.&.#
+#......#...........#...........#............#
+#.V....#.....B.....#.....M.....#......E.....#
+#......#...........#...........#............#
+#####################11######################
+---
+1 door to=arc_corsie:2 dir=up
+2 door to=arc_aula:1 dir=down spr=porta
+A enemy id=ritardo
+B enemy id=appendino
+E enemy id=corridoio
+M npc spr=milo dlg=arc_milo dir=up
+V chest item=campanella
+S save
+// (12/12) un due tre stella: a occhi chiusi viene incontro, a occhi aperti sta fermo
+F stella spr=bimbo v=50 if=!arc_fatto
+& prop id=banchino
+* prop id=bacheca wall=1
+
+@@arc_aula tiles=archivio music=silenzio light=e0c8d8 dark=0.2 amb=cripta fx=polvere life=carta:2,topo:1
+title Archivio — 4ªD
+---
+############################
+############################
+####w######L####w#####2#####
+#.....................=....#
+#..........!..........=....#
+#........========.....=....#
+#........=......=======....#
+#........=......=..........#
+#CCCCCCCCCCCCCCCCCCCCCCCCCC#
+#..&..&..=......=.&..&..&..#
+#........=......=..........#
+#..&..&..=......=.&..&..&..#
+#........=......=..........#
+#..&..&..=..S...=.&..&..&..#
+#........========..........#
+############11##############
+---
+1 door to=arc_scuola:2
+2 door to=arc_cuore:1 dir=down spr=porta need=prof_fatta lock=arc_aulachiusa
+L obj spr=lavagna wall=1 w=3 giu=12 dlg=arc_lavagna
+C trig dlg=arc_boss if=!prof_fatta
+S save
+& prop id=banchino
+! prop id=cattedra w=3
+
+@@arc_cuore tiles=nucleo music=archivio light=c8b8ff fx=stelle sky=stelle amb=macchine life=lucciola:8
+title Archivio — In fondo
+---
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~...K....~~~~~~~
+~~~~~.===========.~~~~
+~~~~.=...........=.~~~
+~~~~.=...........=.~~~
+~~~~.=...........=.~~~
+~~~~.=...........=.~~~
+~~~~~.=====.=====.~~~~
+~~~~~~~~..=.=..~~~~~~~
+~~~~~~~~~.=.=.~~~~~~~~
+~~~~~~~~~S=.=.~~~~~~~~
+~~~~~~~~~.=.=.~~~~~~~~
+~~~~~~~~####1###~~~~~~
+---
+1 door to=arc_aula:2
+K obj spr=pendolo dlg=arc_cardine
+S save

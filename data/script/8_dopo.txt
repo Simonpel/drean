@@ -1,0 +1,395 @@
+// ===================================================================== DOPO
+// Dopo i titoli di coda si resta nella città vera (flag dopo). finale 1 = IL BUIO, 2 = LA PORTA.
+
+:: dopo
+set dopo
+if bruna_sveglia | set bada
+eye close 0
+load rea_citta:S
+heal full
+eye open 1.6
+if finale==1 | - Il freddo entra dalle scarpe. Qualcuno ha acceso il fuoco in un bidone e ci si scaldano le mani a turno, senza parlare.
+if finale==2 | - Il freddo entra dalle scarpe. Dalla porta della Torre esce gente, piano. Qualcun altro ci rientra.
+autosave
+end
+
+:: dopo_su
+eye close 1.0
+risveglio rea_nucleo:S
+heal full
+--
+- Ho la schiena rotta. La culla accanto respira.
+--
+- Mi tiro su. Mi gira la testa per un po', come quando ci si alza troppo in fretta da un prato.
+~~
+- La plastica è fredda. Di là era tiepido.
+- Mi metto le scarpe. Di là non le avevo.
+==
+autosave
+end
+
+// ------------------------------------------------------------- la Torre, sotto
+:: rea_letto_d
+--
+- La mia cuccetta. Qualcuno ci ha dormito, stanotte: c'è una coperta che non è mia, piegata bene.
+--
+- Sulla targhetta, sopra IVOLENTI, hanno incollato un pezzo di nastro. Sul nastro, a penna: IVO.
+~~
+- La plastica ha ancora la mia forma. Ci sto stretto, adesso.
+- Non mi ci sdraio. Mi siedo sul bordo, un momento.
+==
+end
+:: rea_cartello_d
+if finale==2 -> rea_cartello_d2
+- Il cartello c'è ancora. I numeri li hanno grattati via con una chiave. Sotto, a gesso: «Qui si dorme a turno. Svegliare chi russa».
+end
+:: rea_cartello_d2
+- Sotto il numero delle cuccette qualcuno ha cominciato a fare delle stanghette, a gruppi di cinque. Arrivano in fondo al cartello e continuano sul muro.
+end
+:: rea_macchina_b
+- Lo schermo è spento. Ci vedo la mia faccia, con la barba.
+end
+:: rea_macchina_p
+- Un occhio, aperto a metà. Sotto, il nome di un file: ANDREA_N_0. Il cursore lampeggia.
+end
+:: rea_culla_buio
+--
+- La culla è vuota. Le lenzuola sono tirate indietro come fa chi si alza da solo.
+--
+- Il secondo Velo non c'è più. Sul comodino è rimasto il cartellino del prezzo.
+--
+- Il materasso ha ancora la forma, piccola. Ci metto la mano. È fredda da un pezzo.
+~~
+- I cavi pendono staccati. Uno dondola ancora un poco.
+- Il bicchiere sul comodino è vuoto. Qualcuno l'ha bevuto.
+==
+end
+:: rea_culla_porta
+- Andrea dorme. Respira piano, regolare. Il secondo Velo è sul comodino, col cartellino.
+?
+> Metterlo. -> rea_culla_d2
+> Non ancora. -> rea_culla0
+:: rea_culla_d2
+- Dieci, nove, otto. Stavolta arrivo a tre.
+eye close 1.4
+sogno nuc_mare:1 nucleo||
+heal full
+autosave
+end
+
+// ------------------------------------------------------------- la città
+:: rea_vecchia_d
+--
+vecchia: Sei ancora vivo. Bene. Adesso intorno ai bidoni siamo in tanti. Non ci si conta più.
+--
+if guido_detto | vecchia: A Guido ho fatto mettere una croce. Di legno, che il marmo l'hanno preso per le case. Ci ho scritto: ha smesso di tossire.
+if !guido_detto | vecchia: Mio marito l'ho seppellito d'inverno, sotto la neve. Prima di morire voleva dirmi una cosa e io gli ho detto di stare zitto. Non so cosa fosse.
+--
+if finale==2 | vecchia: Mi hanno chiesto se scendo anch'io. Per vedere cosa, ho detto, per vedere lui? Mi hanno detto che non si sa. Allora no.
+if finale==1 | vecchia: Adesso di notte dormono tutti, e russano. Io sto sveglia a sentirli. Mi sembra di essere ricca.
+~~
+vecchia: Copriti.
+vecchia: Siediti un po', va'. Il gradino è di tutti, adesso.
+==
+end
+:: rea_uomo_d
+--
+uomo: Ho trovato il sale! Al terzo piano, in una credenza. Adesso al terzo ci abita una famiglia. Il bavaglino l'ha messo il loro piccolo.
+--
+uomo: Il condominio adesso me lo pagano in quaranta. In patate, più che altro.
+--
+if finale==2 | uomo: Il secondo piano la sera si svuota e la mattina si riempie. Scendono a dormire laggiù e salgono a fare colazione. Mi sembra di avere un albergo.
+if finale==1 | uomo: Di notte il palazzo fa rumore. Uno che si gira nel letto, uno che tossisce. Trent'anni che non lo sentivo.
+~~
+uomo: Buonasera a lei.
+uomo: Le serve del sale? Adesso ce l'ho.
+==
+end
+:: rea_banchetto_d
+--
+mercante: Mele. Adesso c'è più verme che mela. Gli alberi sono stati trent'anni senza nessuno, li deve capire.
+--
+mercante: Ho messo un cartello: una a testa. Lo leggono e ne prendono due. Va bene, lo so che hanno fame.
+--
+if finale==1 | mercante: Stamattina una bambina me ne ha presa una senza pagare. Capelli rossi, scalza nella neve. Rideva. L'ho lasciata andare, cosa dovevo fare.
+if finale==2 | mercante: La domenica ne porto una cassetta giù. Laggiù non servono. C'è una bambina che me le chiede lo stesso, e poi le guarda e basta.
+~~
+mercante: Col verme?
+mercante: Prenda, prenda.
+==
+shop veglia
+end
+:: rea_ada_d
+--
+donna: Faccio i vetri. I palazzi alti non li vuole più nessuno, però i vetri bassi sì.
+--
+donna: Mia madre si è svegliata, mi hanno detto. A Mareferma. Non so dov'è. Se vuole, sa dove sto.
+ivo: Sa dove sta?
+donna: No. Però dovrebbe.
+~~
+donna: Si sposti, che gocciola.
+donna: Ho ancora mezza vetrina.
+==
+end
+:: rea_ada_d2
+--
+donna: Gliel'ha detto lei di venire? Le ho detto di stare seduta. Non sta seduta.
+--
+donna: Fa il caffè troppo forte. Lo bevo, poi quando non guarda lo butto. Poi lo rifà.
+--
+if finale==2 | donna: Il venerdì va giù al faro. Torna contenta e con la sabbia nelle scarpe, che non c'è.
+if finale==1 | donna: Di notte mi fa i segnali dal letto, con l'accendino. Siamo nella stessa stanza.
+~~
+donna: Mi tenga il secchio, già che c'è.
+donna: Lato est, quarantesimo. No, non più. Le viene da dirlo, a lei.
+==
+end
+:: rea_bruna_d
+if !bada -> rea_bruna_ada
+--
+bruna: Giovanotto! Venga a tenermi la scala, che mia figlia dice che sono vecchia.
+--
+bruna: Il caffè lo faccio io e lei lo butta. Dice che lo faccio troppo forte. Lo faccio come l'ha sempre bevuto lei.
+--
+bruna: Il mare vero l'ha visto? Mi hanno detto che è a tre giorni di cammino. Almeno si muove?
+ivo: Si muove.
+bruna: Meno male.
+--
+if finale==2 | bruna: Ogni tanto scendo a vedere il faro. Lo tengo acceso, anche se non serve più a nessuno. Serve a me.
+if finale==1 | bruna: Il faro non c'è più. Va bene così. Adesso se faccio corto, lungo, corto, lei è nella stanza accanto e mi dice: smettila, mamma.
+~~
+bruna: Si copra bene.
+bruna: Lei è uno che risponde, ai segnali? Non si sa mai.
+==
+end
+:: rea_bruna_ada
+set bada
+bruna: Ce l'ha una pila? No, eh. Lo chiedo a tutti.
+ivo: Signora Salis. Quella là in fondo, coi secchi.
+- Si gira. Guarda per un pezzo.
+bruna: È più bassa.
+bruna: No. Sono io che mi sono abbassata.
+- Va verso di lei piano, poi più svelta. Non sento cosa si dicono. A un certo punto Ada le dà il secchio da tenere.
+level 1
+end
+:: rea_olmo_d
+--
+if olmo_sveglio | olmo: Ah, lei. Ho bruciato le patate, stamattina. Non c'è più nessuno a cui dare la colpa.
+if !olmo_sveglio | olmo: Ah, lei. Ho apparecchiato per due anche stamattina. Poi ho mangiato tutti e due i piatti, per non buttare.
+--
+olmo: Le gambe non ne vogliono sapere. Undici anni seduto. Il medico dice di camminare. Quale medico, poi: una signora che faceva l'infermiera.
+--
+if finale==1 | olmo: Di notte non sogno niente. Chiudo gli occhi e poi è giorno. Mi pare di aver perso il resto del film.
+if finale==2 | olmo: Quelli che tornano giù mi chiedono se vengo. Ci ho pensato. Poi ho pensato che laggiù l'arrosto non brucia.
+--
+olmo: Mi hanno detto che oggi è martedì. Me lo sono scritto sulla mano, guardi.
+~~
+olmo: Freddo, eh.
+olmo: Si copra, che lei è magro.
+olmo: Se passa da casa, l'arrosto c'è. Bruciato, ma c'è.
+==
+end
+:: rea_dario_d
+--
+dario: Ivo! Guarda chi c'è. Lo vedi? Gli sta piccolo il maglione. Gli sta piccolissimo.
+--
+if giallo_detto | dario: Quaranta metri. Li ho fatti contando, come l'appello. Al trentuno mi sono seduto per terra e lui mi fa: dai, maestro.
+if !giallo_detto | dario: Sei settimane l'ho cercato. Poi uno mi dice: c'è un muro, giù al livello quattro, tutto pieno di occhi. Li ho riconosciuti subito, gli occhi.
+--
+dario: Gli ho chiesto se si ricorda la mamma. Ha detto di sì, ma l'ha descritta come la maestra di disegno. Non gliel'ho detto.
+--
+if finale==1 | dario: Dorme con la luce accesa. Prima non lo faceva. Dice che se chiude gli occhi non c'è più niente, e non gli piace.
+if finale==2 | dario: Il sabato vuole tornare giù, a finire un quaderno. Io lo accompagno. Poi alle sei lo vado a riprendere.
+~~
+dario: Non lo perdo di vista, scusa se non ti guardo.
+dario: Milo, la sciarpa.
+dario: Faccio di nuovo il maestro, sai? Sette alunni. Quattro sono grandi.
+==
+end
+:: rea_milo_d
+--
+milo: Tu sei quello che non era il supplente.
+--
+milo: Il quaderno l'ho finito. Adesso faccio le facce. Il naso è difficile.
+--
+milo: Papà piange quando ride. Lo fa anche a scuola, e gli altri ridono.
+--
+if finale==2 | milo: Sabato torno giù. Laggiù la matita non si consuma.
+if finale==1 | milo: Quando chiudo gli occhi non vedo più niente. Prima vedevo tutti gli occhi che avevo fatto.
+~~
+milo: Stai fermo che ti faccio.
+milo: Hai le orecchie storte. Non è colpa tua.
+==
+end
+:: rea_zeno_d
+--
+if zeno_amico | zeno: Socio! Le serve qualcosa? Una tenda, una pentola. Io presto, e lei poi mi tiene il banco un'ora.
+if !zeno_amico | zeno: Ah. Lei. Se le ricorda, le fascette? Io sì, ho ancora i segni.
+if !zeno_amico | ivo: Mi dispiace.
+if !zeno_amico | zeno: Ma va. Il suo lavoro era quello. Il mio era fregare la gente. Siamo pari.
+--
+if registro_bruciato | zeno: Livio l'ho trovato. Dormitorio undici, fila quarantadue. Si è svegliato e mi ha chiesto: ho fatto il palo? Gli ho detto di sì, benissimo.
+if !registro_bruciato | zeno: Io ho un fratello. Livio. Non so dov'è. Ho cominciato dal Dormitorio uno. Sono al sei.
+--
+zeno: Qui le ore non le vende nessuno. Ci sono e basta, e finiscono. Una fregatura, se ci pensa.
+--
+if finale==2 | zeno: Il giovedì torno giù a giocare. Senza soldi, a fagioli. È uguale.
+if finale==1 | zeno: Ho provato a sognare di vincere. Niente. Ci si sdraia e poi è mattina.
+~~
+zeno: Attento al portafoglio. Scherzo, non ce l'ha nessuno.
+zeno: Socio.
+==
+end
+:: rea_tullia_d
+--
+tullia: Lenti. Hai le mani libere? Bene. Quella cassa va al forno, quell'altra al Dormitorio tre.
+--
+tullia: Non ringraziarmi per il Bianco. Mi sono svegliata con la testa rasata e un ago nel braccio. Sto ancora decidendo con chi prendermela.
+--
+if finale==2 | tullia: Quelli che scendono la sera li conto io, all'ingresso. La mattina li riconto. Se ne manca uno vado a prenderlo.
+if finale==1 | tullia: Siamo in troppi e il pane è poco. Ogni mattina c'è uno che dice che si stava meglio prima. Gli do una cassa da portare e gli passa.
+--
+tullia: Nives mi ha fatto vedere il manico della scopa. Le tacche, una al giorno. Abbiamo litigato su quante erano. Aveva ragione lei.
+~~
+tullia: Muoviti, che si gela.
+tullia: Non metterti davanti alla porta. Mi serve vederla.
+==
+end
+:: rea_fermo_d
+--
+fermo: Lenti.
+- Aspetta. Aspetto anch'io. Passa un bel pezzo.
+fermo: La cravatta. No. Niente, lasci stare.
+--
+fermo: Mia moglie dice che ho russato tutta la notte. Io dico che non ho chiuso occhio. Abbiamo ragione tutti e due.
+--
+fermo: Il Velo gliel'ho sfilato io. Piano, prima da un lato, come diceva la signora con la scopa. Ha aperto gli occhi e mi ha detto: hai messo su pancia.
+--
+if finale==2 | fermo: Lei ogni tanto vuole tornare giù, a vedere il mare di quella del faro. La accompagno fino alla porta. Dentro no.
+if finale==1 | fermo: Al mare ci siamo andati, quello vero. È grigio. Ha piovuto tutto il tempo. Ha detto che era meglio così.
+~~
+fermo: Ci sto pensando.
+fermo: Ci vada piano, Lenti.
+==
+end
+:: rea_nives_d
+--
+if nives_sveglia | nives: Alza i piedi. Scherzo. Qui non c'è niente da spazzare, è tutto da buttare.
+if !nives_sveglia | nives: Tu. Ti ho dato uno scappellotto, l'altra volta. Te lo meritavi? Non mi ricordo perché.
+--
+if _be | nives: Elio sta al forno. Fa il pane di notte. Dice che di notte è abituato a stare sveglio, per via di uno sotto il letto.
+if !_be | nives: Ho un nipote, Elio. Lo chiedo a tutti i ragazzi alti. Uno mi ha detto di sì per farmi contenta.
+--
+nives: La bambina della sette. Se n'è andata?
+if finale==1 | ivo: Non lo so.
+if finale==1 | nives: Allora sì. Quelli come te dicono non lo so quando è sì.
+if finale==2 | ivo: È sempre lì.
+if finale==2 | nives: Le porto lo straccio, allora. Le dico: lì ce n'è ancora. Così ride.
+--
+nives: Il manico con le tacche l'ho messo nel fuoco. Faceva un fumo verde. Ho smesso di contare.
+~~
+nives: Hai mangiato?
+nives: Tirati su con la schiena.
+nives: Vai, vai, che mi stai sui piedi.
+==
+end
+:: rea_sveglio_d
+--
+dormiente: Scusi. Che anno è?
+- Glielo dico. Ci pensa un momento.
+dormiente: Ah. Va be'. Pensavo peggio.
+--
+dormiente: Mi fanno male i piedi. Non li usavo da undici anni. Mi hanno detto di camminare un po' ogni giorno. Sto camminando adesso. Da qui a lì.
+--
+if finale==2 | dormiente: Stasera torno giù. Ho lasciato una partita a carte a metà, con uno di Mareferma. Stavo vincendo.
+if finale==1 | dormiente: Stanotte ho chiuso gli occhi ed era buio. Buio e basta. Mi è piaciuto tanto, non me lo ricordavo.
+~~
+dormiente: Da qui a lì.
+dormiente: Che anno ha detto?
+==
+end
+
+// ------------------------------------------------------------- l'attico
+:: rea_ricca_d
+--
+if finale==1 | ricca: Hanno portato via le poltrone, per bruciarle. Io ho tenuto lo sgabello del pianoforte. Il pianoforte l'avevano già bruciato.
+if finale==2&norden_vivo | ricca: Augusto dorme di là, nella stanza della bambina. Ogni tanto apro la porta e lo guardo. Non russa più. Sorride, che è peggio.
+if finale==2&!norden_vivo | ricca: La poltrona di Augusto l'ho fatta portare via. Non la guardavo mai, però era lì.
+--
+ricca: Ho dato le mie scarpe a una ragazza. Erano di un numero più grandi. Mi ha detto grazie in un modo che mi ha offesa.
+--
+ricca: Mio marito ha smesso col tennis. Ha detto che non ha più centoquarant'anni. Ne ha settantotto. Gli è piaciuto, credo.
+~~
+ricca: Vada. Io guardo la neve.
+ricca: Il camino funziona, sa? L'ho scoperto adesso.
+==
+end
+
+// ------------------------------------------------------------- da Andrea (solo LA PORTA)
+:: nuc_andrea_d
+--
+andrea: Sei tornato. Avevi detto domani sera ed è domani sera.
+ivo: Te l'avevo detto.
+andrea: Lo dicono tutti. Tu però sei venuto.
+andrea: Se vuoi tornare di là c'è la sveglia. Papà l'ha messa per i grandi.
+--
+andrea: Oggi è venuta una signora a chiedermi il mare che si muove. Gliel'ho fatto. Ha detto che era troppo bagnato.
+--
+if norden_vivo | andrea: Papà viene il martedì. Appena arriva si addormenta. Allora lo guardo io.
+if !norden_vivo | andrea: Papà non viene. Lo so perché. Me l'ha detto uno coi baffi, piano, credendo che non sentivo.
+--
+andrea: Com'è, di là? Fa freddo?
+ivo: Abbastanza.
+andrea: E la gente si sveglia da sola? Senza niente?
+ivo: Con la sveglia.
+andrea: Che brutto. Io li sveglio con la musica.
+--
+andrea: Ho provato a fare la neve. Viene calda. Non so come si fa fredda.
+~~
+andrea: Domani sera?
+andrea: Portami una cosa vera. Una qualunque.
+andrea: Se ti addormenti di là ti vedo arrivare.
+==
+end
+:: nuc_greg_d
+--
+gregorio: Ivo! Ho una lista! Guarda: un quarto d'ora a testa. Quello coi baffi ha prenotato due turni.
+--
+gregorio: Uno mi ha chiesto di fargli paura, così si sveglia prima. Ci si sveglia anche così, sai? L'ho imparato.
+--
+gregorio: La valigia l'ho disfatta. Dentro c'era solo la tazza. Però era bello averla pronta.
+~~
+gregorio: Grr. Così va bene?
+gregorio: Il prossimo è alle nove. Dalle nove alle nove e un quarto.
+==
+end
+:: nuc_pim_d
+--
+pim: È ancora acceso! Ivo, lo vedi? È ancora acceso.
+--
+pim: Di là, dove stai tu, c'è un soffitto? Ogni tanto ci vengo a fare il riflesso. Tu fai finta che è una lampada.
+--
+pim: Ho un letto! Me l'ha fatto Andrea. È piccolo e io non dormo, però è mio.
+~~
+pim: Ti faccio luce fino alla sveglia.
+pim: Corto, lungo, corto.
+==
+end
+:: nuc_quiete_d
+--
+quiete: Lenti. A che ora la sveglio?
+ivo: Non lo so. Presto.
+quiete: Presto. Lo scrivo così. Qualcuno lo capirà.
+--
+quiete: Prima facevo dormire la gente. Adesso la sveglio. È lo stesso lavoro, girato al contrario.
+--
+quiete: Nel mio ufficio c'era un cassetto che non si apriva. Dentro c'erano dei fogli scritti di notte, si vedeva dalla calligrafia. In fondo a ognuno c'era scritto: scusa il disordine.
+--
+quiete: Le posso chiedere una cosa? Com'è svegliarsi?
+ivo: Fa freddo.
+quiete: Me lo segno.
+~~
+quiete: Presto, ho scritto.
+quiete: Con comodo, Lenti.
+==
+end

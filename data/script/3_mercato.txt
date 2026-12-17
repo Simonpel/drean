@@ -1,0 +1,698 @@
+:: mer_dazio
+--
+guardia: Dazio.
+~~
+guardia: Prima si paga, poi si passa.
+guardia: Venga qui, che di lì non può.
+guardia: Dazio. Qui paga anche chi sbaglia strada.
+==
+end
+:: mer_guardia
+if mer_pagato -> mer_guardia2
+guardia: Dieci ore.
+ivo: Per entrare?
+guardia: Per entrare.
+?
+> [ore>=10] Pagare. -> mer_paga
+> Mostrare il tesserino. -> mer_tess
+> [ore<10] Frugarsi le tasche. -> mer_povero
+:: mer_paga
+ore -10
+set mer_pagato
+guardia: Avanti. Non si fermi in mezzo.
+end
+:: mer_tess
+guardia: Ah. Prego, prego. Non sapevo.
+set mer_pagato
+sospetto 2
+end
+:: mer_povero
+guardia: Quante ne ha?
+guardia: Madonna. Passi, passi.
+set mer_pagato
+end
+:: mer_guardia2
+if registro_bruciato -> mer_guardia3
+--
+guardia: Circolare.
+--
+guardia: Lei è di quelli di sopra? Com'è la pioggia?
+ivo: Bagnata, più o meno.
+guardia: Beato lei.
+--
+guardia: Devo ancora pagare il mio, di ingresso. Son qua da sette anni. Faccio entrare gli altri a scalare.
+~~
+guardia: Circolare, per favore.
+guardia: Non stia in mezzo.
+guardia: Mi mancano quattromila ingressi.
+==
+end
+:: mer_merc1
+if registro_bruciato -> mer_merc1b
+--
+mercante: Mezz'ore! Quarti d'ora! Signore, un quarto d'ora di lunedì mattina, non lo vuole nessuno, glielo regalo quasi!
+--
+mercante: Guardi che un lunedì mattina ben tenuto fa la sua figura. Questo è di un tranviere. C'è dentro ancora il freddo.
+--
+mercante: Il pezzo più caro che ho avuto? Undici secondi. Una signora che sentiva la chiave nella porta. Non le dico chi era che rientrava, perché non lo so. Ma undici secondi, capisce.
+~~
+mercante: Quarti d'ora!
+mercante: Torni, che magari arriva roba.
+mercante: Il lunedì glielo metto da parte.
+==
+end
+:: mer_donna
+if registro_bruciato -> mer_donna_b
+--
+donna: Con quarantamila si torna su per un weekend. Ne ho dodici. Non dodicimila, eh. Dodici.
+--
+donna: Ne avevo tredici. Una l'ho spesa per sentire il telefono che squillava. Non ho risposto, costava di più.
+--
+donna: Il trucco è non contarle. Io le conto.
+~~
+donna: Dodici.
+donna: Sto mettendo via.
+donna: Un weekend intero, pensi.
+==
+end
+:: mer_vecchia
+if registro_bruciato -> mer_vecchia_b
+--
+vecchia: Ho venduto il matrimonio. Quattro ore, m'hanno dato. Sono andata su, mi sono messa su una panchina. C'era uno che mi salutava dall'altra parte della strada.
+vecchia: Chissà chi era.
+--
+vecchia: Aveva un cappello in mano. Se lo toglieva e se lo metteva. Poi è venuto, mi ha chiesto se mi sentivo bene e mi ha chiamata per nome.
+--
+vecchia: Gli ho detto: lei è molto gentile. Si è messo a piangere. Mi è dispiaciuto, un signore così.
+~~
+vecchia: Bella panchina, comunque.
+vecchia: Se lo vede, quello del cappello, lo saluti.
+vecchia: Quattro ore passano.
+==
+end
+:: mer_bimbo
+if registro_bruciato -> mer_bimbo3
+--
+bimbo: Vendo sbadigli. Un'ora l'uno.
+--
+bimbo: Li tengo in tasca col bottone. Se no scappano a qualcuno.
+--
+bimbo: Li prendo la sera dove fanno la fila. Alla gente gli vengono e li lasciano lì.
+--
+bimbo: Ne ho uno di una mamma che ha appena messo a letto. Costa uguale, io i prezzi non li so fare.
+~~
+bimbo: Sbadigli!
+bimbo: Ne vuoi un altro?
+bimbo: Un'ora. Sconti non ne faccio.
+==
+?
+> [ore>=1] Comprarne uno. -> mer_sbad
+> No. -> mer_sbad0
+:: mer_sbad
+ore -1
+heal 10
+~~
+- Mi viene dalla pancia. Mi lacrimano gli occhi.
+- Arriva piano. A metà mi viene in mente una poltrona.
+- Uno corto, da autobus.
+- Uno lungo. Mi schiocca la mascella.
+- Comincio io e lo finisce il bambino.
+==
+end
+:: mer_sbad0
+~~
+bimbo: Tirchio.
+bimbo: Poi però quando ti viene non venire da me.
+bimbo: Tirchissimo.
+bimbo: Fa niente. Anch'io non compro mai.
+==
+end
+:: mer_bottega
+if registro_bruciato -> mer_bottega2
+--
+mercante: Guardi pure. Roba d'altri, ma pulita.
+--
+mercante: Il martelletto era di un giudice. Non ha mai condannato nessuno: batteva solo per sentire il rumore.
+--
+mercante: Io non sogno. Vendo. Di notte metto il telo e aspetto che sia giorno. Qui non si vede la differenza, ma il telo lo metto.
+~~
+mercante: Tocchi, tocchi.
+mercante: Prezzi onesti, quasi.
+mercante: Di nuovo lei!
+==
+shop mercato
+end
+:: mer_uomo
+if mer_fatto -> mer_uomo2
+--
+uomo: Scusi sono in ritardo. Scusi. Sono in ritardo.
+--
+uomo: Se mi fermo scatta la mora. Cammini con me se vuole, ma non mi faccia rallentare.
+--
+uomo: Dove vado? Al banco in fondo. A prendere l'ora che mi serve per tornare al banco qui.
+~~
+uomo: Permesso, permesso.
+uomo: Non ora.
+uomo: Scusi.
+==
+end
+:: mer_uomo2
+--
+uomo: Si è spento il tabellone. Cosa si fa quando si spegne?
+ivo: Non lo so.
+uomo: Mi siedo un attimo, allora.
+--
+uomo: Ho le scarpe consumate solo in punta. Non l'avevo mai visto.
+~~
+uomo: Sto seduto. Sto proprio seduto.
+uomo: Si sta bene, per terra.
+==
+end
+:: mer_contabile
+if registro_bruciato -> mer_contabile2
+--
+impiegato: Lotto? Non lo conosco. E poi non sta qui, sta dietro. In alto a destra, la porta senza numero. Io comunque non lo conosco.
+--
+impiegato: Vuole sapere dove vanno, le ore? Non sparisce niente. Per ogni ora che versano qui, uno su ne vive una in più. C'è uno che ha centoquarant'anni e gioca a tennis.
+--
+impiegato: Io il conto lo so fare. Undici miliardi che danno e quattrocento che prendono. Mi viene un numero così lungo che finisce nel margine.
+--
+impiegato: Non si offenda, ma lei è uno dei pochi che non trovo né di qua né di là. Il suo nome mi sta in una colonna da solo.
+~~
+impiegato: Non mi distragga, che perdo il segno.
+impiegato: Il margine è pieno.
+impiegato: Una colonna da solo, giuro.
+==
+end
+:: mer_casinochiuso
+if _palp | - LA PALPEBRA. Si prega di chiudere un occhio.
+if !_palp | - LA PALPEBRA. Si entra solo con l'invito.
+set _palp
+if zeno_visto | - Lotto ha parlato dei Pegni.
+end
+:: mer_quadro
+if _mq -> mer_quadro2
+- Una festa di compleanno. Il cartellino dice tre ore.
+set _mq
+refresh
+end
+:: mer_quadro2
+- Le sedie sono vuote. Il cartellino dice omaggio.
+set _mq 0
+refresh
+end
+
+:: mer_zeno
+if zeno_visto -> mer_zeno_rip
+set zeno_visto
+zeno: Alt. DREAN, creditori o clienti?
+ivo: DREAN.
+zeno: Ah, ma che piacere. Lotto Zeno. Lotto come il gioco, sì, solo che io ogni tanto esco. Si sieda sulle casse, quelle a sinistra che le altre ticchettano.
+ivo: Stampa ore false.
+zeno: Le stampo benissimo, le ha viste? Ne ho data una a una vecchietta che voleva rivedere il cortile di casa sua. Un'ora. È tornata giù che c'aveva il fango sulle scarpe. Adesso lei mi dica chi ho derubato.
+ivo: Devo riportare il registro.
+zeno: Quello grosso? Anch'io lo vorrei. È nel caveau, sotto La Palpebra. Io so come si apre, lei ha la faccia giusta per entrare: pare uno che perde con educazione.
+zeno: Le serve l'invito. Lo fa la Usura, ai Pegni. Occhio che non vuole soldi.
+ivo: Cosa vuole?
+zeno: A me ha preso una cosa, ma se gliela dicessi vorrebbe dire che ce l'ho ancora.
+end
+:: mer_zeno_rip
+--
+zeno: I Pegni, in fondo alla via, la porta dove nessuno fa la fila. Ci vediamo dentro: io passo da dietro, che davanti c'è un signore a cui devo dei soldi da un'ora e mezza.
+--
+zeno: Cosa ci ho lasciato io, ai Pegni? Ma se gliel'ho detto: non lo so. So che quando mi lavo le mani mi viene da guardare se qualcuno ha finito prima di me.
+--
+zeno: Secondo me era un fratello. Ma tiro a indovinare.
+~~
+zeno: Vada, socio.
+zeno: Sulle casse a sinistra, mi raccomando.
+zeno: Io non sono qui.
+==
+end
+:: mer_usura
+if ha_invito -> mer_usura2
+if !zeno_visto -> mer_usura0
+if _mu -> mer_usura1
+set _mu
+usura: Buonasera. Si avvicini, che ci vedo poco.
+ivo: Mi serve un invito per La Palpebra.
+usura: Certo. Cosa mi dà in cambio?
+ivo: Quanto vuole?
+usura: No, no. Quello lo tenga. Mi dica una cosa che le piace ricordare.
+-> mer_usura_sc
+:: mer_pegno_no
+~~
+usura: Come crede. Sono aperta.
+usura: Non c'è fretta. Di solito tornano.
+usura: Faccia, faccia con calma.
+==
+end
+:: mer_pegno_a
+set pegno 1
+- Mi mette due dita sulla tempia, sono fredde. C'è la finestra della cucina, e lei che
+wait 0.8
+- Cosa?
+-> mer_pegnofine
+:: mer_pegno_b
+set pegno 2
+- Mi mette due dita sulla tempia, sono fredde. Qualcuno mi tiene in braccio e dall'alto viene giù
+wait 0.8
+- Cosa?
+-> mer_pegnofine
+:: mer_pegno_c
+set pegno 3
+usura: Questa scotta. È sicuro?
+ivo: Sì.
+- Mi mette due dita sulla tempia. Un corridoio, una fila di letti bassi. Una mano piccola, e io che
+wait 0.8
+- Cosa?
+brace: No. Non l'hai fatto.
+- Mi giro. Non c'è nessuno.
+sospetto -8
+-> mer_pegnofine
+:: mer_pegnofine
+sfx stacca
+usura: Ecco fatto. Il suo invito, e il resto.
+ore 25
+set ha_invito
+set zeno_casino
+end
+:: mer_usura2
+if mer_fatto -> mer_usura3
+--
+usura: Non faccio resi.
+--
+usura: Non mi guardi male. Quando la gente entra qui ha già deciso, io tengo solo aperto.
+--
+usura: Il mio? Certo che ho venduto il mio. Per primo. Se no come si fa a dare un prezzo agli altri.
+~~
+usura: Buonasera.
+usura: Sta al caldo, stia tranquillo.
+usura: Non faccio resi, ho detto.
+==
+end
+:: mer_usura3
+if pegno_reso -> mer_usura4
+if !registro_bruciato -> mer_usura5
+usura: M'hanno bruciato i contratti. Tutti. Trent'anni di lavoro.
+- Non sembra arrabbiata. Tira giù un barattolo dallo scaffale in alto e lo spinge sul banco.
+usura: Se lo riprenda. A me non dice niente.
+sfx sveglio
+if pegno==1 | - «Ivo! È pronto, quante volte te lo devo dire!»
+if pegno==2 | - Neve. Mio padre mi solleva e io tiro fuori la lingua.
+if pegno==3 | - Una bambina, nel dormitorio dei piccoli. Piangeva col Velo su. Ho cercato la casella sul modulo. Non c'era la casella.
+wait 0.6
+set pegno_reso
+level 1
+end
+:: mer_usura4
+--
+usura: Chiudo. Buonasera.
+--
+usura: Ho aperto anche il mio barattolo. C'era una spiaggia e basta. Tanta fatica per una spiaggia.
+~~
+usura: Buonasera.
+usura: Però era una bella spiaggia.
+==
+end
+:: mer_ricca
+if registro_bruciato -> mer_ricca2
+--
+ricca: Lei non è di qui. Nemmeno io. Vengo il giovedì, mi faccio perdere due o trecento ore e torno su per cena.
+ivo: Su dove?
+ricca: Su, caro. A casa.
+--
+ricca: Siamo rimasti in pochi. La sera si fa il gioco di accendere tutte le luci del palazzo, a turno. Così sembra.
+--
+ricca: Augusto non viene mai. Augusto non dorme, figurarsi se gioca. Trent'anni che ha gli occhi rossi e nessuno gli chiede perché.
+--
+ricca: Io una volta gliel'ho chiesto. Mi ha detto: se chiudo gli occhi la vedo. Ho pensato che parlasse di una donna.
+~~
+ricca: Punti su di me, caro, che perdo volentieri.
+ricca: È giovedì?
+ricca: Non ci siamo mai visti, d'accordo?
+==
+end
+:: mer_croupier
+if mg_vinto -> mer_croupier3
+--
+mercante: Tre occhi, uno è sveglio. Cinque ore, ne paga quindici.
+--
+mercante: Uno è sveglio, gli altri due fanno finta. Si può fare finta molto bene.
+--
+mercante: C'è un signore che punta da undici anni sempre sullo stesso. Dice che prima o poi si sveglia.
+~~
+mercante: Tre occhi, cinque ore.
+mercante: Dove lo mette, il dito?
+mercante: Si gioca?
+==
+?
+> [ore>=5] Giocare. -> mer_gioca
+> No. -> mer_nogioco
+:: mer_nogioco
+~~
+mercante: Avanti un altro.
+mercante: Guardi pure. Guardare non costa, per ora.
+mercante: Fa bene.
+==
+end
+:: mer_gioca
+ore -5
+gioco palpebra
+if _mg==1 -> mer_vince
+-> mer_perde
+:: mer_vince
+ore 15
+mercante: Ah. Aspetti che chiamo qualcuno.
+set mg_vinto
+end
+:: mer_croupier3
+--
+mercante: Per lei è chiuso.
+--
+mercante: Non insista. Mi hanno fatto il verbale.
+~~
+mercante: Chiuso.
+mercante: Guardi gli altri, se vuole.
+==
+end
+:: mer_caveau
+- Una porta blindata, con tre rotelle di numeri.
+end
+:: mer_zeno2
+if mer_fatto -> mer_zeno3
+if ha_combinazione -> mer_zeno2b
+zeno: Socio. Non mi guardi, faccia finta di perdere.
+ivo: Sto perdendo.
+zeno: Bravissimo. La porta in fondo: quattro, uno, sette.
+ivo: Quattro e diciassette.
+zeno: Mah, se la vuole leggere così. Perché, le dice qualcosa?
+ivo: No.
+set ha_combinazione
+nota Caveau: 4 1 7
+zeno: Vada prima lei. Io le guardo le spalle. Da qui.
+end
+:: mer_zeno2b
+--
+zeno: In fondo, la porta blindata con le rotelle. Io sto qui e perdo con calma, che se vinco mi guardano, e se mi guardano mi riconoscono.
+--
+zeno: Non c'è un orologio in tutta la sala, l'ha notato? Vendono ore e non c'è un orologio.
+~~
+zeno: Vada, vada.
+zeno: Sto controllando le uscite. Ce n'è una. L'ho controllata.
+==
+end
+:: mer_zeno3
+if zeno_scelto -> mer_zeno4
+- Tiene il registro con tutte e due le braccia, come si tiene un bambino grosso.
+zeno: Lo apra. Una pagina a caso.
+- Nomi. Accanto a ogni nome un numero, e il numero sale mentre lo guardo.
+zeno: Il suo capo lo rivuole, giusto? Lo capisco. Io c'ho in tasca dei fiammiferi, così, per dire.
+foto mer
+?
+> «Me lo dia.» -> mer_consegna
+> «Mi presti un fiammifero.» -> mer_brucia
+:: mer_consegna
+set zeno_scelto
+zeno: Ah.
+zeno: No, giusto. Me l'aveva detto subito. Ce l'ha scritto in faccia e io non ho letto.
+- Si toglie il cappello prima di farsi mettere le fascette. Lo appoggia sulla slot, per bene.
+zeno: Me lo tenga lei, se no me lo sformano.
+sospetto -6
+ore 30
+-> mer_rientro
+:: mer_brucia
+set zeno_scelto
+set zeno_amico
+set registro_bruciato
+- Il primo si spegne. Il secondo no.
+sfx crepa
+wait 0.8
+- Fuori i tabelloni cominciano a scendere. Nessuno dice niente. Poi uno si siede per terra, e un altro.
+zeno: Madonna santa.
+zeno: Posso abbracciarla? No? Ok. Ci sta.
+level 1
+sospetto 9
+-> mer_rientro
+:: mer_rientro
+quiete: Lenti, può risalire.
+?
+> Risalire. -> mer_rientro2
+> Ancora un momento. -> mer_resta
+:: mer_resta
+end
+:: mer_zeno4
+if zeno_amico -> mer_zeno4a
+--
+- È seduto con le fascette ai polsi.
+zeno: Vada, vada. Io qui ho compagnia.
+--
+zeno: Se passa uno a chiedere di me, gli dica che ho perso al gioco. Fa meno tristezza.
+~~
+- Guarda il cappello, sulla slot. È girato dalla parte sbagliata e non può sistemarlo.
+- Gli giro il cappello. Annuisce.
+==
+? Torno su?
+> Risalire. -> mer_rientro2
+> Ancora un momento. -> mer_resta2
+:: mer_resta2
+end
+:: mer_rientro2
+-> rientro
+
+:: mer_disegno
+- Sotto lo scaffale, per terra, un foglio piegato. È l'unica cosa qui dentro senza cartellino del prezzo.
+- Una bilancia. Su un piatto c'è un letto, sull'altro una montagna di monete, e pende dalla parte del letto.
+- In un angolo, piccolo piccolo, un signore coi polsini gialli che si copre la faccia con le mani.
+set dis_3
+nota Disegno: un letto che pesa più dei soldi.
+call disegno_preso
+end
+:: mer_boss
+- Pile di ore fino al soffitto. Ticchettano, ma non insieme.
+- Si accende una lampadina. Poi un'altra accanto. Poi tutte.
+zeno: Ehm. Socio? Si è mossa la stanza.
+battle banco
+set banco_ok
+if _r==1 | set banco_vivo
+if _r==1 -> mer_boss_w
+- Dalle fessure cola roba gialla. La cassaforte è in fondo.
+end
+:: mer_boss_w
+- Si tira su. Ha due gambe magre, da tavolino. Esce di lato perché dalla porta non passa.
+end
+:: mer_cardine
+if mer_fatto -> mer_cardine2
+if !banco_ok | call mer_boss
+- Dentro c'è una bilancia. Su un piatto un mucchio di ore. Sull'altro niente, e pende da quella parte.
+?
+> Mettere la mano in tasca. -> mer_card_si
+> Lasciar stare. -> mer_card_no
+:: mer_card_no
+end
+:: mer_card_si
+call crepa
+set mer_fatto
+music mercato
+- Il registro era lì sotto. Lotto l'ha preso prima che mi girassi. È di sopra.
+end
+:: mer_cardine2
+- I piatti della bilancia vanno su e giù.
+end
+
+:: mer_guardia3
+--
+guardia: Ho guardato quanto mi manca. Il foglio è bianco.
+ivo: Vuol dire che ha finito.
+guardia: E chi glielo prende, il dazio, alla gente?
+--
+guardia: Mia moglie sta al banco in fondo. Sette anni che la saluto da qui, perché il posto non si lascia. L'ho sempre vista piccola così.
+~~
+guardia: Passi. Passiamo tutti, va'.
+guardia: Saranno quaranta passi. Adesso vado.
+==
+end
+
+:: mer_merc1b
+--
+mercante: Gli undici secondi li ho ridati. C'era una signora seduta lì sul marciapiede, e quando ho aperto la scatola ha girato la testa.
+ivo: E chi era che rientrava?
+mercante: Non me l'ha voluto dire. È giusto.
+--
+mercante: Il lunedì del tranviere l'ho aperto io, tanto non lo voleva nessuno. Aveva i guanti bucati, quell'uomo. Due dita.
+~~
+mercante: Regalo tutto. Non si ferma nessuno.
+mercante: Se viene sera chiudo. Qui non è mai venuta, ma se viene chiudo.
+==
+end
+
+:: mer_donna_b
+--
+donna: Le mie dodici non si trovano. Le ho cercate, e mentre le cercavo è squillato un telefono, là dietro.
+ivo: Ha risposto?
+donna: Non so dov'è. Squilla e smette, squilla e smette. Qualcuno insiste.
+--
+donna: Con quella che ho speso ho sentito sei squilli. Chi lascia fare sei squilli? Mia sorella ne faceva due e metteva giù.
+~~
+donna: Ssst. Eccolo.
+donna: Il weekend cos'avrei fatto? Avrei dormito, mi sa.
+==
+end
+
+:: mer_vecchia_b
+--
+- Si è alzata in piedi. È più alta di come pensavo.
+vecchia: Attilio. Il cappello gliel'ho comprato io, che aveva freddo alle orecchie.
+vecchia: Gli ho detto «lei è molto gentile». A mio marito.
+--
+vecchia: Il giorno che ci siamo sposati è arrivato tardi per via del cane, che s'era mangiato una scarpa. È entrato in chiesa con due scarpe diverse. Mia madre non gli ha parlato per un anno.
+--
+vecchia: Su come si sale, a piedi?
+ivo: Non lo so se si può.
+vecchia: Lui veniva tutti i giovedì a quella panchina. Non mi ha mai detto chi era, per non spaventarmi.
+~~
+vecchia: Attilio, Attilio.
+vecchia: Due scarpe diverse. Una marrone.
+==
+end
+
+:: mer_bimbo3
+--
+bimbo: Guardali, sbadigliano da soli. Gratis. Mi hanno rovinato.
+- Tira fuori l'ultimo e me lo mette in mano.
+heal 10
+bimbo: Questo è quello della mamma. Tienilo tu, che a me mi viene da andare a casa.
+--
+bimbo: Me n'è venuto uno a me. Non mi era mai venuto. Si vede anche dentro la gola?
+~~
+bimbo: Ho un po' di so... niente. Niente.
+bimbo: Le tasche sono vuote, guarda.
+==
+end
+
+:: mer_bottega2
+--
+mercante: Quando si sono spenti i tabelloni ho messo il telo e mi sono steso sotto il banco. Cinque minuti. Ho sognato che vendevo.
+--
+mercante: Il giudice è passato a riprendersi il martelletto. Ha detto di tenerlo, ma l'ha battuto una volta.
+~~
+mercante: Faccia lei il prezzo, io non so più.
+mercante: Roba d'altri. Se poi vengono, vengono.
+==
+shop mercato
+end
+
+:: mer_contabile2
+--
+impiegato: Mi è rimasto il margine e basta. Ci ho disegnato una barca. È vent'anni che non disegno una barca.
+--
+impiegato: Quello che gioca a tennis, però. Se qui non versano più, a lui quanto resta?
+ivo: Non saprei.
+impiegato: Quello che aveva all'inizio, immagino. Un set.
+--
+impiegato: La sua colonna non è bruciata. Non era nel registro, era in un foglio a parte, con una firma sola. La sua, mi pareva.
+~~
+impiegato: Ci manca la vela.
+impiegato: Non conto più. Guardo.
+==
+end
+
+:: mer_usura0
+--
+usura: Compra o lascia?
+ivo: Guardo.
+usura: Allora torni quando sa cosa le serve.
+--
+usura: Nei barattoli non vede niente, è inutile che ci si metta davanti. Vede solo chi li ha portati.
+~~
+usura: Se non compra e non lascia, mi copre la luce.
+usura: Non tocchi quello in alto.
+usura: Ancora niente? Capita.
+==
+end
+:: mer_usura1
+--
+usura: Ci ha ripensato. Non le chiedo quella grossa, sa, basta che le piaccia.
+--
+usura: C'è chi porta il primo bacio. Ne ho una scaffalatura. Si somigliano tutti, mi creda.
+~~
+usura: Allora, che cosa?
+usura: Può anche non dirlo forte.
+usura: Sono ancora aperta.
+==
+-> mer_usura_sc
+
+:: mer_usura_sc
+?
+> Mia madre che mi chiama quando è pronto. -> mer_pegno_a
+> La prima volta che ho visto la neve. -> mer_pegno_b
+> Una mano che spuntava da una coperta. -> mer_pegno_c
+> Lasciamo perdere. -> mer_pegno_no
+
+:: mer_usura5
+--
+usura: La bilancia sotto balla, la sento dal pavimento. Non l'ho detto a nessuno, non mi riguarda.
+--
+usura: Finché c'è scritto nel registro quel barattolo è mio. Il registro è preciso e io mi adeguo.
+~~
+usura: Non faccio resi, finché c'è scritto.
+usura: Buonasera.
+==
+end
+
+:: mer_ricca2
+--
+ricca: Si è fermato tutto proprio mentre vincevo. Non mi era mai successo, di vincere. Che seccatura.
+--
+ricca: A mio marito chi glielo dice? Le sue ore venivano da qui. Se domani gli fa male un ginocchio vorrà il nome del responsabile.
+~~
+ricca: Torno su. Le luci stasera le accendo io.
+ricca: Non la denuncio, caro. Mi annoierei.
+==
+end
+
+:: mer_perde
+~~
+mercante: Spiacente.
+mercante: Era quello accanto.
+mercante: Dormiva. Russava, anche.
+mercante: No. Però l'ha guardato bene.
+==
+end
+
+:: mer_zeno4a
+--
+zeno: Resta? Si accomodi. Guardi che spettacolo, non si sente un orologio.
+--
+zeno: Mi sono lavato le mani e mi sono girato a vedere se aveva finito. C'era un ragazzino coi capelli a scodella, col sapone fino ai gomiti. Livio.
+ivo: Suo fratello.
+zeno: Mio fratello Livio. Faceva il palo quando io rubavo le ciliegie e si addormentava sempre. Mi dia un minuto.
+--
+zeno: La Usura me l'aveva pagato trentasei ore. Trentasei, Livio. Le avevo spese in una settimana.
+~~
+zeno: Vada su, socio. Qui c'è da spazzare.
+zeno: Livio Lotto. Suona bene, eh?
+==
+? Torno su?
+> Risalire. -> mer_rientro2
+> Ancora un momento. -> mer_resta2
+
+// a occhi chiusi, la prima volta (eco in mer_pegni)
+:: mer_eco
+- Sul pavimento, davanti al banco, c'è un po' di sabbia. Qui dentro non c'è niente che venga dal mare.
+end
+// (12/12) cartello e carretti sulle strade di mer_vie
+:: mer_attraversa
+if _mat -> mer_attraversa2
+- ATTRAVERSAMENTO. Si prega di chiudere un occhio.
+set _mat
+end
+:: mer_attraversa2
+- ATTRAVERSAMENTO. Si prega di chiudere un occhio. Due, se va di fretta.
+set _mat 0
+end
+// la prima volta che un carretto prende Ivo
+:: mer_carretto
+- Nessuno lo spinge.
+- Sul manico c'è scritto un prezzo. Al minuto.
+end

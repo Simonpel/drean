@@ -1,0 +1,367 @@
+:: bia_infermiera
+if ho_nome -> bia_infermiera3
+if bia_inf -> bia_infermiera2
+set bia_inf
+infermiera: Buongiorno. Nome?
+- Apro la bocca.
+wait 1.0
+infermiera: Non fa niente. Faccia con calma.
+- Erano tre lettere. Sono quasi sicuro.
+end
+:: bia_infermiera2
+--
+infermiera: Ci ha pensato?
+--
+infermiera: I pazienti ne raccolgono, di lettere. Non si dovrebbe. Ma se non danno fastidio li lascio fare.
+--
+infermiera: Anch'io ce l'avevo, uno. Di nome. Faceva rima con qualcosa.
+~~
+infermiera: Con calma.
+infermiera: Provi a fare un giro per le stanze.
+infermiera: Nome?
+==
+end
+:: bia_infermiera3
+--
+infermiera: Ah, se l'è ricordato. Peccato, la trovavo riposato.
+--
+infermiera: Lo dica forte. No, piano. No, non lo dica.
+~~
+infermiera: Buona permanenza.
+infermiera: Finestra. Faceva rima con finestra.
+==
+end
+:: bia_paziente
+if tullia_viva -> bia_paziente2
+--
+dormiente: Lei per caso sa se ho mangiato?
+ivo: No.
+dormiente: Va bene. Grazie.
+--
+dormiente: Io ero uno di voi. Corsi, mi pare. Ne ho rotti due e poi mi hanno chiesto se ero stanco. Ho detto un po'.
+--
+dormiente: Non dica mai un po'.
+~~
+dormiente: Ho mangiato?
+dormiente: Ci si abitua al bianco. È quello il brutto.
+dormiente: Lei che ore fa?
+==
+end
+:: bia_portanome
+if let_i&let_v&let_o -> bia_portanome2
+- Una targhetta vuota, dove di solito c'è il cognome.
+end
+:: bia_portanome2
+? Sulla targhetta.
+> OVI -> bia_nome_no
+> IVO -> bia_nome_si
+> VOI -> bia_nome_voi
+> 90.417 -> bia_nome_num
+:: bia_nome_no
+- No. Non mi giro, se lo sento.
+end
+:: bia_nome_voi
+- Voi. No, quelli sono gli altri.
+end
+:: bia_nome_num
+glitch
+- Per un attimo si apre. Poi no.
+end
+:: bia_nome_si
+sfx sveglio
+ivo: Ivo.
+wait 0.5
+ivo: Ivo Lenti.
+set ho_nome
+end
+:: bia_vecchio
+if let_i -> bia_vecchio2
+--
+vecchio: Ne ho trovata una sotto il cuscino. Guardi: sta in piedi da sola.
+ivo: Credo sia mia.
+vecchio: Può darsi. E cosa ci faceva?
+--
+vecchio: È ancora qui, l'ho messa in piedi sul comodino. A cosa le serviva, ha detto?
+--
+vecchio: Da noi al forno l'usavamo per cominciare le frasi. Poi basta.
+~~
+vecchio: Allora? Cosa ci faceva?
+vecchio: Ci ripensi. Una cosa così corta.
+==
+?
+> «Ci dicevo io.» -> bia_i_si
+> «Ci firmavo.» -> bia_i_no
+> «Non me lo ricordo.» -> bia_i_no
+:: bia_i_no
+~~
+vecchio: Eh, allora può essere di chiunque.
+vecchio: Mah. Non mi convince.
+vecchio: Questo lo fanno tutti.
+==
+end
+:: bia_i_si
+vecchio: Io. Madonna, da quanto. Io.
+vecchio: Tenga, tenga.
+set let_i
+sfx oggetto
+- Una I. È leggera.
+end
+:: bia_vecchio2
+--
+vecchio: Io. Io, io, io. Scusi.
+--
+vecchio: Io facevo il fornaio. Vede? Con quella davanti vengono giù anche le altre parole.
+~~
+vecchio: Io sto bene, e lei?
+vecchio: Io. Non mi stufo.
+==
+end
+:: bia_donna
+if let_v -> bia_donna2
+--
+donna: È entrata dalla finestra. Non ce ne sono, però è entrata di lì.
+donna: Se è sua mi dica una parola che comincia così. Una bella, eh.
+--
+donna: L'ho tenuta tutta la notte contro l'orecchio. Fa un fischio. Me la dice, una parola?
+~~
+donna: Una parola. Non quella di prima.
+donna: Dica, dica. Deve essere bella.
+==
+?
+> «Vento.» -> bia_v_si
+> «Vacanza.» -> bia_v_si
+> «Velo.» -> bia_v_no
+:: bia_v_no
+~~
+donna: No. No, quella no. Se ne vada.
+donna: Quella ce l'ho già addosso.
+donna: Le ho detto una bella.
+donna: Insiste? È brutta anche a dirla piano.
+donna: Ce ne sono tante altre, ci pensi.
+==
+end
+:: bia_v_si
+donna: Sì. Mi piace. La dica un'altra volta.
+set let_v
+sfx oggetto
+- Una V. Punge.
+end
+:: bia_donna2
+--
+donna: Lo sente anche lei, sulla nuca?
+--
+donna: Vento, vetro, vino, Vittorio. Vittorio! Chi è Vittorio?
+~~
+donna: Vittorio.
+donna: Soffia, soffia.
+==
+end
+:: bia_lavandaia
+if let_o -> bia_lavandaia2
+vecchia: Novanta gradi e viene via tutto. Questa no. Guardi.
+- Sul lenzuolo c'è un cerchio marrone. Una bruciatura di sigaretta.
+vecchia: È di uno che lavorava da voi. Ha bruciato la federa, il primo giorno. Sei anni.
+ivo: Fumava a letto?
+vecchia: Ma no, dormiva. La vuole? A me serve il lenzuolo.
+set let_o
+sfx oggetto
+- Una O. È ancora calda.
+end
+:: bia_lavandaia2
+--
+vecchia: Se ne ha degli altri me li porti la sera, che c'è meno gente.
+--
+vecchia: Le macchie di sugo vanno via. Quelle di caffè pure. Quelle di chi s'è svegliato di colpo, no. Le metto da parte. Guardi quanti.
+- Una pila alta come me.
+~~
+vecchia: Novanta gradi.
+vecchia: Me li piega lei? No? Pazienza.
+==
+end
+:: bia_elio
+if _be -> bia_elio2
+bimbo: Ciao. Ne ho ventidue.
+ivo: Di cosa?
+bimbo: Di anni. Lo dico subito perché poi la gente si confonde.
+bimbo: M'hanno messo qui perché chiedevo sempre di uno. Sotto il letto.
+if gregorio_amico -> bia_elio_g
+bimbo: Dicono che non c'è mai stato. E allora con chi parlavo?
+ivo: Come ti chiami?
+bimbo: Elio.
+set _be
+level 1
+end
+:: bia_elio_g
+ivo: Ha una tazza.
+bimbo: ...
+ivo: Ti saluta.
+bimbo: Ma è ancora lì? Gli avevo detto di andare, che facevo tardi io.
+- Si mette a ridere e si copre la faccia col cuscino. Non esce più.
+set _be
+level 1
+end
+:: bia_elio2
+if gregorio_amico -> bia_elio3
+--
+bimbo: Mia nonna fa le pulizie. Se la vede, la torta sapeva di detersivo, non gliel'ho mai detto.
+--
+bimbo: Stavo giocando a nascondino. Ero arrivato a novanta. C'era uno nascosto nella siepe, si vedeva la manica ma facevo finta.
+--
+bimbo: Se lo trova gli dica che può uscire.
+~~
+bimbo: Novanta.
+bimbo: Ventidue. Anni.
+bimbo: Sotto questo letto non c'è nessuno, ho guardato.
+==
+end
+:: bia_chiusa
+--
+tullia: Di lì no. Prima girati.
+~~
+tullia: Ho detto no. Guardami, quando parlo.
+tullia: Prima finiamo qui.
+tullia: Guarda che ti vedo lo stesso.
+==
+end
+:: bia_tullia
+if tullia_scelta -> bia_tullia_fine
+tullia: Fermati lì. C'è una riga.
+- Guardo per terra. Non c'è niente.
+tullia: La vedo io. Basta.
+ivo: Tullia, sono Ivo. Del tredici.
+tullia: Ivo. Quello della tazza.
+ivo: Sì.
+tullia: T'hanno mandato per l'interruttore. Quanti ne hai fatti?
+ivo: Quattro.
+tullia: Io tre. Poi mi sono messa a pensare, è stato quello.
+tullia: Parlo poco perché se ne spreco non ne ho più. Ascolta. Vanno giù, i Cardini, sì. E quelli che dormono dove vanno?
+ivo: Si svegliano.
+tullia: Con la porta chiusa a chiave?
+wait 0.8
+tullia: C'è una serratura. L'ha fatta uno di noi, uno bravo. Si apre solo da dove sta quella che sogna.
+ivo: Quella chi?
+tullia: Non lo so. E poi le scale. Quando torni su. Contale.
+if nives_tullia | ivo: Nives dice che li segna ancora.
+if nives_tullia | tullia: ...Ventisei. Mesi. Dille ventisei.
+- Guarda l'interruttore. È accanto alla mia mano, l'hanno messo all'altezza giusta.
+foto bia
+?
+> Premere. -> bia_spegni
+> Darle la mano. -> bia_salva
+:: bia_spegni
+set tullia_scelta
+tullia: Ah, ok.
+- È un interruttore normale. Come quello di casa.
+sfx stacca
+add staccati 1
+sospetto -10
+end
+:: bia_salva
+set tullia_scelta
+set tullia_viva
+set tullia_via
+tullia: Non posso, c'è la...
+- Ci passo sopra io. Lei guarda i miei piedi, poi i suoi.
+tullia: Sei un cretino. Era l'unica cosa che avevo.
+- Ma viene.
+level 1
+sospetto 10
+refresh
+end
+:: bia_tullia_fine
+--
+- È seduta come prima. Guarda l'interruttore, o forse il muro.
+--
+- La riga per terra continuo a non vederla. Ci giro intorno lo stesso.
+~~
+- Ha le mani in grembo, una sull'altra.
+- Non si è spostata.
+==
+end
+:: bia_boss
+- Un letto solo, in mezzo. Le lenzuola tirate, gli angoli.
+fermo: Li fa uguali anche lei, gli angoli. L'ho notato.
+ivo: Capo.
+fermo: Cinque. Avrei dovuto fermarla al primo.
+ivo: Perché non l'ha fatto?
+if staccati>svegli | fermo: Lei ne ha spenti più di me. In un anno. Si è fatto i conti?
+if svegli>=staccati | fermo: Ci parla, lei. Li ho sentiti. Io in vent'anni non ci ho mai parlato.
+fermo: Si tolga la giacca, se vuole. Io me la tengo.
+battle fermo
+set fermo_ok
+if _r==1 | set fermo_sveglio
+music silenzio
+end
+:: bia_cardinale
+if bia_fatto | end
+if !fermo_ok | call bia_boss
+- Sotto il lenzuolo, al centro, il materasso è scucito.
+?
+> Mettere la mano in tasca. -> bia_card_si
+> Lasciar stare. -> bia_card_no
+:: bia_card_no
+end
+:: bia_card_si
+set bia_fatto
+call crepa
+shake 16
+- Viene giù il soffitto. No, è la luce.
+glitch 2
+music silenzio
+eye close 2.0
+wait 1.6
+set cap 6
+set stato 0
+set crollo
+load casa:L
+wait 1.0
+- Quattro e diciassette.
+wait 0.8
+title VI|Di nuovo
+music torre
+eye open 1.5
+autosave
+end
+
+:: bia_paziente2
+--
+dormiente: È passata la Arena, in piedi. Camminava guardando per terra e diceva dei numeri. Non l'avevo mai vista in piedi.
+--
+dormiente: Ho fame. L'ho detto all'infermiera. Ha cercato sul modulo e non c'era dove scriverlo.
+--
+dormiente: Corsi Pietro. L'ho detto così, per dire, e mi è uscito anche il Pietro.
+~~
+dormiente: Ho fame. Fame, proprio.
+dormiente: Pietro. Che nome corto.
+==
+end
+
+:: bia_elio3
+--
+bimbo: Dalle nove alle nove e un quarto, ancora? Allora stasera lo aspetto. Non so che ore sono, ma lo aspetto.
+--
+bimbo: Gli piaceva il triceratopo, si vedeva benissimo. Diceva diplodoco per fare contento me, e io dicevo diplodoco perché mi sembrava che ci tenesse lui.
+--
+bimbo: Mia nonna fa le pulizie. Se la vede, la torta sapeva di detersivo, non gliel'ho mai detto.
+--
+bimbo: Stavo giocando a nascondino. Ero arrivato a novanta. C'era uno nella siepe, si vedeva la manica ma facevo finta. Gli dica che può uscire.
+~~
+bimbo: Triceratopo. Ma pensa.
+bimbo: Novanta.
+==
+end
+
+// a occhi chiusi, la prima volta (eco in bia_stanze)
+:: bia_eco
+- Sul cuscino del lettino c'è un capello nero, lungo un braccio.
+end
+// (12/12) cartello all'ingresso del corridoio con la nebbia (bia_silenzio)
+:: bia_cartcorr
+if _bcc -> bia_cartcorr2
+- CORRIDOIO. Si prega di non accendere la luce. Il personale conosce la strada.
+set _bcc
+end
+:: bia_cartcorr2
+- CORRIDOIO. Si prega di non accendere la luce. Il personale la strada la fa a occhi chiusi.
+set _bcc 0
+end

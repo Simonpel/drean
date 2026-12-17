@@ -1,0 +1,1429 @@
+// DREAN — English: data/script/0_veglia.txt. Same labels, one line per Italian line (see src/lingua.gd).
+:: prologo
+Drea. Are you asleep?
+No.
+Me neither.
+
+:: cli_occhi
+One, two, three, four. I open them again. Same as before.
+
+:: cli_letto
+I've turned the pillow over three times. It's cold on both sides for a bit, then it stops.
+There's nothing under there. I looked with the torch, before the nurse took it back.
+When I close my eyes that thing is there, waiting. Doesn't matter, I don't sleep anyway.
+If I lie down now Dad will stop sewing. So no.
+
+:: cli_sveglia
+Four, one, six.
+When I look at it, it never changes. As soon as I turn round it changes.
+Dad says at this time even the doctors are asleep. I heard one snoring.
+Four, one, six. Still.
+
+:: cli_finestra
+There are seven windows with the light on. Like the room.
+Six. One went to bed.
+The one at the top is always on. I think there's a girl like me in there.
+I don't count the stars, or I'd never finish.
+
+:: cli_disegni
+This is a tower with a clock. I can't do the hands, so it's always the same time.
+The lighthouse. The yellow ran out halfway, I did the light with my finger.
+A pair of scales. On one side there are the hours. I can't remember what's on the other.
+That one's all white. I haven't done it yet. I mean I have, it's here.
+Tomorrow I'll do the sea. I can't do it today.
+
+:: cli_mare
+The sea on the wall was done by a lady with a ladder. It took her three days. She let me do a seagull.
+Mine is the wonky one. The others are hers.
+The real sea goes back and forth. This one stays still. I like it better.
+There's nobody in the boat. You can get in.
+
+:: cli_lampada
+Dad brought the lamp from home. The clinic one buzzes.
+It's hot. I didn't touch it, I just know.
+If I turn it off Dad can't see the needle.
+
+:: cli_papa
+One more minute.
+You said that before.
+Before it was a different minute.
+The thread has slipped out of the needle. He threads it again with the tip of his tongue between his teeth.
+Don't look, if you look it comes out crooked.
+It came out crooked when I wasn't looking too.
+That was the first one.
+Bloody...
+Nothing. Nothing, Drea. I pricked myself.
+Let me see.
+There's nothing to see. Go and sit down.
+
+:: cli_fascia
+Come here. Turn round.
+He puts a strip of cloth over her eyes and ties it behind her head. Inside the cloth there's a thread that glints.
+Too tight?
+No.
+Crooked?
+I don't know. I can't see.
+Right.
+Bed, now. I'll stay here.
+Dad.
+Mm.
+You can see the sea.
+What sea?
+The one on the wall. But real.
+It's still. The waves stay up and don't come down.
+And do you like it?
+Yes.
+There's room.
+For who?
+Drea?
+Good girl.
+
+:: prologo_ivo
+Seventeen minutes past four.
+I try turning over the other way.
+Seventeen minutes past four.
+
+:: occhi_veglia
+I close my eyes. I see my eyelids, from the inside. I open them again.
+:: occhi_vero
+I close my eyes. They water, from the light.
+
+:: casa_letto
+The bed is made. I didn't sleep in it last night either.
+:: casa_letto1
+I pull the sheet, the corners, the pillow.
+It's still under the mattress. I put it in my pocket.
+Shift at three minutes to nine.
+:: casa_letto6
+I lift the blanket. There's another one underneath. I lift that one too.
+I stop at the ninth.
+:: casa_porta
+Not like this. Bed first. If they come round to check and find it unmade, I get a visit.
+:: casa_specchio
+A mirror, with a sheet over it. I put it there the first year. I can't remember why.
+:: casa_specchio6
+I take the sheet off. In the mirror there's the bed, the lamp, the window.
+There's nobody in front of the mirror. I put the sheet back.
+:: casa_tv
+...which brings us to ten billion nine hundred million residents. The Ministry reminds you that return is not planned for bands C to F.
+The weather. Rain.
+...celebrated at the tennis club, the oldest subscriber to the Fee. A hundred and forty. Members were present, both of them.
+...the Ministry denies that anyone has woken up on their own. Anyone who knows of such a person is asked to bring them to the counter.
+For our memories corner, a lady writes in: we had a dog that could open the door. Thank you, madam.
+A documentary about clouds. Always the same three.
+A mattress advert. Nobody's lying on them.
+The test card. At the bottom, the time: 4:17.
+:: casa_tv6
+The weather. The weather. The weather.
+Goodnight. It's seventeen minutes past four, goodnight. It's seventeen minutes past four.
+The screen is cardboard. The lines were done with a ruler.
+There's no wire at the back.
+:: casa_tavolo
+An envelope, already opened. “Dear Mr Lenti, your application for the Waking Fee has been rejected. The waiver reserved for the volenti remains valid.”
+It's the sixth. The others are in the drawer.
+:: casa_tavolo6
+The envelope. “Dear Mr Lenti, your application for awakening has been rejected.”
+Waking, it used to say. For the Waking.
+
+:: casa_eco
+The pillow has the dent of a head. I didn't sleep in it.
+:: qui_eco
+On the floor, there, it's wet. A patch that dries while I'm looking at it.
+
+:: casa_dom
+Mr Pace's slice of cake, in its paper. I don't remember bringing it up.
+I sniff it. Sugar and washing-up liquid, like down there.
+Yesterday I threw it in the bin. This morning it was here, wrapped the same way.
+The paper is still greasy. It won't dry.
+It hasn't gone mouldy. It doesn't do anything, this cake.
+I'll eat it one day.
+:: casa_dom_t
+A checked napkin, folded in four. The one I used to pull up over his feet.
+There's a P embroidered on the edge, crooked. Done by someone in a hurry, or someone whose eyes had gone.
+It smells of roast. Burnt, but only a bit.
+I open it and fold it back up. It was folded better before.
+One corner is scorched.
+It isn't mine. I leave it where it is.
+:: casa_dom6
+The slice of cake. The plate underneath is cardboard, the dresser is cardboard. The cake isn't: the paper crinkles and greases my fingers.
+I lift it. It weighs what a slice of cake weighs.
+I put it in my pocket, then put it back.
+It's the only thing in the flat that casts a shadow.
+:: casa_dom6t
+Mr Pace's napkin. The table is drawn in marker pen, the chairs too. The napkin folds.
+I squeeze it. Under my fingers there are threads, every single one.
+The crooked P is still there.
+I put it down gently, as if someone were sleeping.
+:: casa_mar
+A shell. Down there they were all wet, even the ones on dry sand. This one isn't.
+I hold it to my ear. Nothing. Not even the noise they all make.
+It has a little hole at the top. Someone had threaded string through it, to wear it round their neck.
+It's light. It feels like paper.
+I blow into it. A bit of sand comes out.
+I turn it over. The other side's the same.
+:: casa_mar_p
+A pocket torch, blue. It's Ada's. I don't know how it got here.
+I point it at the window. Short, long, short. Nobody answers from outside, obviously.
+The batteries are new. Bruna gave them back to her.
+I switch it off. It heats up quickly.
+On the bottom there's a scratch shaped like an A.
+I leave it pointing at the window.
+:: casa_mar6
+The shell. In this flat the walls bend if you lean on them. The shell is hard, it scratches my thumb.
+I tap it on the dresser. It goes tock. The dresser makes a box noise.
+There's still sand inside.
+I leave it in the middle, so it won't fall.
+:: casa_mar6p
+Ada's torch. The lamp next to it is a paper cone coloured yellow. The torch really gives light.
+Short, long, short. You can see the circle on the cardboard wall.
+It heats up, like before.
+I switch it off so it doesn't run down.
+:: casa_mer
+Zeno Lotto's hat. Last time it was on the slot machine, turned the wrong way.
+Inside, on the lining, it says in pen: “if found, return to Lotto”. And a phone number without enough digits.
+I try it on. It's small. I put it down before I look at myself.
+I turn it the right way round.
+There's a cigarette burn on the brim.
+You keep it, he'd said. I'm keeping it.
+:: casa_mer_f
+Two matches. One went out first strike, the other burned down to the fingers.
+They still smell of sulphur. And of paper, a lot of paper.
+I don't smoke. I haven't got a gas cooker. I don't know what to do with them, and I don't throw them away.
+I line them up, head to head.
+The good one turned out to be the one that went out.
+They smell of the Market.
+:: casa_mer6
+Zeno's hat. I knock on it with my knuckles, then on the dresser. The hat sounds like felt, the dresser sounds like cardboard.
+I put my hand inside. It's warm. Someone has just taken it off.
+I turn it the right way round.
+I leave it where it is.
+:: casa_mer6f
+The two matches. In a cardboard flat, I shouldn't keep them here.
+I squeeze them. The heads are black, they leave marks.
+I move them further from the wall.
+I could still strike the one that went out. I don't.
+:: casa_arc
+A bit of string. It was off Gregorio's suitcase. It still has the kink of the knot.
+I wind it round my finger. It goes three times.
+He'd tied a double knot, so the suitcase wouldn't open on the way. The suitcase never got anywhere.
+It smells of dust and biscuits.
+I unroll it and roll it up.
+I don't tie anything with it.
+:: casa_arc_t
+A mug of milk. It's warm. I didn't heat it.
+The skin on top has formed again. I took it off yesterday.
+I drink it. Tomorrow the mug is full again, and warm.
+On the rim there's a mark, like a big tooth.
+Diplodocus, I say to the mug. I don't know why.
+I leave it there. It's got more milk.
+:: casa_arc6
+The string from the suitcase. Knots don't hold here: things are glued.
+I pull it. It holds.
+I wind it round my finger and take it off.
+I leave it rolled up.
+:: casa_arc6t
+The mug of milk, warm. The hob here is drawn on, with crayon flames. The milk is still a bit hot.
+I keep my hands round it until the warmth gets into my fingers.
+The skin is always there.
+I put it back down without a sound.
+:: casa_bia
+A glass jar, empty. The one Madam Usura gave back to me. The lid is screwed on tight.
+The label's still there, in her writing: my name, a date, “good condition”.
+I open it. Nothing comes out. I close it again anyway, quickly.
+The glass is fogged up from inside.
+I turn it over. On the bottom there's a crossed-out price.
+I leave it shut.
+:: casa_bia_t
+A plastic wristband from the White Ward. Written in pen: TULLIA and a number.
+It's been cut with scissors, cleanly. She didn't rip it off, she took it off.
+Inside, small: “line”. And an arrow pointing down.
+It's still warm from a wrist.
+The plastic has gone yellow where the name was.
+I line it up with the other things.
+:: casa_bia6
+Usura's jar. Glass is glass, even here. I tap it with a nail, it rings.
+I hold it up to the paper lamp. On the bottom there's a paler ring, where something used to sit.
+The lid won't turn any more. That's fine.
+I put it back in line.
+:: casa_bia6t
+Tullia's wristband. The table, the bed, the wall: all cardboard. The wristband bends and springs back.
+I turn it. “Line”, and the arrow.
+I look at the floor. There's nothing.
+I leave it with the other things. They're the only ones that weigh anything.
+
+:: str_cartello
+LAMPPOST STREET. Residents on duty only.
+:: str_cartello2
+LAMPSHADE STREET. Residents on duty only.
+:: str_monitor
+DREAN. Looking for rest? We'll draw the Veil.
+DREAN, for thirty-one years. The first Veil was sewn by hand.
+Security staff wanted. Forty-eight-hour shifts, meals included, standing room only.
+A little girl in profile, sleeping. It's the logo, I think. You never see all of her.
+“We'll draw the Veil.” Then the screen stays blue for a while.
+A number going up. Ten billion nine hundred million, and something.
+:: str_bidone
+An empty, clean bin. In six years I've never seen whoever empties it.
+:: str_vecchio
+Raining.
+Mm.
+They said it'd stop.
+Do you work in there?
+Thirteenth floor.
+I laid the floors in there. I mean, I remember laying them.
+Sorry about the cough.
+You didn't cough.
+No? I was sure.
+I'm Guido, by the way. Nobody asked, but I liked saying it.
+Off you go. I'll wait here.
+My wife says I'm getting wet. Where does she say it from, though.
+Seems heavier today.
+:: str_vecchio3
+Raining.
+They said it'd stop.
+Who did?
+Last night I was coughing and my wife told me to be quiet. But I haven't got a bed. I'm here.
+Do you remember the smell of wood smoke? I know there was one. I know the word.
+Look how straight it comes down.
+If you see a lady with her hair pinned up, tell her I've stopped. Coughing.
+I don't even get wet, have you noticed?
+:: str_vecchio6
+Raining.
+Raining.
+From the side, you can't see him.
+Gui. Gui. Gui.
+His mouth is open on a word they never finished drawing.
+Rai.
+Ning.
+:: str_donna
+You're the one on the third floor, aren't you? I can see your light on.
+Yes. Sorry.
+Oh, don't be. It's company.
+I live opposite. In the evenings I see you going up and down, up and down. Then you sit on the bed and redo the corners.
+At four in the morning?
+I don't sleep either.
+Ever tried warm milk? My nan used to bring it to me. It did nothing for sleeping. But I'd hear her coming up the stairs in her slippers.
+Have a good day.
+I'll wave from the window tonight.
+Don't tire yourself out.
+:: str_donna4
+You're the one on the third floor. Last night your light was off.
+I've never turned it off.
+Then it was another window.
+I waved at you yesterday. You were standing in the middle of the room with your eyes shut. For hours.
+I tried counting the floors of your building. I get three every time, and then it starts again from three.
+Have a look at yourself when you get in.
+Don't mind me, I'm tired.
+Tonight I'll keep the curtain closed, if you don't mind.
+:: str_donna6
+You're the one on the third floor, aren't you? You're the one on the third floor, aren't you?
+I can see your light. I can see your light through you.
+No?
+You're the one.
+:: str_bimbo
+Mister, have you seen a ball?
+No. What colour?
+I can't remember.
+If you find it, it's mine. My name's on it in marker pen.
+And what's your name?
+It's on the ball.
+My sister says it ends on the other side of the road. I don't go there because then I can't get back.
+Did you look properly?
+I'll count to a hundred and then I'll look for it.
+Ninety-eight. Ninety-nine. Ninety-eight.
+:: str_bimbo3
+Mister, why do you always walk straight?
+I'm going to work.
+But you never turn.
+If I put my finger on the wall, my finger doesn't get dirty. Try it.
+I found the ball, but it was in a dream. You can't take it outside.
+Outside of where?
+The dream! How can you not know, you work there.
+Straight, straight, straight.
+Today it's raining more on the left.
+I can do a cartwheel but here it won't turn.
+:: atr_lucilla
+Morning, Lenti! Badge, please. Lovely. Have a good day!
+Oh, you again. A tip: the vending machine on thirteen eats your hours. Act like nothing happened and it gives them back.
+Did you know you're my favourite? Don't tell the others. I used to say it to the one before you too, Arena, and she'd laugh.
+I've been here forever. I mean, I know there was an interview, I know what they asked me. Not what I was wearing.
+Have a nice day!
+The tie suits you like that.
+Badge. Joking, I've already seen it.
+If you need anything I'm here. I'm always here.
+:: atr_lucilla0
+Morning, Lenti! Badge, please.
+Oh, the Director wants you upstairs as soon as you get in. No idea what for. She was in a good mood.
+She's always in a good mood.
+True!
+The lift's that one. I mean, you know. Today you've got the face of someone who doesn't.
+Want a sweet? No? Me neither, they don't taste of anything.
+Thirteenth floor, Lenti.
+Hurry up, or it'll look like I kept you.
+Good luck!
+:: atr_lucilla4
+Morning, Lenti! Badge, please.
+I hand it to her. She holds it. She keeps holding it.
+Lucilla?
+Lovely. Have a good day!
+Morning, Arena! Badge, please.
+Lenti.
+Lenti. I said Lenti.
+Something came into my head and I don't know where to put it. A little girl with red hair combing my hair. I haven't got daughters. She combed it the way you comb a doll.
+Have a... have a.
+Sorry, I'm a bit behind today.
+Lovely. Lovely. Lovely.
+:: atr_lucilla6
+Morning, Lenti! Badge, please.
+Badge, please.
+She doesn't give it back.
+Morning, Arena. Morning, Corsi. Morning, Vella. Morning, Lenti.
+She was good at combing.
+Badge.
+Thank. You.
+:: atr_targa
+The founder's plaque. “DREAN. We took a leg off the M, so it runs better. A. Norden.”
+On either side of the name there are screw holes.
+:: atr_targa2
+Two holes on the left, five on the right. And between the A and the N there's more space than between the others.
+Plaque in the lobby: · · D R E A  N · · · · ·
+:: atr_targa6
+The missing letters have fallen down behind. I pull them out one at a time.
+A, N. Then an O, an R, a D, an E, another N.
+I hold them over the holes.
+ANDREA NORDEN
+
+:: uff_fotocopia
+A forgotten sheet. “The canteen on floor 12 is closed for works.”
+:: uff_fotocopia2
+A forgotten sheet. “The canteen on floor 12 is open for works.”
+:: uff_impiegata
+Busy? No, just saying. Me too.
+I finished a file and they gave me an identical one. So I copied out the first one. Think they'll notice?
+I used to be a cook. You know what I miss? Burning myself.
+Back to work.
+If you go past the machine, don't get me anything.
+Is it Monday? Fine, doesn't matter.
+:: uff_impiegata3
+Listen, which way do you go home?
+I go out and... turn right. No.
+There. I thought it was just me.
+Yesterday I tried paying attention. I shut the drawer, pick up my bag, and I'm in bed. Nothing in between. Like when the film skips.
+I put a bit of sticky tape on my front door, to see if I open it. It's still there. Three days now.
+Don't tell Fermo.
+How do you manage not to think about it?
+The tape's still there.
+:: uff_impiegato
+If you're going past the archive, will you get me a 12-B? Yesterday's got ruined.
+You need the 12-B to apply for the 12-A. The 12-A doesn't exist but it has to be attached.
+I did try, applying for the Fee. Under income I put what I earn. They replied with a poem.
+A poem?
+A no, but nicely written.
+The 12-B, don't forget.
+Second-hand is fine.
+I walk because if I sit down I think of my mother.
+:: uff_impiegato4
+I asked for holiday. They said I've got eleven thousand days, to take my time choosing.
+Eleven thousand. Dunno.
+Thirty years. Eleven thousand days is thirty years. I'm twenty-six.
+Before me there was a bloke called Vella here. He left a tie in the drawer. Same knot as mine.
+I did the sum twice.
+Never mind, I'll do it again.
+Have you seen a tie?
+:: uff_nives0
+Feet up.
+Morning, Nives.
+Six years I've been cleaning in here and I've never filled a bin bag. Does that seem normal to you?
+We're tidy.
+Mm. The other one too.
+I used to be at the clinic. Children's ward. Now there you got mess: baby food, plasters, drawings on the walls.
+One would throw up on you and then say sorry. With those eyes.
+Go on, the Director's waiting. And stand up straight, you look like a question mark.
+I'm here, where else would I go.
+Don't step where I've done.
+Go on, go on.
+:: uff_nives1
+Sunday, they sent you to? My grandson hated it. From five o'clock on he'd get a tummy ache.
+What's his name?
+Elio. Now move, I've just done there.
+Eleven when they took him. He was scared of the dark, then one day he stopped, just like that. He said there was someone under the bed who was all right.
+On Sundays I used to clean room seven. There was a little girl who never slept. She'd watch me mop and say: you missed a bit.
+Room seven, first floor. They'd painted the sea in there.
+Come on, I've got things to do.
+If you're hungry I've got a biscuit. Well, I've got the idea of one.
+:: uff_nives2
+Do you ever look under things?
+Under what?
+Just. In general.
+The girl in seven had red hair. Her father came every evening with a bag, and in it there was cloth, and he'd sew. A man like that, gold cufflinks, sewing.
+Have you seen the plaque downstairs? He unscrewed the letters on the sides himself. At night, with a little glasses screwdriver. I was there with the broom and he pretended I wasn't.
+Have you ever stood and looked at the plaque, down in the lobby? Look at it. Then look again.
+He sewed terribly.
+Underneath, Ivo. Under things.
+Now let me finish the corridor.
+:: uff_nives3
+Close your eyes a bit.
+Why?
+Nothing, nothing. You look tired.
+One morning I went into seven and the little girl was asleep. At last, I thought. I was quiet. I even turned off the radio.
+The clock on the wall said seventeen minutes past four. Then it stopped, the battery had gone. Nobody ever changed it.
+They took Elio twenty years after. I put his pyjamas on him.
+Don't think about what I tell you.
+No, do think about it.
+Pass me that cloth.
+:: uff_nives4
+Here, I found it behind the radiator. It's fine, I tried some.
+What gets me, you know? The broom's heavy. Nothing else in here weighs anything, and the broom's heavy.
+The room next to seven belonged to a boy who never stopped talking. After she fell asleep he asked if he could sleep too. Then the next one. Then the parents.
+Nobody made them, at the start. I remember that. There was a queue. Willing, they were. Volenti, all of them.
+It was afterwards they shut the door.
+It's heavy, feel. Hold it a moment. There.
+Go on, Fermo's watching us.
+:: uff_nives5
+If you see a woman down there with a shaved head... one who worked here before you.
+Tullia.
+Tell her I'm still marking them. She knows what.
+Notches. On the handle. One a day. If I forget one I do two and tell myself off.
+And if you see a boy called Elio... no. You won't. He's grown up now.
+Mind the stairs.
+Count them.
+I'm here, behind you. More or less.
+:: uff_nives6
+Oh. You're here.
+Nives, what's going on? The others...
+Never mind the others. Where do you sleep?
+At home.
+No. I'm in the row behind, 90,416. I can hear you, you snore. I've been hearing you for six years.
+She says it as if we'd talked about it before.
+Go and see her, then. But don't talk to her too much, she'll talk you round.
+It was yours. Don't ask, I found it on the floor.
+:: uff_nives6b
+Go on. I'll finish here.
+Ivo. That little girl, if you see her. Tell her I did the floor properly in the end.
+Go on.
+What are you waiting for, me to sweep you out?
+:: uff_dario0
+Ivo! So it's true you're going down on your own today? Blimey. Took me three years.
+Listen, I know you're not allowed. But if you happened... well. Milo, seven. He's got a yellow jumper. Or he did have.
+Dario.
+No no, I know. Forget it. Only if you walk right past him.
+I'm not dragging you into it, am I? If they ask, I never said anything.
+My mother-in-law made it. The jumper. One sleeve came out longer than the other so I put a patch on the short one. Doesn't matter, I know. But he said that made them even.
+Go on, go on. Good luck.
+Yellow. Lemon yellow, not egg yellow.
+Sorry. I'll stop.
+:: uff_dario1
+What was it like? Were there... I dunno, children? Schools?
+Houses.
+Ah. Yeah, well. On a Sunday.
+Did they give you the speech, afterwards? The one about how well you did? They gave it to me and I went to the toilet to be sick. I mean, I tried. Nothing came.
+When they put him to sleep I told him it was like going to the dentist. He'd never been to the dentist. I made that up too.
+I've got a file. Later, yeah.
+If you go down again... nothing.
+Have you eaten?
+:: uff_dario2
+I got a raise! Twenty minutes a day. I asked if I could use them to go down and see him, even just through the glass. They said there's a hygiene issue.
+Oh well. I'll save them up.
+Twenty a day makes a hundred and twenty hours a year. Five days. Five days in a row, see? You could go to the seaside.
+Fermo signed my file, the one for Milo. His signature's on it. But it took him forty minutes, I waited outside.
+A hundred and twenty hours.
+The sea, what's it like, do you remember?
+Yeah, yeah, working.
+:: uff_dario3
+I redid the sums. A hundred and six years. If I skip my break, a hundred and four.
+Don't skip it.
+The coffee's rubbish anyway.
+I was a teacher. Primary. On the last day there were four of us in the class, me included. I did the register anyway.
+When the school closed I applied here. I thought: if I'm on the inside, I'll get to see him. Clever.
+Four, me included.
+I won't skip it, the break. Promise.
+See you later.
+:: uff_dario4
+Can I ask you something stupid? Last night I dreamt about my mum. She was there in the kitchen telling me off.
+But we don't dream. I mean, it's in the contract.
+You must have dozed off.
+Yeah, exactly. Exactly.
+The thing is, I didn't wake up. She was telling me off and then I was here at my desk. There wasn't the bit in between where you wake up.
+Forget it. Really.
+She was saying I should put my woolly vest on.
+Where do you reckon my mum is?
+:: uff_dario5
+Oh, if you're leaving early today, tell me. No, actually. Tell me afterwards.
+You've got a look on you, Ivo. Like a kid at school about to say a swear word.
+Later, later.
+Good luck, then.
+I'm staying here. Somebody has to.
+:: uff_dario_g
+Dario. There was a yellow jumper.
+This big? With the patch on the elbow?
+He said it's too small for him. He was drawing.
+Drawing. Drawing what?
+Eyes. A whole exercise book.
+He takes off his glasses. Cleans them, holds them up to the light, cleans them again.
+Thanks. Sorry. Go on, go on, you'll be late.
+:: uff_dario_g2
+I sewed that patch on myself. It's crooked, did you see? It's crooked.
+Eyes open, you said. It's because when he was little I'd tell him: if you're scared, open your eyes, monsters are only there when you shut them. What an idiot.
+I don't know if I'm allowed to say it but I'm happy. Everything hurts and I'm happy.
+Now I know where he is. Roughly, but I know where he is.
+Was he good at drawing? No, doesn't matter.
+Go on, Fermo's watching.
+:: uff_fermo0
+Lenti. Your tie.
+Yes, boss.
+Yes boss what? Tighten it.
+Don't let them tell you anything down there. You talk, they listen. If you start listening, you'll be there all night.
+Still here.
+Off you go.
+Your tie, Lenti.
+:: uff_fermo1
+I read your report. Twice.
+Is there a problem?
+No. That's why I read it twice.
+What was the lady like?
+What lady?
+The one with the roast. I'm told she's well made.
+He turns his wedding ring on his finger. He wears it under the glove.
+That isn't a work question. Forget it.
+Get to work.
+I've already said goodbye to you.
+Don't stand in front of me.
+:: uff_fermo2
+At Stillsea the level has risen by four millimetres.
+It happens.
+No.
+I went there on my honeymoon, to the sea. The real one. It had rained all week and my wife said that was better because we stayed in the room.
+Why am I telling you this?
+Four millimetres, Lenti. I measured them myself.
+Off you go.
+Four.
+Don't look at me like that.
+:: uff_fermo3
+Are you married, Lenti?
+No.
+Good. Off you go.
+When it was the families' turn, they offered to exempt her. I said no. I said I didn't want favours.
+I fastened her Veil myself. She trusted the way I tie knots.
+Did you hear something, Lenti?
+No, boss.
+Nor did I.
+I didn't want favours. It's in the minutes.
+Back to your desk.
+We've already discussed this. No, we haven't.
+:: uff_fermo4
+Where have you put your right hand?
+In my pocket.
+Take it out. Off you go.
+He doesn't move until I've gone past.
+Eighty-eight thousand and sixteen. Third row. I've never been.
+You're in a hurry. Go slowly, I have to keep up.
+I'm watching you.
+Off you go.
+After you.
+:: uff_scrivania
+My desk. I unlock the drawer.
+A sheet with five lines in pencil.
+A sheet with five lines in pencil. I rub one out.
+Three left.
+Two left.
+One left.
+:: uff_crollo
+The form is on top of the five lines. “Inventory, Archive. Auditor's signature:” and a blank space.
+I sit down to sign. The chair is warm.
+The pen won't write. I warm it with my breath, scribble circles in the margin.
+I rest my head on my arm. Just a moment, while it warms up.
+:: crollo4
+IV
+The Archive
+Cold. Old paper.
+I touch my face. There's nothing over my eyes.
+:: uff_scrivania6
+On the desk there's a rectangle with no dust, the size of a sheet of paper.
+The drawer is open. The sheet is still there. Five lines rubbed out.
+There's a sixth. It's my handwriting, but I didn't write it.
+“Wake up”.
+
+:: tet_bidone
+A bin half full of rainwater. Fag ends floating in it. Counting them, I smoke more than Brace.
+:: tet_brace1
+How did you get up here?
+The stairs. You?
+You need a badge up here.
+Do you want me to go, or do you want a cigarette?
+I take one. It tastes of nothing.
+Yeah. Mine too.
+:: tet_brace2
+You're good at reports. I read one.
+How did you read it?
+Over your shoulder, how do you think.
+She flicks the fag end over the edge. I wait to hear it land. After a while I stop.
+:: tet_brace3
+What did you sell?
+I don't remember.
+Yeah. That's how it works.
+It was to get in.
+You said that last time too.
+What last time? We've known each other two months.
+She doesn't answer.
+:: tet_brace4
+Are you eating?
+What's that got to do with anything?
+Nothing. What did you eat yesterday?
+...Yesterday.
+Doesn't matter. Just making conversation.
+:: tet_brace5
+Last one, eh.
+You don't look happy.
+I'm cold.
+You've got no shoes on.
+That's not why.
+:: tet_brace6
+Look down.
+I look down. At the tenth floor the windows stop. At the ninth the building stops too.
+Remember what it was like, keeping your feet on the ground? I don't mean it as a figure of speech.
+Go down the inside.
+I'll wait for you at the bottom.
+:: qui_quadro
+Her portrait. Eyes open.
+:: qui_quadro2
+Her portrait. Eyes closed.
+:: qui_visita
+Lenti. Your cot shows as used this morning. Without an assignment.
+I was checking something.
+Good. I like it when you check.
+You were in Sunday. They can hear the clock up here now, you know? Floor twelve complained.
+Stillsea. They tell me people are getting their feet wet. That never used to happen.
+Nobody sells anything at the Market any more. What do you go there for, to watch them sitting?
+You went back to the Market. I hope you didn't buy anything. You've got the face of a buyer.
+The Archive is empty, Lenti. There's nothing left to inventory. You did the inventory.
+I've never been down. They tell me it's like here, but more comfortable. What do you say?
+That it's more comfortable.
+Then that's fine.
+I don't write it down anywhere, don't worry. I just remember it. I have a good memory.
+Do you know what I think? That you get attached to places. It's not a flaw. I'm saying it for your sake.
+The cot is for work, Lenti.
+Welcome back. Again.
+Your shoes are dirty. I won't ask what with.
+:: qui_vai
+They're expecting you in the Veil Room.
+Have you forgotten something?
+No.
+Forgetting happens. It's part of wellbeing.
+May I ask you something, Lenti? Why do you hold your cup with both hands?
+To warm them up.
+Ah. And do they warm up?
+At the end of the corridor.
+Take your time.
+You have a nice walk, you know. I always know when it's you.
+:: qui_rapporto
+Welcome back. Will you leave me a couple of lines on the desk first? Your desk, not mine.
+Short is fine. I like the way you use commas.
+Not out loud, Lenti. Out loud people say things that can't be corrected afterwards.
+Did you know I keep them all? In a drawer, in date order.
+I read the last one twice. There was a word crossed out so well that I wanted to know what it was.
+The two lines, Lenti.
+I'll wait, I'll wait. It's something I'm good at.
+The form first, then you can tell me.
+:: qui_rap4
+Welcome back. The Veil Room tells me your Veil was in the wash. So I don't know how you managed.
+Welcome back. The Veil Room tells me your cot stayed made. The Veil folded, just as they'd left it.
+The two lines on the desk, whenever you like.
+:: qui_0
+Lenti, come in. Close the door. How are you?
+Fine, thank you.
+Are you sleeping?
+Enough.
+I ask everyone, don't worry. From today you go down on your own. Do you feel up to it?
+Yes, Director.
+They're ordinary people, you know. They get a little confused, ask questions, and ask the neighbours. You talk to them, calm them down, come back up. The way you always did with Fermo.
+Let's do a trial first, so you can warm up. Veil Room, the cot at the end.
+:: qui_1
+Right. District One. An elderly gentleman, Pace. Olmo Pace. For a week now he's been telling people it isn't Sunday.
+And what is it?
+Sunday.
+Have a word with him. He's a widower, or rather, he was. They're fine now. I wouldn't want it all spoilt over something silly.
+Oh, and if you pass the clock tower, check it's in order. I care about it.
+PACE OLMO, 71. District One. Says it isn't Sunday.
+:: qui_2
+The clock in Sunday is making a noise. Had you noticed?
+No.
+I'll send someone. Tell me, do you know Stillsea? The sea is very good for you. There's a lighthouse keeper who switches the light on and off at night, nobody knows for whom.
+For the boats.
+There are no boats. Get her to stop, nicely. She's a capable woman.
+SALIS BRUNA. Lighthouse. Signals, at night.
+:: qui_3
+Sit down. Oh, no, they've taken the chair away. Sorry.
+There's counterfeit currency going round the Market. Hours nobody ever worked. The man responsible is someone called Lotto, a real charmer. I need the credit ledger, the big one. And Lotto, if you find him.
+And what do people at the Market say?
+They're happy. That's the trouble.
+LOTTO ZENO. Fake hours. Bring back the ledger.
+:: qui_4
+You're pale. Have you eaten?
+Yes.
+What?
+A sandwich.
+Good. I'll give you something quiet: an inventory. In the Archive we keep some old material nobody uses any more. There's a form to sign and then they'll take care of it.
+One of them is a bit persistent, he lives under a bed. Sign anyway.
+I had the form put in your drawer, so you won't lose it.
+Archive. A form to sign. Someone lives under a bed.
+:: qui_5
+Lenti, this one is delicate. Do you remember Tullia Arena?
+She was transferred.
+She's in the White. She won't cooperate. I thought of you because you knew each other, perhaps a friendly face makes it easier. There's a switch, next to the bed. She won't feel a thing.
+And afterwards?
+Afterwards I'll promote you. You deserve it.
+ARENA TULLIA. White Ward. A switch.
+:: qui_5b
+Lenti. Have you heard about the faults? The clock, the lock, the scales. Now the pendulum.
+I've heard.
+You were there all four times. You're unlucky.
+She smiles. She waits for me to say something. I say nothing.
+Go to the White Ward. Tullia Arena, you remember her. There's a switch next to the bed. Fermo will go with you, so you're not alone.
+ARENA TULLIA. White Ward. A switch. Fermo is coming with me.
+
+:: vel_altri
+A colleague. He's got a crumb on his chin. He had it last week too.
+On the bedside table there's half a glass of water. The level doesn't go down.
+He sleeps with his mouth open. I put my ear close: nothing.
+The crumb is still there.
+I pull up his sleeve. The wrist has no veins, or I can't see them in this light.
+:: vel_infermiera
+Lie down, tell me when you're comfortable.
+The clock? No, it doesn't work. They all come like that, stopped there.
+At seventeen minutes past four.
+It's the model.
+Do you know what the first ones were called? Not Veils. Andrelline. It said so on the box. Then they changed the box.
+Your colleague next to you? He got here before anyone. I've never seen him get up, but I only do days.
+And who's here at night?
+Days.
+You wanted to put yours on yourself, remember? Your hands were shaking. I asked if you were cold.
+When?
+Sorry. I mistook you for someone else.
+Whenever you're ready.
+Breathe through your nose.
+The cot at the end, your one.
+:: vel_inf6
+You're already lying down.
+Shall I tuck you in?
+Sleep.
+He's asleep.
+:: vel_usa
+My cot. The Veil is still folded on the pillow, they haven't called me today.
+:: vel_visita
+My cot. The Veil is folded on the pillow. Nobody called me.
+I take it anyway. The stitches still know where I've been.
+Sunday.
+Stillsea.
+The Market.
+The Archive.
+Leave it.
+:: vel_novisita
+I fold it back the way I found it. One flap was on the right, I put it back on the right.
+:: vis_dom
+I
+Sunday
+The bells. This time they keep going.
+:: vis_mar
+II
+Stillsea
+A wave comes over my shoes. I take a step back, like an idiot.
+:: vis_mer
+III
+The Hour Market
+There are fewer people. Some are sleeping under the stalls, heads on the sacks.
+Someone barges into me. They say sorry, like the first time, without turning round.
+:: vis_arc
+IV
+The Archive
+It's warmer. Someone left a door open, at the far end.
+:: vis_scendi
+I lie down. Nobody counts for me. I count, and go wrong after six.
+:: vis_sveglia
+The alarm clock ticks. If I wind it, it'll pull me up.
+Wind it.
+Not yet.
+:: vel_usa4
+The Veil isn't there. The crease is still on the pillow.
+I sit on the cot waiting for someone to bring it. Then I lie down, it's the same thing.
+:: vel_usa6
+I try to pick up the Veil. It's sewn to the pillow.
+:: vel_scendi
+I lie down. Ten, nine, eight.
+:: vai_1
+I
+Sunday
+Roast, somewhere. Bells.
+:: vai_2
+II
+Stillsea
+There's no wind. It takes me a while to realise the sound is missing too.
+:: vai_3
+III
+The Hour Market
+Someone barges into me and says sorry without turning round.
+:: vai_4
+IV
+The Archive
+Cold. Old paper.
+:: vai_5
+V
+The White Ward
+Everything is white. I have to look at my shoes to work out where the floor is.
+
+:: pro_cartello
+The form.
+What form?
+It's through there. No form, no entry.
+I can't fill it in for you. I only file.
+A young lady came through before you. Arena. She folded it in four and said sorry to it.
+Through there, the form.
+Without it, there's no record of you even coming in.
+In triplicate.
+:: pro_cartello2
+All right. The way out is down there.
+There's a hole.
+Not on my records.
+He says it with his eyes closed.
+:: pro_cartello3
+Down there. Go on, go on.
+Scared? So was I, the first time. Then I stopped looking and it went away.
+I'm nobody, mind. Don't listen to me.
+Down.
+Nobody's telling you anything.
+You'll get across fine.
+:: pro_modulo
+Training. Of course.
+:: pro_tunnel
+I don't think this was meant to happen.
+:: pro_brace
+You took your time.
+Who are you? This is a restricted area.
+Yeah, that's why nobody could get out. Brace.
+You're not on the list.
+I don't think I'm on it. Have you got it in your pocket?
+Got what?
+The thing you keep under the mattress.
+Nobody knows that. I haven't told anybody.
+I don't know what you're talking about.
+Good, like that. Always say that.
+She holds out a hand. It's bandaged.
+Shake it.
+“Who sent you?”
+:: pro_trappola
+Someone who's cold sent me. Come on, my arm's getting tired holding it up.
+:: pro_stringi
+It's burning hot.
+I'm up on the roof, if you want a smoke. And do what they tell you, all right? Don't get yourself thrown out right now.
+The strip light. My colleague's crumb.
+A barefoot woman. She knew about the pocket.
+:: pro_brace_rip
+Go.
+Go on.
+See you upstairs.
+:: rientro
+The strip light. My mouth is dry.
+:: rientro4
+My cheek is on the form. The signature space is filled in: mine, already dry.
+Down there I'd torn it in two.
+:: rientro_vis
+The strip light. The colleague next to me has turned his head the other way. Before, he was facing this way.
+The strip light. The nurse is writing on a sheet. When I sit up she turns it over.
+The strip light. My hands are cold and my fingers won't open straight away.
+The strip light. Nobody asks me where I've been.
+The strip light. I put my shoes back on. They were already tied.
+The strip light. I fold the Veil, flap on the right.
+:: rap1
+FORM 7. District: Sunday. Resident: Pace Olmo.
+Resident's condition.
+Calm.
+Not at home.
+He's right.
+:: rap1c
+I write it. Then I go over it with the pen until the paper tears.
+:: rap1d
+Condition of structures.
+Normal.
+Slight wear.
+:: rap2
+FORM 7. District: Stillsea. Resident: Salis Bruna.
+Light signals.
+Ceased.
+Faulty lamp. Replaced.
+I saw no signals.
+:: rap2d
+Sea level.
+Unchanged.
+Within limits.
+:: rap3
+FORM 7. District: Market. Resident: Lotto Zeno.
+Ledger.
+Delivered.
+Lost in a fire.
+Never found.
+:: rap3d
+Auditor's expenses.
+None.
+One.
+:: rap3f
+What kind, the form asks. I can't remember.
+:: rap4
+FORM 7. District: Archive.
+Items removed.
+All.
+Some. The rest were on strike.
+None.
+:: rap4d
+Notes.
+(leave blank)
+Slept badly.
+Who do these forms go to?
+:: rap4g
+The ink is still wet. Under my line another one forms, on its own, slowly.
+“To you”.
+:: rapfine
+Signature, stamp. I post it through the slot.
+:: rapglitch
+The light goes. Comes back.
+Dario is talking. Nobody stopped.
+:: rapglitch5
+Beds. They were beds, in rows.
+No. Desks.
+
+:: crepa
+I take it out. I look for a spot where it'll go in.
+One.
+Two.
+Three.
+Four.
+Five.
+
+:: rea_vecchia_b
+If you're hungry, the apple man is over there.
+In the evenings we stand round the bins. Hardly anyone says anything. But we count each other.
+He laid floors, my husband. The Tower's too. Once the job was done he never wanted to go in again: they walked about barefoot, he said, and nobody looked down.
+Cover up.
+Yesterday there were thirty-one of us.
+Go on, it's getting dark.
+
+:: pro_cart_occhi
+A sign. “The way across is there. You're just looking at it too hard.”
+Underneath, smaller: “To not look, hold {occhi}. Not forever, they sting.”
+On the back, in pencil: “The hole lasts as long as you stare at it. The rest lasts as long as you hold {occhi}.”
+“You're just looking at it too hard.”
+“Hold {occhi}.” Someone has drawn a closed eye next to it.
+:: pro_cart_occhi0
+A sign. “Reserved for those who have handed in the form.”
+“Reserved.” Beyond it there's only a hole.
+The sign faces the other way, towards the hole. Nothing else is written on it.
+:: pro_cart_caduta
+Someone has added a line to the sign. “Anyone who opens their eyes halfway is asked to start again.”
+“You can walk without seeing. Hold {occhi} until you feel the carpet.”
+“Anyone who opens halfway is asked to start again.”
+“Hold {occhi}.” It's underlined twice.
+:: pro_caduta
+I opened my eyes. There was nothing underneath any more, and then I was back here.
+:: pro_cart_dopo
+A sign. “See?” Someone has crossed out the question mark.
+Underneath: “This also applies to certain walls. And certain gentlemen: those who don't look, as a rule, don't get looked at.”
+“This also applies to certain walls.”
+“Those who don't look, as a rule, don't get looked at.”
+
+:: pro_cart_lotta
+A sign. “Please be advised that things only hit the ones who see them coming.”
+Underneath: “Forms, once you understand what they want, wake up on their own. If you're in a hurry, there are your hands. It's not the same thing.”
+On the back: “Blinking is permitted ({occhi}). Afterwards, eyes need a moment.”
+At the bottom, in pen, different handwriting: “The shiny ones you don't dodge. You close your eyes when they're right on you. Talking goes better after.”
+Underneath, smaller, same pen: “If your hand shakes: hold {menu} to move slowly.”
+In the corner, in pencil, almost rubbed out: “Talk to the big ones when they breathe out.”
+“Once you understand what they want, they wake up.”
+“Blinking is permitted.”
+“The shiny ones you don't dodge.”
+“Hold {menu}, slowly.”
+“When they breathe out.”
+
+:: atr_lucilla_t
+I saw you looking at the plaque. Arena did too, she counted the holes with her finger.
+Seven.
+Seven, yes. On Mondays they come to dust it and I turn the other way. I don't know why. I just feel like turning round, like when someone's getting undressed.
+
+:: uff_dario1p
+How did the trial go? Did you get lost?
+A bit.
+My first time I stood in front of a sign for two hours. It kept asking me questions.
+Sunday... It's a nice place, they say. The ones with families go there. I mean, they give them families.
+Oh, if you see a school playground, give me a shout. Look, I don't even know why I'm telling you, they're closed on Sundays.
+Go on, go on. I'm here.
+Watch out for the cake shops. Fermo can tell from your breath.
+Will you tell me about it after?
+:: uff_fermo1p
+I read what you wrote about the training.
+I haven't written anything yet.
+Exactly.
+Pace will offer you food. They all offer. Don't sit down.
+And if he insists?
+Stay standing and say it's lovely.
+I've been in that house, when they finished it. For the inspection. Nobody was there yet and the oven was already on.
+Standing, remember.
+What are you waiting for.
+Your tie's better. Almost.
+:: uff_fermo_c
+The lady with the ladle. You left her where she was.
+She wasn't bothering anyone.
+Copies don't make mistakes. This one burnt the roast, I read it in the gas consumption.
+He has the form in front of him. The pen hovers over the line and doesn't come down.
+I've run out of ink. Off you go.
+:: uff_fermo_b
+Someone is transmitting from Stillsea. Short, long, short. For twenty minutes.
+A fault.
+In our code that's an R. It means received.
+Received by whom?
+That's what I'd rather not have to write.
+:: uff_fermo_z
+At the Market they've sat down on the ground. All of them. I went down myself to get them up.
+And did they get up?
+One of them made room for me.
+He waits for me to ask whether he sat down. The back of his trousers is marked with dust.
+:: tet_brace3p
+Now they're sending you where you have to pay.
+I know.
+What's in your pocket?
+A few hours. Not much.
+Those aren't what they'll ask for.
+Last night there was a light, way over there. Three flashes. I answered with my lighter.
+You could see the lighthouse from here, you know. I used to watch it when I got sick of the windows.
+If they make you choose between two things, look at the one they're not showing you.
+Meaning?
+Meaning the one they're about to take.
+Go on, they're closing.
+Keep your pockets shut.
+:: tet_rip1
+Go on, they're looking for you.
+Still here? Watch the pigeons, then. The grey one's called Fermo.
+They're all grey.
+Right, and not one of them is moving.
+The fag end in your hand finished ages ago. You're still pulling on it.
+Windy.
+Go down, go on.
+:: tet_rip2
+The old man with the roast fell asleep in his chair. His neck'll hurt tomorrow. I envy him.
+You told him it was Sunday. Did he thank you?
+He gave me a slice of cake.
+When you were little you counted lit windows to get to sleep. You got as far as four hundred and seventeen.
+Who told you that?
+Who else knew?
+Those ones over there always light up the same. Look. Fourth row, now. There.
+I don't miss you, if that's what you want to know.
+Now the sixth row. There.
+:: tet_rip3
+Arena used to come up here. She'd lean against the hut and count the stairs out loud. I said hello to her twice.
+And her?
+She said: it's windy.
+Do you count the stairs?
+No.
+Me neither. I just get there.
+You're walking round with a hole in you, you know that?
+Go down. What's missing isn't up here.
+:: tet_rip4
+You burnt a book. And when you were little you used to cover them.
+The one with the hat, they haven't let you see him again, have they?
+She gave it back, the jar. You walk less crooked.
+Every so often you stop with your hand in mid-air, like you're looking for your glasses. That's where it's missing.
+I remember hunger. It starts here, then you want to pick a fight.
+With who?
+With the first person who walks past. Then you eat and say sorry.
+I could do with an orange. Just like that, stringy bits and all.
+Go down. Say hi to the one under the bed for me.
+:: tet_rip5
+Last night someone screamed, three floors down. Then they laughed. What a lovely noise.
+You signed it against the wood. It came out crooked.
+After the fifth, whatever happens, you keep going down.
+Down where?
+Promise or not?
+Promise.
+I've saved you the last cigarette. We'll smoke it when it tastes of something.
+Go on, I don't like looking at your back.
+I'm cold, I told you.
+:: qui_vai1
+Mr Pace is the type who offers. Do accept a taste, it'll relax him.
+What did you do on Sundays, when you were little?
+I don't remember very well.
+Then you'll like it.
+I chose the bells myself. I listened to eleven hundred. Some of them were sad.
+The same cot as before.
+Off you go, Mr Pace eats late.
+:: qui_vai2
+You won't need a swimming costume at Stillsea.
+I only see that lighthouse's light written down, in the reports. On, off, on. It's so tidy. I'm a little sorry.
+Mrs Salis has a daughter. Don't mention her, if you can help it.
+And if she mentions her?
+Nod. You nod very well.
+The sea is waiting for you. So to speak.
+The cot at the end.
+:: qui_vai3
+Don't haggle at the Market. They take offence if you don't haggle, but don't haggle.
+Is your beard growing? No, you're right. What a question.
+I'm told they even sell yawns down there. Describe one to me when you get back.
+The ledger, the big one.
+Don't buy anything, Lenti.
+:: qui_vai4
+Have you got the form? Initials are enough, no need for your full name.
+I've never had a nightmare. They explained to me how they're made. All that work for just one night.
+Wrap up, it's a basement.
+Is it cold?
+That's what it says on the door.
+The drawer, Lenti. The form is there.
+One signature and back you come.
+:: qui_vai5
+The switch is next to the bed, at the right height. I had it measured.
+Do you know an Amalia?
+No. Who is she?
+Nobody. It came into my head and I don't know from where.
+This is the last time I'll ask you, then you can rest.
+The last of how many?
+What a lovely question. I'll make a note of it.
+Arena won't feel a thing.
+Go on, Lenti. We'll have a coffee afterwards.
+
+:: gesti_cli
+She scratches a knee.
+She counts to ten. Then starts again from one.
+She yawns. Sleep doesn't come, though.
+She sits cross-legged on the floor. Gets up again straight away.
+She hums two notes. Always the same two.
+She pulls her nightie down over her knees.
+She looks at Dad. Dad looks at the needle.
+
+:: gesti_veglia
+A nod. I nod back.
+A sentence starts, then a shake of the head, and it's dropped.
+A look at my shoes. They're dry. It's raining outside.
+We stay quiet. It isn't even bad.
+Something muttered, not to me.
+I had a question. While I was looking for it, it went.
+A shrug. I shrug too.
+We've said everything for today.
+I yawn. I've never seen anyone else in here do it.
+A glance at the clock. Seventeen minutes past four. Nothing strange about it, apparently.
+
+:: gesti_tor
+Not moving.
+I step to the side. Almost disappears.
+The same gesture, from the start, and from the start.
+The face is well printed. Up close you can see the dots.
+The sound of paper when the air shifts.
+Saying something, very quietly. The lips are drawn shut.
+Out of words. The eyes still follow me.
+I touch it with a finger. Warm, like things left under a lamp.
+
+:: gesti_dom
+A smile. I smile back, then don't know how to stop.
+A look at the sun, then at me, as if I'd brought it.
+The bells ring. We wait for them to finish and they don't.
+A dress straightened that was already straight.
+They'd like to offer me something. They look around and can't find anything I haven't already refused.
+A pigeon walks between us. We both watch it.
+An arm scratched, thought over.
+I've been greeted twice already. I'm greeted again.
+Nothing more. People don't say much on a Sunday.
+A sniff at the smell of roast. I do it too.
+
+:: gesti_mar
+A look at the water. I look too.
+Sand brushed off the fingers, one grain at a time.
+Nothing more. I notice I'm breathing more slowly.
+A point far away. I can't see what.
+They heard something. No, nothing.
+Room made for me, without a glance.
+A gull flies over. We wait till it's done.
+A sigh. It counts as an answer.
+Two notes hummed, always the same ones.
+A shake of the head, but not at me.
+
+:: gesti_mer
+A look at my pockets.
+Lips moving: counting. I don't interrupt.
+Someone walks between us and for a moment we can't see each other.
+A gesture: busy.
+An ear cocked towards the boards.
+I'm sized up, a figure arrived at, kept quiet.
+A look behind me. I turn: nothing.
+About to say something, then the mouth closes and we save a minute.
+A nod at something I said earlier.
+A glance at the wrist. There's nothing on the wrist.
+
+:: gesti_arc
+The voice drops until nothing is left.
+A step aside to let me past. I wasn't going past.
+Listening to the dark at the far end. I listen too.
+A look at the pocket where I keep the form.
+A small noise, then an apologetic nod.
+Nothing said. On a shelf, something rolls onto its side.
+Dust blown off. More comes down.
+Counting something, starting again.
+My hands get cold. I put them in my pocket, the one without the form.
+Staying put. I take a step back; one step forward, to keep the distance.
+
+:: gesti_bia
+A look at my mouth, as if something should come out.
+A nod. I hadn't said anything.
+About to speak, then forgetting.
+Staring at a spot on the wall. It's as white as the rest.
+A trolley goes by, far off. We turn together.
+An attempt at my name. It stops at the first letter.
+A finger moving in time. To what music, I don't know.
+A smile, then a check whether I saw it.
+The strip light hums. For a while it's the only one talking.
+A touch at the temple, where the band left a mark.
+
+:: gesti_rea
+Shoulders hunched against the cold. I hunch into what I've got.
+A cough, an apologetic hand.
+A look at the marks on my wrists, then away.
+Feet stamped on the ground. I stamp mine too, they hurt.
+Breath makes a cloud. Mine too.
+A nod.
+Fingers blown on.
+A sniff.
+There's nothing else to say. We stay close because it's warmer.
+A look up, at the Tower. There's a lit window.
+
+:: gesti_nuc
+A look up. The stars have moved.
+The water makes its noise. We listen to it.
+A wave hello, even though I'm right here.
+A point at something in the water. A reflection, I think.
+Waiting. Nobody's in a hurry here.
+Sitting on the edge a moment, then getting up.
+Breathing quietly, like someone trying not to wake somebody.
+A look at my hands. I've still got the key.
+
+:: uff_impiegata5
+The one who was always walking. Monday he sat down. Wednesday there was the box.
+I'm keeping a 12-B for him. I had one left over, I'd promised him.
+The tape on the door, this morning it wasn't there any more. I don't know if I opened it or somebody else did.
+If I sit down, will you tell me?
+I've got the 12-B, if he comes back.
+
+:: uff_scatola1
+A box next to the chair. Inside: a mug with a broken handle, last year's calendar, a phone charger.
+On the lid, in marker: MARINI. Underneath, smaller: “-4”.
+The mug has a lipstick mark on the rim.
+Nobody's come to pick it up.
+
+:: uff_scatola2
+Another box. Sealed with tape, wound round twice.
+BASSI, -4. Somebody's left a sandwich on top, still in its paper.
+The sandwich is gone.
+One corner's squashed. Somebody sat on it.
+
+:: uff_scatola3
+A box. A folded jumper, a photo turned face down against the bottom.
+FERRI, -4. I don't turn the photo over.
+The jumper smells of mothballs.
+Somebody's moved the chair, so as not to trip over it.
+
+:: uff_scatola4
+The box of the one who was always walking. On top there's a tie, the knot already done.
+No name on the lid. A sum in pencil: eleven thousand divided by three hundred and sixty-five, equals thirty-one.
+I did it again. It comes to thirty. He's circled the thirty-one twice.
+The knot's the same as mine.
+Underneath, smaller, he's tried eleven thousand three hundred. Then he stopped.
+
+:: uff_dario5n
+Last night I went down. I think.
+Where?
+Downstairs. Level four. Then I was here at my desk, with my jacket on.
+There was an empty bunk. The pillow still had the dent of a head. I thought: he must've gone to the toilet. I swear, that's what I thought.
+The eyes were on the wall. I counted six. Then I don't remember.
+Somebody had drawn eyes on the wall. Lots of them. I counted six, then I don't remember.
+You've got a look on you, Ivo. Like a kid at school about to say a swear word.
+Later, later.
+Good luck, then.
+I'm staying here. Somebody has to.
+
+:: dar_inizio
+The floor's empty. Only the vending machines are on.
+Twenty minutes. The ones from the raise, I've saved them all. Tonight I'm using twenty.
+
+:: dar_occhi
+No, no. If I shut them I'll fall asleep right here, and then who's going to wake me.
+
+:: dar_scrivania
+Under the glass on the desk, a photo: a little boy in a yellow jumper, one sleeve longer than the other.
+An old class register. The last page has four names. Next to every one, in pencil: “present”.
+Three years I've kept it in the drawer. I don't write anything in it, I just open it.
+The photo, the register, a pen with no cap.
+Later. First I'm going down.
+
+:: dar_ivo
+Ivo's desk. The chair's pushed in neatly, the way he does it.
+He's already put the report in. He always signs right at the bottom, up against the edge, so nothing else fits underneath.
+Ivo, if you come by now, don't tell anyone. Not even me.
+He's alright. I think. He doesn't eat much.
+A mug, dry at the bottom.
+
+:: dar_scatola
+A box. On top, a tie still knotted, as if you could just slip it back on over your head.
+He'd sat down, him. His back was hurting.
+I'm the one who told him: sit down a minute. I told him that.
+It wasn't just me. Everybody told him.
+Tomorrow I'll take him the box. Wherever he is.
+
+:: dar_fotocopia
+There's one sheet left in the paper drawer. “Staff found asleep on duty will be transferred to Level -4 with immediate effect. Personal belongings must be collected within the week.”
+Within the week. Collected by who?
+The photocopier warms up on its own, makes a noise, stops.
+Alright, alright.
+
+:: dar_macchinetta
+Eighty cents. No. Later, if there's time left over.
+In the glass of the machine there's a face. Glasses, crooked tie. It's his.
+Not that I ever have coffee at night. I don't know why, nobody sleeps anyway.
+Later.
+
+:: dar_orologio
+Seventeen minutes past four.
+It's broken. I've been telling Fermo for years. He says: and what do you need the time for.
+Twenty minutes. Starting now.
+The second hand moves. The others don't.
+
+:: dar_quiete
+Under the Director's door, the light's on.
+She never goes home either. Or she goes and comes back.
+What if I knocked? No.
+Inside, somebody is stirring a spoon in a cup.
+Easy, easy.
+
+:: dar_vetro1
+Behind the glass, the bunks. One on top of the other, in rows, all the way to the end. On the edge of each one there's a number.
+Ninety thousand three hundred and sixty-one. Sixty-two. Sixty-three.
+Like the register. You say the number and somebody answers present. Not here.
+In the first one, down low, there's a lady in a hairnet. Her mouth's a little open.
+Sorry.
+Next. Sixty-four.
+
+:: dar_vetro2
+This one's empty. The pillow still has the dent of a head.
+Ninety thousand three hundred and seventy-seven.
+He'll have gone to the toilet. Is there a toilet, down here? There must be.
+On the blanket there's a long crease, like when somebody gets up slowly so as not to wake anyone.
+I feel like I know him. The pillow, I mean. Idiot.
+Three hundred and seventy-seven.
+I'll come back later and see if he's back.
+
+:: dar_vetro3
+Three hundred and ninety. No, I've gone backwards. Three hundred and eighty-eight.
+There's so many. I knew there were a lot. You know it, and then.
+Further on.
+Each one's got a little green light. Only one's red.
+
+:: dar_fine
+At the end, above the bunks, the wall is drawn on. Eyes. Small, in pencil, every one of them open.
+Eyes. Ivo said eyes. A whole exercise book.
+He puts his hand on the glass, at a child's height.
+And who did these? Who draws on the walls, down here?
+One. Two. Three. Four.
+Five. Six.
+He doesn't say anything else. He counts with his lips.
+The desk, the photo under the glass, the light of the vending machines.
+But I didn't fall asleep. I was there. I was counting.

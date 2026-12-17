@@ -1,0 +1,373 @@
+:: arc_usciere
+if arc_fatto -> arc_usciere3
+if arc_us -> arc_usciere2
+set arc_us
+usciere: Deposito o ritiro?
+ivo: Ho un ordine della DREAN.
+usciere: Faccia vedere. «Tutti». Mh. Li hanno contati?
+ivo: Non credo.
+usciere: No, si vede. Una volta venivano a ritirarli, sa? Uno per uno, col nome. C'era la fila. Certi se ne vergognavano e mandavano la zia.
+usciere: Per la scuola deve passare dalle corsie. La porta ha le rotelle, i numeri stanno sui leggii. Attento che non sono stampati bene.
+end
+:: arc_usciere2
+--
+usciere: Le corsie sono di là. Se sente masticare, cambi corsia.
+--
+usciere: Li fabbricavamo noi, una volta. C'era un laboratorio. «Cadere» lo faceva uno solo, il più bravo: ti svegliavi sempre un metro prima.
+--
+usciere: Il primo incubo della lista, lo sa di chi era? Di una bambina in clinica. Non dormiva per paura di farlo. Non l'ha mai fatto, poverina: è rimasto intonso. È ancora nella sua busta.
+--
+usciere: Non chieda di aprirla. Non ce l'ho io. Ce l'ha lei.
+~~
+usciere: Prego, di là.
+usciere: Firmi quando esce. Se esce.
+usciere: Silenzio nelle corsie, grazie.
+==
+end
+:: arc_usciere3
+--
+usciere: La sente? Era la campanella. Mi sono tutti passati davanti senza firmare.
+--
+usciere: Trent'anni di registri puliti. Guardi qua: una ditata. Che meraviglia.
+~~
+usciere: Prego, prego. È aperto.
+usciere: Deposito o ritiro? No, scusi, l'abitudine.
+==
+end
+:: arc_bacheca
+if _ab -> arc_bacheca2
+- SINDACATO. Assemblea alle 21. Si chiede: il buio due volte al giorno. Si chiede: cinque minuti di ricordo la mattina.
+set _ab
+end
+:: arc_bacheca2
+- SINDACATO. Assemblea alle 21. Si chiede: di chi è il turno. Si chiede: se c'è ancora qualcuno.
+set _ab 0
+end
+:: arc_picchetto
+if arc_fatto -> arc_picchetto2
+--
+nessuno: Io facevo «uno in fondo alla stanza». Trent'anni.
+ivo: E cosa faceva?
+nessuno: Stavo in fondo alla stanza.
+--
+nessuno: C'era chi accendeva la luce e chi no. Quelli che non accendevano, dopo un po' mi parlavano. Delle cose loro, del lavoro.
+--
+nessuno: Uno mi ha chiesto scusa perché russava.
+~~
+nessuno: Sto qui.
+nessuno: Non mi giri le spalle, per favore. Mi ricorda il lavoro.
+nessuno: Scioperiamo in piedi, in fondo.
+==
+end
+:: arc_spaccio
+if arc_fatto -> arc_spaccio2
+--
+dente: Ciao. Di latte sono rimasto solo io. No, aspetta, ce n'è ancora uno.
+--
+dente: Io sono caduto per primo. Poi gli altri hanno fatto finta di niente.
+--
+dente: Mi hanno messo sotto un cuscino e al mattino c'era una moneta. Mi hanno venduto, in pratica.
+~~
+dente: Prendi, prendi.
+dente: Il gesso non si mangia. Io l'ho detto.
+dente: Torna quando vuoi.
+==
+shop archivio
+end
+:: arc_attore
+if _aa -> arc_attore2
+--
+nessuno: Zitto, zitto. Tocca a me. Com'è che iniziava?
+--
+nessuno: Ci riprovo. C'era un lampadario e io entravo da sinistra. Poi?
+--
+nessuno: In camerino la sapevo. La sapevo sul tram. C'era una signora che mi guardava le labbra.
+~~
+nessuno: Mi dia l'attacco.
+nessuno: Com'è che faceva?
+nessuno: Stanno aspettando, li sento respirare.
+==
+?
+> «Essere o non essere.» -> arc_att_a
+> «Dica quello che le viene.» -> arc_att_b
+:: arc_att_a
+~~
+nessuno: No, quello è un altro. Io entravo da sinistra.
+nessuno: No. Quello ha il teschio, a me davano un vassoio.
+nessuno: Me l'ha già detta, e non era.
+==
+end
+:: arc_att_b
+nessuno: Quello che mi viene.
+nessuno: Buonasera. Scusate, ho le mani sudate. Mi chiamo... no, questo no. Ho le mani sudate. Grazie di essere venuti.
+- In platea qualcuno batte le mani. Non vedo chi.
+set _aa
+level 1
+end
+:: arc_attore2
+--
+nessuno: Ho detto che avevo le mani sudate! L'ho detto e basta!
+--
+nessuno: E se domani la dimentico? Dico un'altra cosa. Pensa.
+~~
+nessuno: Ho ancora le mani sudate.
+nessuno: Applaudivano, vero? Non me lo sono sognato?
+==
+end
+:: arc_targa1
+if t1 -> arc_targa1b
+- «N. 1. Cadere.» Sotto, un numero: 3.
+set t1
+end
+:: arc_targa1b
+- «N. 1. Alzarsi.» Sotto, un numero: 4.
+set t1 0
+set t1b
+end
+:: arc_targa2
+if t2 -> arc_targa2b
+- «N. 2. Arrivare tardi.» Sotto, un numero: 8.
+set t2
+end
+:: arc_targa2b
+- «N. 2. Arrivare.» Sotto, un numero: 1.
+set t2 0
+end
+:: arc_targa3
+if t3 -> arc_targa3b
+- «N. 3. Essere visti.» Sotto, un numero: 2.
+set t3
+end
+:: arc_targa3b
+- «N. 3. Essere visti da qualcuno.» Sotto, un numero: 7.
+set t3 0
+end
+:: arc_portacodice
+? Tre rotelle.
+> 3 - 8 - 2 -> arc_cod_no
+> 4 - 8 - 7 -> arc_cod_no
+> 4 - 1 - 7 -> arc_cod_si
+> 3 - 1 - 2 -> arc_cod_no
+> Niente. -> arc_cod_niente
+:: arc_cod_no
+sfx danno
+- Di là qualcuno ride. Poi: ssst.
+end
+:: arc_cod_niente
+end
+:: arc_cod_si
+sfx leva
+- Le rotelle scattano. La porta si apre.
+set arc_codice
+end
+:: arc_portaok
+end
+
+:: arc_lettone
+if greg_firmato -> arc_lettone2
+- Un letto. Potrei passarci sotto in piedi.
+end
+:: arc_lettone2
+- Un letto. Sotto ci passerei in piedi. Per terra c'è un cerchio più pulito, della misura di una tazza.
+end
+:: arc_disegno
+- Sotto il bordo del letto, dove arriva la mano, un foglio piegato in quattro.
+- Un mostro viola sotto un letto, con una tazza in mano. Gli hanno fatto le ciglia lunghe, una per una.
+- Sopra: «QUESTO NON FA PAURA. FA FINTA.»
+set dis_4
+nota Disegno: il mostro con la tazza. «Fa finta.»
+call disegno_preso
+end
+:: arc_gregorio
+if gregorio_scelto -> arc_greg_fine
+if arc_fatto -> arc_greg_scelta
+if greg_visto -> arc_greg2
+set greg_visto
+gregorio: No no no. Non ci sono.
+ivo: Ti vedo i piedi.
+gregorio: Uffa.
+- Esce un pezzo alla volta. È grande come un armadio. In una zampa tiene una tazza.
+gregorio: Scusa, è che mi hai spaventato. Vuoi? È latte. È caldo, attento.
+ivo: Tu sei Gregorio.
+gregorio: Sì. È per il foglio, vero? Me l'hanno detto che arrivava uno col foglio.
+gregorio: Io avevo un bambino. Nel senso di lavoro. Tutte le sere dalle nove alle nove e un quarto, poi la mamma gli accendeva la lucetta e io staccavo. Elio.
+gregorio: Una sera mi fa: guarda che lo so che sei tu. Così, da sotto la coperta. E io non sapevo più che fare, allora abbiamo parlato di dinosauri.
+gregorio: Poi basta. Non so dov'è finito. Tu che giri, se lo vedi...
+ivo: Se lo vedo cosa?
+gregorio: Niente. Che glielo saluto. Tieni, portatelo via che ne ho altro.
+give latte
+end
+:: arc_greg2
+--
+gregorio: Di là c'è la scuola. Io non ci vado, c'è quella.
+--
+gregorio: A Elio gli piaceva il diplodoco. A me il triceratopo, ma dicevo diplodoco anch'io.
+--
+gregorio: Sai che la paura, se la fai bene, dopo lascia un posto caldo? Come quando ti alzi da una sedia.
+~~
+gregorio: Vuoi altro latte?
+gregorio: Io sto qui sotto.
+gregorio: Diplodoco.
+==
+end
+:: arc_greg_scelta
+gregorio: È suonata! Sono usciti tutti di corsa, uno mi ha pure pestato!
+- Dietro di lui c'è una valigia di cartone, chiusa con lo spago.
+gregorio: Io la valigia l'ho fatta. Così poi non perdi tempo.
+- Il foglio ce l'ho in tasca. La penna pure.
+foto arc
+?
+> Firmare. -> arc_firma
+> Strapparlo. -> arc_strappa
+:: arc_firma
+set gregorio_scelto
+set greg_firmato
+- Firmo contro il legno del letto. Viene storta.
+gregorio: Ok. Fa male?
+ivo: No.
+gregorio: Anch'io gli dicevo così.
+sfx stacca
+- Comincia dai piedi. Tiene su la tazza fino all'ultimo, per non versarla.
+add staccati 1
+sospetto -6
+ore 24
+-> arc_rientro
+:: arc_strappa
+set gregorio_scelto
+set gregorio_amico
+gregorio: E adesso?
+ivo: Non lo so. Che orario facevi?
+gregorio: Dalle nove alle nove e un quarto.
+ivo: Ecco.
+- Mi stringe. Mi manca l'aria. Odora di polvere e di biscotti.
+level 1
+sospetto 8
+-> arc_rientro
+:: arc_greg_fine
+--
+gregorio: Grrr. No. Grrrr. Così?
+--
+gregorio: Devo esercitarmi sulla porta che cigola. La faccio con la bocca.
+~~
+gregorio: Grr.
+gregorio: Iiiiih. Era la porta.
+==
+end
+:: arc_rientro
+quiete: Lenti, dormono male tutti. Venga su.
+-> rientro
+
+:: arc_milo
+if giallo -> arc_milo2
+milo: Sei il supplente?
+ivo: No. Cosa disegni?
+- Un occhio. Gira pagina: un occhio. Gira pagina.
+milo: Questo mi è venuto bene. Papà quando arriva deve capire qual è il mio letto, allora ce li metto sopra.
+- Le maniche gli finiscono a metà braccio. Giallo. Una toppa cucita storta.
+ivo: Non ti sta stretto?
+milo: Un po'. Però se lo cambio poi non mi vede.
+set giallo
+end
+:: arc_milo2
+if arc_fatto -> arc_milo3
+--
+milo: Le ciglia sono difficili.
+--
+milo: Il maestro diceva che se hai paura devi aprire gli occhi. Era mio papà, il maestro. Però a scuola lo chiamavo maestro.
+--
+milo: Io ne ho disegnati quattrocentosedici. Poi mi fermo perché finisce il quaderno.
+~~
+milo: Ancora uno.
+milo: Digli che sono in fondo a destra.
+milo: Non mi parlare che sbaglio la pupilla.
+==
+end
+:: arc_lavagna
+if _al -> arc_lavagna2
+- «Assenti: Lenti I.»
+set _al
+end
+:: arc_lavagna2
+- «Assenti: Lenti I., da anni 6.»
+set _al 0
+end
+:: arc_aulachiusa
+- Chiusa dall'altra parte.
+end
+:: arc_boss
+- Gesso. Segatura. Una mela dimenticata sotto un banco, da quanto.
+prof: Lenti.
+- Mi alzo prima di accorgermene.
+battle prof
+set prof_fatta
+if _r==1 | set prof_viva
+if _r==1 -> arc_boss_w
+- La porta dietro la cattedra è aperta.
+end
+:: arc_boss_w
+prof: Si sieda. No, vada pure. Vada. È ricreazione.
+end
+:: arc_cardine
+if arc_fatto -> arc_cardine2
+- Un pendolo. Batte troppo forte, si sente nei denti. In basso il legno è spaccato.
+?
+> Mettere la mano in tasca. -> arc_card_si
+> Lasciar stare. -> arc_card_no
+:: arc_card_no
+end
+:: arc_card_si
+call crepa
+set arc_fatto
+music archivio
+- Suona una campanella. Porte, porte, piedi che corrono.
+end
+:: arc_cardine2
+- Il pendolo sta rallentando.
+end
+
+:: arc_picchetto2
+--
+nessuno: Escono tutti. Hanno una casa a cui andare, loro. Io ho una stanza, e ci sto in fondo.
+--
+nessuno: Vado da quello che russava. Gli dico che non era mica tanto forte.
+~~
+nessuno: Adesso le spalle me le può girare.
+nessuno: Aspetto che spenga.
+==
+end
+
+:: arc_spaccio2
+--
+dente: È passato uno di corsa e mi ha chiesto se dondolavo. Ma io sono già caduto! Allora mi ha detto beato te.
+--
+dente: La moneta ce l'ho ancora io, sai. Non sapevo cosa comprarci. Sono un dente.
+~~
+dente: Chiudo tardi, oggi.
+dente: Prendi. Offre la moneta.
+==
+shop archivio
+end
+
+:: arc_milo3
+--
+milo: È suonata ma io resto qui. Se esco e lui arriva, non mi trova.
+--
+milo: A questo ho fatto anche gli occhiali. È papà. Gli occhiali sono facili, sono due tondi.
+--
+milo: Sono l'ultimo. Quando sei l'ultimo si sente il bidello che chiude, una porta alla volta.
+~~
+milo: Ancora un foglio e ho finito.
+milo: Quando lo vedi digli che la manica si è scucita un po'. Poco.
+==
+end
+
+// a occhi chiusi, la prima volta (eco in arc_letto)
+:: arc_eco
+- Da sotto il letto, a voce bassa: «Diplodoco.» Poi più niente.
+end
+// (12/12) la prima volta che il bambino della scuola tocca Ivo (stella in arc_scuola)
+:: arc_preso
+bimbo: Toccato!
+bimbo: Ho vinto io. Rifai la conta, dai. Da capo.
+- Sono di nuovo alla porta.
+end

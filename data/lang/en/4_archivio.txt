@@ -1,0 +1,201 @@
+// DREAN — English: data/script/4_archivio.txt (the Archive).
+:: arc_usciere
+Deposit or collection?
+I've got an order from DREAN.
+Let's see. “All of them”. Mm. Did they count them?
+I don't think so.
+No, you can tell. They used to come and collect them, you know? One by one, by name. There was a queue. Some were embarrassed and sent their aunt.
+For the school you have to go through the aisles. The door has wheels, the numbers are on the lecterns. Careful, they're not printed very well.
+:: arc_usciere2
+The aisles are that way. If you hear chewing, change aisle.
+We used to make them, once. There was a workshop. “Falling” was done by just one man, the best: you always woke up a metre before.
+The first nightmare on the list, do you know whose it was? A little girl's, in the clinic. She didn't sleep for fear of having it. She never did have it, poor thing: it's untouched. It's still in its envelope.
+Don't ask to open it. I haven't got it. She has.
+This way, please.
+Sign when you leave. If you leave.
+Silence in the aisles, thank you.
+:: arc_usciere3
+Hear that? That was the bell. They all ran past me without signing.
+Thirty years of clean registers. Look here: a fingerprint. How marvellous.
+Go ahead, go ahead. It's open.
+Deposit or collection? No, sorry, force of habit.
+:: arc_bacheca
+UNION. Meeting at 9 p.m. We demand: darkness twice a day. We demand: five minutes of memory in the morning.
+:: arc_bacheca2
+UNION. Meeting at 9 p.m. We ask: whose turn it is. We ask: whether anyone is still there.
+:: arc_picchetto
+I used to do “someone at the end of the room”. Thirty years.
+And what did you do?
+I was at the end of the room.
+Some turned the light on and some didn't. The ones who didn't, after a while, would talk to me. About their things, about work.
+One said sorry to me because he snored.
+I'm here.
+Please don't turn your back on me. It reminds me of work.
+We're striking standing up, at the back.
+:: arc_spaccio
+Hello. I'm the only milk tooth left. No, wait, there's one more.
+I fell out first. Then the others pretended nothing had happened.
+They put me under a pillow and in the morning there was a coin. They sold me, basically.
+Take it, take it.
+You don't eat the chalk. I did say.
+Come back whenever.
+:: arc_attore
+Quiet, quiet. It's my turn. How did it start?
+I'll try again. There was a chandelier and I came in from the left. Then?
+In the dressing room I knew it. I knew it on the tram. There was a lady watching my lips.
+Give me my cue.
+How did it go?
+They're waiting, I can hear them breathing.
+“To be or not to be.”
+“Say whatever comes to you.”
+:: arc_att_a
+No, that's a different one. I came in from the left.
+No. That one has the skull, they gave me a tray.
+You've already said that, and it wasn't.
+:: arc_att_b
+Whatever comes to me.
+Good evening. Sorry, my hands are sweaty. My name is... no, not that. My hands are sweaty. Thank you for coming.
+Someone in the stalls claps. I can't see who.
+:: arc_attore2
+I said my hands were sweaty! I just said it!
+And what if I forget it tomorrow? I'll say something else. Imagine.
+My hands are still sweaty.
+They were clapping, weren't they? I didn't dream it?
+:: arc_targa1
+“No. 1. Falling.” Underneath, a number: 3.
+:: arc_targa1b
+“No. 1. Getting up.” Underneath, a number: 4.
+:: arc_targa2
+“No. 2. Arriving late.” Underneath, a number: 8.
+:: arc_targa2b
+“No. 2. Arriving.” Underneath, a number: 1.
+:: arc_targa3
+“No. 3. Being seen.” Underneath, a number: 2.
+:: arc_targa3b
+“No. 3. Being seen by someone.” Underneath, a number: 7.
+:: arc_portacodice
+Three wheels.
+Nothing.
+:: arc_cod_no
+Through there someone laughs. Then: shh.
+:: arc_cod_si
+The wheels click. The door opens.
+
+:: arc_lettone
+A bed. I could walk under it standing up.
+:: arc_lettone2
+A bed. I could walk under it standing up. On the floor there's a cleaner circle, the size of a mug.
+:: arc_disegno
+Under the edge of the bed, where a hand would reach, a sheet of paper folded in four.
+A purple monster under a bed, holding a mug. Someone has given it long eyelashes, one by one.
+Above: “THIS ONE ISN'T SCARY. IT'S PRETENDING.”
+Drawing: the monster with the mug. “It's pretending.”
+:: arc_gregorio
+No no no. I'm not here.
+I can see your feet.
+Oh, bother.
+He comes out a piece at a time. He's the size of a wardrobe. In one paw he's holding a mug.
+Sorry, you made me jump. Want some? It's milk. It's hot, careful.
+You're Gregorio.
+Yes. It's about the form, isn't it? They told me someone was coming with the form.
+I had a little boy. For work, I mean. Every evening from nine to quarter past nine, then his mum turned on the night light and I clocked off. Elio.
+One evening he says to me: I know it's you, you know. Just like that, from under the covers. And I didn't know what to do, so we talked about dinosaurs.
+Then that was it. I don't know where he ended up. You get about, if you see him...
+If I see him, what?
+Nothing. Say hello from me. Here, take this away, I've got more.
+:: arc_greg2
+The school's through there. I don't go, she's there.
+Elio liked the diplodocus. I liked the triceratops, but I said diplodocus too.
+Did you know fear, if you do it properly, leaves a warm spot afterwards? Like when you get up off a chair.
+Want more milk?
+I'm down here.
+Diplodocus.
+:: arc_greg_scelta
+That's the bell! They all ran out, one of them even trod on me!
+Behind him there's a cardboard suitcase, tied with string.
+I've packed my suitcase. So you don't waste time.
+The form is in my pocket. The pen too.
+Sign.
+Tear it up.
+:: arc_firma
+I sign it against the wood of the bed. It comes out crooked.
+Okay. Does it hurt?
+No.
+I used to tell him that too.
+It starts from his feet. He holds the mug up till the very end, so as not to spill it.
+:: arc_strappa
+And now?
+I don't know. What hours did you do?
+From nine to quarter past nine.
+There you go.
+He hugs me. I can't breathe. He smells of dust and biscuits.
+:: arc_greg_fine
+Grrr. No. Grrrr. Like that?
+I need to practise the creaky door. I do it with my mouth.
+Grr.
+Eeeeek. That was the door.
+:: arc_rientro
+Lenti, everyone's sleeping badly. Come up.
+
+:: arc_milo
+Are you the supply teacher?
+No. What are you drawing?
+An eye. He turns the page: an eye. He turns the page.
+This one came out well. When Dad gets here he has to know which bed is mine, so I'm putting them on top.
+His sleeves end halfway up his arms. Yellow. A patch sewn on crooked.
+Isn't it tight on you?
+A bit. But if I change it he won't see me.
+:: arc_milo2
+Eyelashes are hard.
+The teacher said if you're scared you have to open your eyes. The teacher was my dad. But at school I called him sir.
+I've drawn four hundred and sixteen. Then I stop because the book runs out.
+One more.
+Tell him I'm at the end on the right.
+Don't talk to me, I'll get the pupil wrong.
+:: arc_lavagna
+“Absent: Lenti I.”
+:: arc_lavagna2
+“Absent: Lenti I., for 6 years.”
+:: arc_aulachiusa
+Locked from the other side.
+:: arc_boss
+Chalk. Sawdust. An apple forgotten under a desk, for who knows how long.
+Lenti.
+I stand up before I realise.
+The door behind the teacher's desk is open.
+:: arc_boss_w
+Sit down. No, go on. Go. It's break time.
+:: arc_cardine
+A pendulum. It beats too loudly, you can feel it in your teeth. At the bottom the wood is split.
+Put my hand in my pocket.
+Leave it.
+:: arc_card_si
+A bell rings. Doors, doors, running feet.
+:: arc_cardine2
+The pendulum is slowing down.
+
+:: arc_picchetto2
+They're all leaving. They've got homes to go to. I've got a room, and I stay at the end of it.
+I'm going to see the one who snored. I'll tell him it wasn't that loud really.
+Now you can turn your back on me.
+I'll wait for the light to go off.
+
+:: arc_spaccio2
+Someone ran past and asked if I was wobbly. But I've already fallen out! So he said lucky you.
+I've still got the coin, you know. I didn't know what to buy with it. I'm a tooth.
+I'm closing late today.
+Take it. The coin's paying.
+
+:: arc_milo3
+The bell's gone but I'm staying here. If I go out and he comes, he won't find me.
+I gave this one glasses as well. It's Dad. Glasses are easy, they're two circles.
+I'm the last one. When you're the last one you hear the caretaker locking up, one door at a time.
+One more sheet and I'm done.
+When you see him tell him the sleeve's come undone a bit. Not much.
+
+:: arc_eco
+From under the bed, quietly: “Diplodocus.” Then nothing more.
+:: arc_preso
+Touched you!
+I win. Do the counting again, go on. From the top.
+I'm back at the door.

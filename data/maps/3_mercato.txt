@@ -1,0 +1,199 @@
+@@mer_porta tiles=mercato music=mercato fx=cenere light=ffd8c0 dark=0.15 amb=folla life=piccione:3,falena:4,carta:2 gente=mercante,donna,uomo,vecchia:4
+title Mercato delle Ore — Porta dei Minuti
+---
+######################################
+######################################
+####w###*##w####222####w##*####w######
+#.....l.........===..........l.......#
+#...............===..................#
+#..n............===.........n........#
+#...............=U=..................#
+#......A........===........B.........#
+#====================================#
+#====================================#
+#...............===..................#
+#.l...&.........===..........!....l..#
+#...............=S=......E...........#
+#.k.............===................k.#
+#.kk....!.......===......&.......C...#
+######################################
+---
+S save
+2 door to=mer_vie:1 dir=down need=mer_pagato lock=mer_dazio
+U npc spr=guardia dlg=mer_guardia dir=down fisso=1
+A npc spr=mercante dlg=mer_merc1 dir=down
+B npc spr=donna dlg=mer_donna wander
+C npc spr=vecchia dlg=mer_vecchia dir=left
+E npc spr=bimbo dlg=mer_bimbo wander
+* prop id=lanterna wall=1
+& prop id=sacchi w=2
+! prop id=tappeti w=2
+
+@@mer_vie tiles=mercato tempo=1 music=mercato fx=cenere light=ffd0b0 dark=0.2 amb=folla life=falena:5,carta:4,topo:2 gente=mercante,donna,uomo,vecchio,bagnante:8
+title Mercato delle Ore — Vie dei Banchi
+---
+####################################################
+####################################################
+###w####P##*####w####*####w##K##*###w#####*##R###w##
+#.......=....................=...............=.....#
+#.n.....=....n......n....n...=....n.....n....=..n..#
+#.......=....................=...............=.....#
+#=====H=======================I====================#
+#=========A=========J====================C===L=====#
+#=============M=======================N============#
+#.......=....................=.....................#
+#.n..&..=...n....!..n.....n..=......n...&..n....n..#
+#.......=....................=.....................#
+#.l.....=....D......l........=....l............l...#
+#.......=..........E.........=....B.............V..#
+#=======O========================Q=================#
+#=====================T============================#
+#.......................X..........................#
+#.n....n....k..n....n...!..n......n....n..k...n....#
+#...S.......................................G......#
+##########11########################################
+---
+1 door to=mer_porta:2
+P door to=mer_pegni:1 dir=down spr=porta
+K door to=mer_casino:1 dir=down spr=porta need=ha_invito lock=mer_casinochiuso
+R door to=mer_retro:1 dir=down spr=porta
+A enemy id=strillone
+B enemy id=esattore
+C enemy id=ricordo
+D npc spr=mercante dlg=mer_bottega dir=down
+E npc spr=uomo dlg=mer_uomo wander
+G npc spr=impiegato dlg=mer_contabile dir=up
+V chest item=gettone
+S save
+// (12/12) i carretti corrono sulle strade e si fermano a occhi chiusi (tempo=1: si ferma anche la gente)
+H moto spr=carretto w=2 giro=1:51 v=-150 quando=aperti urta=1
+I moto spr=carretto w=2 giro=1:51 v=-150 quando=aperti urta=1
+J moto spr=carretto w=2 giro=1:51 v=130 quando=aperti urta=1
+L moto spr=carretto w=2 giro=1:51 v=130 quando=aperti urta=1
+M moto spr=carretto w=2 giro=1:51 v=-170 quando=aperti urta=1
+N moto spr=carretto w=2 giro=1:51 v=-120 quando=aperti urta=1
+O moto spr=carretto w=2 giro=1:51 v=140 quando=aperti urta=1
+Q moto spr=carretto w=2 giro=1:51 v=140 quando=aperti urta=1
+T moto spr=carretto w=2 giro=1:51 v=-160 quando=aperti urta=1
+X obj spr=cartello dlg=mer_attraversa
+* prop id=insegna wall=1
+& prop id=sacchi w=2
+! prop id=tappeti w=2
+
+@@mer_pegni tiles=casino music=archivio light=e8c0e0 dark=0.35 amb=cripta life=lucciola:7
+title Banco dei Pegni
+---
+########################
+########################
+##q###q####*####Q####q##
+#......................#
+#HD..................H.#
+#.........J............#
+#!...........U........!#
+#..........Y...........#
+#i....................i#
+#........======........#
+#!.......======.......!#
+#........======........#
+###########11###########
+---
+1 door to=mer_vie:P
+U npc spr=usura dlg=mer_usura dir=down
+Q obj spr=quadrofesta alt=_mq:quadrofesta_vuota wall=1 dlg=mer_quadro
+D obj spr=disegno flat=1 dlg=mer_disegno if=mer_fatto&!dis_3
+* prop id=insegna wall=1
+! prop id=clessidra
+// a occhi chiusi: Usura giovane che vende per prima la sua spiaggia
+Y eco spr=eco_usura dlg=mer_eco
+H prop id=barattoli w=2
+J prop id=bancopegni w=3
+
+@@mer_retro tiles=mercato music=mercato light=c0a0c8 dark=0.4 amb=cripta life=lucciola:5,topo:2
+title Mercato delle Ore — Il Retro dei Conti
+---
+############################################
+#####1######################################
+#.........~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+#.k.......~~~~~~~~....~~~~~~~~~~~~~~~~~~~~~#
+#.........bbbbbbbb....bbbbbbb....~~~~~~~~~~#
+#.........~~~~~~~~.A..~~~~~~~....~~~~~~~~~~#
+#.kk...!..~~~~~~~~....~~~~~~~....~~~~~~~~~~#
+###########~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~~~#
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~~~#
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~~~#
+#~~~~......xx......~~~~~~......B.....~~~~~~#
+#~~~~......xx......bbbbbb............~~~~~~#
+#~~~~..V...xx......~~~~~~............~~~~~~#
+#~~~~......xx......~~~~~~......!.....~~~~~~#
+#~~~~~~~~~~~~~~~b~~~~~~~~~~~~~~~~~~~~~~~~~~#
+#~~~~~~~~~~~~~~~b~~~~~~~~~~~~~~~~~~~~~~~~~~#
+#~~~~~~~~~~~~~~~b~~~~~~~~~~~~~~~~~~~~~~~~~~#
+#~~~~~~~~~~~~........~~~~~~~~~~~~~~~~~~~~~~#
+#~~~~~~~~~~~~.S...Z..~~~~~~~~~~~~~~~~~~~~~~#
+#~~~~~~~~~~~~......k.~~~~~~~~~~~~~~~~~~~~~~#
+############################################
+---
+1 door to=mer_vie:R
+A enemy id=dado
+B enemy id=esattore
+V chest item=martelletto
+Z npc spr=zeno dlg=mer_zeno dir=left if=!zeno_casino
+S save
+! prop id=clessidra
+
+@@mer_casino tiles=casino music=mercato light=ffe0c0 amb=folla gente=ricca,mercante,uomo:4
+title La Palpebra
+---
+########################################
+########################################
+##q####q####*######V######*####q####q###
+#................======................#
+#.j..j..j..j.....======....j..j..j..j..#
+#................======................#
+#................======................#
+#......A.........======.........B......#
+#.%........%.....======....%...........#
+#................======........C.......#
+#................======......G.........#
+#................======................#
+#.j..j..j..j.....======....j..j..j..j..#
+#................======................#
+#.S....Z.....E...======.............p..#
+###################11###################
+---
+1 door to=mer_vie:K
+V door to=mer_cassaforte:1 dir=down spr=porta need=ha_combinazione lock=mer_caveau
+A enemy id=dado
+B enemy id=esattore
+C npc spr=ricca dlg=mer_ricca dir=down
+E enemy id=ricordo
+G npc spr=mercante dlg=mer_croupier dir=down
+Z npc spr=zeno dlg=mer_zeno2 dir=up if=zeno_casino
+S save
+* prop id=insegna wall=1
+% prop id=tavoloverde w=3
+
+@@mer_cassaforte tiles=casino music=silenzio light=ffe0b0 dark=0.3 amb=macchine fx=polvere life=topo:2
+title Il Caveau
+---
+##########################
+##########################
+##########################
+############K#############
+#.k.k................k.k.#
+#..........====..........#
+#..........====..........#
+#.y........====........y.#
+#..........====..........#
+#CCCCCCCCCCCCCCCCCCCCCCCC#
+#..........====..........#
+#.y........====........y.#
+#..!.......====.......!..#
+#.....S....====..........#
+############11############
+---
+1 door to=mer_casino:V
+C trig dlg=mer_boss if=!banco_ok
+K obj spr=cassaforte wall=1 giu=15 dlg=mer_cardine
+S save
+! prop id=clessidra

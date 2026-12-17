@@ -1,0 +1,251 @@
+@@mar_molo tiles=mare music=mare light=e8f4ff amb=mare ambif=mar_fatto life=gabbiano:5,granchio:4,pesce:5,ombra:1 gente=bagnante:2
+title Mareferma — Il Molo
+---
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~====~~~~~~~~~~====~~~~~~~~~~====~~~~~~
+~~~~~~=G==~~~~~~~~~~====~~~~~~~~~~====~~~~~~
+~~~~~~====~~~~~~~~~~=%==~~~~~~~~~~=V==~~~~~~
+~~~~~~====~~~~~~~~~~====~~~~~~~~~~====~~~~~~
+#==========================================#
+#===S===%=============A====%=========%======2
+#===========================================2
+#============================E=============#
+#.......l...........l...........l..........#
+#.n.............&...........!..............#
+#.....K....................C..........+..o.#
+#...............,,,,,,,,,,,,...............#
+#..o.....$...,,,,,,,,,,,,,,,,,....o....B...#
+#,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#
+############################################
+---
+S save
+2 door to=mar_spiaggia:1
+G obj spr=barca w=3 dlg=mar_barca
+A npc spr=vecchio dlg=mar_vecchio dir=up fisso=1
+C npc spr=bagnante dlg=mar_bagnante wander
+K npc spr=bagnante dlg=mar_chiosco dir=down
+V chest item=sale
+E enemy id=gabbiano
+B npc spr=donna dlg=mar_donna dir=left
+% prop id=bitta
+& prop id=rete w=2
+! prop id=barile
++ prop id=sdraio w=2
+$ prop id=conchiglia flat=1
+
+@@mar_spiaggia tiles=mare music=mare light=e8f4ff amb=mare ambif=mar_fatto life=gabbiano:5,granchio:7,ombra:2,pesce:4 gente=bagnante:2
+title Mareferma — Spiaggia Numerata
+---
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,,~~~~~~~~~~~~~~~~~~~~
+#,,,,,,,~~~~~~~~~~~~,,,,,,,,,,,,,,,~~~~~~~~~~~,,,,,#
+#.............................................F....#
+#.o.+...o.+..o.+..o...o.+.o....o.+.o...o.+..o......#
+#.............A....................................#
+1==..............................................===2
+1==...o...o.+.o...o.+...o..o.+..o...o.+.o........===2
+1==...............................C..............===#
+#..........D........$.........$..............$.....#
+#r..o..o.+...o.+.o....o..o.+.o....o.+.o............#
+#....................B....................W.......r#
+#.rr......V.......rr......rrr..........rr......rr..#
+################R###################################
+---
+1 door to=mar_molo:2
+2 door to=mar_scogli:1
+R door to=mar_grotta:1 dir=up need=pim_luce lock=mar_grottabuia
+A enemy id=bagnante
+B enemy id=bagnino
+C enemy id=gabbiano
+D npc spr=bimbo dlg=mar_bimbo wander
+F obj spr=bandiera dlg=mar_bandiera
+V chest ore=12
+W npc spr=pim dlg=mar_pim if=!mar_fatto
++ prop id=sdraio w=2
+$ prop id=conchiglia flat=1
+
+@@mar_scogli tiles=mare music=mare light=dcecff amb=mare ambif=mar_fatto life=gabbiano:4,granchio:4,pesce:8,ombra:2
+title Mareferma — Gli Scogli
+---
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~r~~~~~~~r~~~~~~~~~~~~~~~r~~~~~~~~~
+~~r~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~r~~~~
+#...r...~~~~~~~...Z~~~~~~~~~~....~~~~~~~
+#........bbbbbb...~~~~~~~~~~~....~~~~~~~
+1.......~~~~~~~.V.~~~~~~~~~~~.E..~~~~~~~
+1.......~~~~~~~T..~~~~~~~~~~~....~~~~~~~
+#...r...~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~
+#.S...$.~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~
+#.......~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~
+#~~~~~~~~~~~~~~~~~~~~~~.............~~~~
+~~~~~~~~~~~~~~~~~~~~~~~...........D.~~~~
+~~~~~~~~~~~~~~~~~~~~~~~...R.........~~~~
+~~~~~~~~~~~~~~~~~~~~~~~.....2.......~~~~
+~~~~~~~~~~~~~~~~~~~~~~~.......%...$.~~~~
+~~~~~~~~~~~~~~~~~~~~~~~.............~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
+1 door to=mar_spiaggia:2
+2 door to=mar_relitto:1 dir=down
+R obj spr=relitto w=5 dlg=mar_relitto
+S save
+V chest item=lampara
+E enemy id=onda
+// (12/12) la barca va solo a occhi chiusi, come il mare: ci si sale e si chiudono gli occhi
+Z moto spr=barca w=3 corsa=8 v=34 porta=1 on=~
+T obj spr=cartello dlg=mar_traghetto
+D obj spr=disegno flat=1 dlg=mar_disegno if=mar_fatto&!dis_2
+% prop id=ancora
+$ prop id=conchiglia flat=1
+
+@@mar_relitto tiles=grotta music=archivio light=b8d0e0 dark=0.5 amb=grotta life=topo:3,falena:1
+title Dentro il Relitto
+---
+###################################
+###################################
+#............#........#...........#
+#....A.......#........#.....B.....#
+#..k.....%...#..k..%..#...........#
+#............#........####.########
+#.................................#
+#.................................#
+#####.########........####.########
+#####.########xx#######...........#
+#.....#.....................C.....#
+#.V...#..D........................#
+#.....#...........G.......%...k...#
+#.....#...........................#
+##############1####################
+---
+1 door to=mar_scogli:2
+A lever flag=rel_a dlg=mar_leva
+B lever flag=rel_b dlg=mar_leva
+C lever flag=rel_c dlg=mar_leva
+D obj spr=leggio dlg=mar_relcart
+G obj spr=cassa dlg=mar_stoppino
+V chest item=remo
+% prop id=barile
+
+@@mar_grotta tiles=grotta music=archivio light=c8dcf0 dark=0.76 amb=grotta life=lucciola:9,pesce:6
+title Mareferma — La Grotta della Risacca
+---
+################################################
+#####################1##########################
+##......#####................####......#########
+#..V.....###....####.........###........########
+#........bbbb...####...~~~~..............#######
+##......####....####...~~~~...#####......#######
+#####.######...........~~~~...######.###########
+#####W######..A...~~~~~~~~~...######.###########
+#....~~~~###......~~~~~~~~~...###........#######
+#....~~~~###..~~~~~~~~~~~~~..####..E......######
+#....~~~~####.~~~~~~~####~~b~~###.........######
+#.r..~~~~####.~~~~~~######~b~~###....~~~~~~~####
+#....bbbb.....~~~~~~######~b~~####...~~~~~~~####
+#....~~~~####.....~~~####.....#####..bbbbbbb..##
+##..r######.......~~~###...B..#######~~~~~~~...#
+#######~~~~....................X#####~~~~~~~...#
+#######~~~~~~~~~~~~####.......#########~~~~~.S.#
+##########~~~~~~~~######....###############....#
+##########################.#################2###
+##########################.#####################
+####################.............###############
+####################..C.....r....###############
+####################.............###############
+################################################
+---
+X chest ore=10
+W chest item=sale
+1 door to=mar_spiaggia:R dir=down
+2 door to=mar_faro:1 dir=up
+A enemy id=onda
+B enemy id=onda
+E enemy id=bagnino
+V chest item=lampara
+C chest ore=20
+S save
+
+@@mar_faro tiles=mare music=mare light=d0d8f8 amb=mare ambif=mar_fatto life=gabbiano:6,granchio:4,pesce:6,ombra:2
+title Mareferma — Punta del Faro
+---
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~......................~~~~~~
+~~~~~...........................~~
+~~~~...........[F[..............~~
+~~~~......r....===......r.......~~
+~~~~...........===..............~~
+~~~~....B......===.........P....~~
+~~~~~...%......===......+....~~~~~
+~~~~~~.........===..........~~~~~~
+~~~~~~~~.......===........~~~~~~~~
+~~~~~~~~~~.....=S=.....~~~~~~~~~~~
+~~~~~~~~~~~~~..===..~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~.===.~~~~~~~~~~~~~~~
+##############.===.###############
+##############1111################
+---
+1 door to=mar_grotta:2
+F door to=mar_faro_in:1 dir=down spr=faro
+B npc spr=brace dlg=mar_brace dir=right if=!mar_fatto
+P npc spr=pim dlg=mar_pim2
+S save
+[ prop id=-
+% prop id=rete w=2
++ prop id=barile
+
+@@mar_faro_in tiles=casa music=mare light=ffe8c8 dark=0.3 amb=mare ambif=mar_fatto life=falena:3
+title Dentro il Faro
+---
+####################
+####################
+####w###C#L##w##*###
+#......A...........#
+#s......====.....s.#
+#.......====.......#
+#i......====.......#
+#.......==B=.......#
+#.......====...t...#
+#.......====...c...#
+#.......====.......#
+#.!.....====.....u.#
+#.......====.......#
+########11##########
+---
+1 door to=mar_faro:F
+C door to=mar_fondo:1 dir=down spr=porta need=bruna_parlato lock=mar_portafondo
+B npc spr=bruna dlg=mar_bruna dir=down
+* prop id=orologiomuro wall=1
+L prop id=scala wall=1
+! prop id=fornello w=2
+// a occhi chiusi: Ada bambina che fa i segnali con la pila sotto la porta
+A eco spr=eco_ada dx=4 dlg=mar_eco
+
+@@mar_fondo tiles=grotta music=silenzio light=b0d0f0 dark=0.45 amb=macchine life=pesce:6
+title Mareferma — La Chiusa della Marea
+---
+##########################
+##########################
+##########################
+############K#############
+#........................#
+#..r.......====.......r..#
+#..........====..........#
+#~~~~~~....====....~~~~~~#
+#~~~~~~....====....~~~~~~#
+#~~~~~~CCCCCCCCCCCC~~~~~~#
+#~~~~~~....====....~~~~~~#
+#~~~~~~....====....~~~~~~#
+#..........====..........#
+#..r..S....====.......r..#
+#..........====..........#
+############11############
+---
+1 door to=mar_faro_in:C
+C trig dlg=mar_boss if=!granchio_ok
+K obj spr=macchina w=1 wall=1 giu=15 dlg=mar_cardine
+S save

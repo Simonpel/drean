@@ -1,0 +1,401 @@
+// DREAN — English: data/script/7_realta.txt (chapter VII, the Waking).
+:: rea_letto
+My bunk. The plastic has taken my shape. On the nameplate they've printed the name all run together: IVOLENTI, 90,417.
+:: rea_nives
+90,416. An old woman. In her hand there's a broom handle, without the broom.
+The handle is covered in notches, top to bottom. At the end they've got small, to fit them in.
+90,416. She's a light sleeper. One of her feet moves.
+She grips the handle as if she's about to finish the corridor.
+Her fingers are worn, but not from today.
+She mutters. I think she's saying feet up.
+On the pillow there's a long white hair. On the thirteenth floor hers was grey.
+She breathes through her nose. Every so often she clicks her tongue, the click she does when she doesn't agree.
+They've left her slippers by her head. On one side only.
+The Veil.
+Slide it off.
+Leave it.
+:: rea_nives_si
+Very gently, one side first.
+Oh, about time.
+Nives.
+Pull me up. Gently, I'm old for real, here.
+She runs a finger along the edge of the bunk and looks at it.
+Look at all that! Look at it!
+What is it?
+Dust!
+Listen, don't touch the others. I was a light sleeper, they're not. I saw one get it pulled off all at once, when I was on shift. He just stopped.
+It's the block.
+If you say so. You'll know how to take it off.
+I can't tell if she means it.
+:: rea_nives2
+The city's upstairs. The boys on guard aren't against you, they've been on their feet for two days.
+Nives. Down there there was an Elio.
+Grown up?
+Twenty-two.
+Twenty-two. Go on, go. Go and do what you've got to do.
+:: rea_nives3
+I'll sweep a bit here.
+Did you know this used to be the clinic? Underneath, I mean. Room seven was roughly where the lift is now. They built all the rest on top of it.
+Four thousand and eighty-one notches. I was one out.
+Go on, go on.
+Look at that heap! Look!
+Rest a minute, or you'll keel over on me.
+:: rea_dario
+90,377. Dario. He's holding his glasses.
+Further along, in the bottom row, a yellow sleeve.
+He moves his lips. It sounds like a register.
+Four names. After each one he waits. After the last he smiles a little.
+His shave is bad, as if someone did it in a hurry.
+His glasses are slipping. I put them back in his hand.
+Forty metres, more or less, from here to the bottom row.
+I don't touch him. If I take it off wrong, he just stops.
+Asleep.
+I straighten his collar.
+:: rea_cartello
+“Staff on duty: 412. In bunks: 10,998,301,117.”
+I read it again. The same. I read it again.
+The same.
+:: rea_vecchia
+You're one from downstairs. You've got the skin of the ones from downstairs. Want to sit down?
+How do you manage, up here?
+However we can. Apples, rabbits. In winter someone always dies.
+“Why don't you go down as well?”
+“Who died?”
+:: rea_v1
+I thought about it. Then there was always something to do.
+:: rea_v2
+Guido. He coughed, I heard him coughing all night and every time I told him to be quiet. Then he was quiet.
+Guido. A man waiting in the rain, who told me his name without my asking.
+He laid floors.
+...How do you know that?
+He said he's stopped coughing.
+She sits down, on the step. She holds my sleeve for a long while.
+:: rea_uomo
+Got any salt? No? I've got a whole building and I can't find salt. It must be somewhere, in the other flats, but I don't like going in.
+I still pay the service charge. I'm the managing agent, so I send it to myself.
+Once I went into the fourth floor. The table was laid, a bib. I shut the door again.
+No salt, then.
+Mind the ice, on the pavement.
+Good evening. Good evening to you.
+:: rea_ada
+You can't stay here. I can, I do the windows.
+You're Ada.
+Who told you?
+Your mother was sending signals.
+Was?
+I tell her about the knob. I tell her everything. Her face doesn't change.
+Right. Now go, I've got work to do.
+:: rea_ada_luce
+Short, long, short.
+It was in the bucket. The water in the bucket kept lighting up and going off. I thought I was coming down with something. Then I answered with the glass, just, to...
+Is she all right? Is she eating?
+She makes coffee.
+She makes it terribly. You're going up to the old man, aren't you? He's awake at night too. At four-something he stands in front of the door by the fireplace and talks quietly. I don't know who to. Here, warm yourself up.
+:: rea_ada2
+East side, fortieth floor. If you need anything knock on the glass.
+From up there it's all dark with one little lit square. It's his room. Norden's. Sometimes he leans his forehead on the glass where I'm cleaning, and doesn't see me.
+When I was eight she took the batteries out of my torch because I wouldn't sleep. I cried all night. If she answers, I'll tell her I forgave her, it's short in signals.
+Go on, before the shift changes.
+I've still got half a front to do.
+:: rea_banchetto
+Apples. With worm, without worm. Without worm costs more.
+I leave the worm in because it's proof. If he's there, it's real.
+I used to sleep down there. I woke up on my own, one morning, don't know how. I was hungry. I reckon that was it: I was more hungry than sleepy.
+With worm?
+I'll polish them on my apron.
+Take it, they're freezing.
+:: rea_ascensore
+The guards are still there.
+:: rea_guardia1
+Freeze!
+No. Lenti.
+What?
+:: rea_targa
+“Andrea Norden Foundation. For children's nights.”
+Five letters are shinier than the others, the way it happens when someone always touches the same spot.
+ANDREA NORDEN
+:: rea_targa2
+“Andrea Norden Foundation. For children's nights.” Here all the letters are there.
+:: rea_camino
+A photograph. A man, at the seaside, with a little girl asleep on him. He's looking at the camera and signalling not to wake her.
+:: rea_finestra
+Snow. Someone's washing a window, out there, and singing. You can't hear it from here.
+:: rea_ricca
+But you're the one from the casino. How did you... Oh. You came up.
+Since they closed I don't know what to do on Thursdays.
+Go on to Augusto. I'll look out of the window.
+He's a hundred and forty, my husband. He plays tennis. I can't remember what we used to talk about.
+If you open it, will they all come out into the street?
+I think so.
+With shoes or without?
+I'll look out.
+Go easy on Augusto. He's only nasty sitting down.
+:: rea_portanucleo
+Through there someone is breathing. Slowly, regularly.
+The old man is watching me.
+
+:: rea_norden
+Lenti. With a beard.
+Mr Norden.
+Do you remember the meeting? Twelve people, and you in that jacket. “It's for safety, so they don't wake up suddenly.” The only one not talking about money. I signed in two minutes.
+Who is Andrea?
+Who let you up?
+The stairs.
+Who's behind that door?
+The machines. Sit down, please, if you stand I have to lift my head.
+I don't sit. He has two thin threads holding his eyelids up. On the armrest there's a bottle of eye drops, empty.
+You want to open it. They all come to open it. And then where will you put them? Have you seen what's outside? Have you seen how many apples?
+“They'll work it out.”
+“How long since you slept?”
+“I locked it. I'll open it.”
+:: rea_n1
+They. Have you ever asked one of them? I have. They said to me: five more minutes.
+:: rea_n2
+Don't change the subject.
+Thirty-two in March.
+:: rea_n3
+Yes. Now that's an argument.
+:: rea_n4
+I have the key in my hand. Come and take it, I'm not getting up.
+He's snoring. I take the key out of his fingers. It's small, a music-box key.
+I open his fingers one by one. A small key, a music-box key.
+
+:: rea_norden_dopo
+He's asleep with his mouth open. Under the lids his eyes move from side to side.
+The armchair still has his shape. On the armrest, the empty bottle of drops.
+:: rea_macchina
+A screen. A closed eye, and under it a file name: ANDREA_N_0.
+:: rea_culla
+A little girl. All the cables come here, even the thickest ones.
+On the bedside table a book, a glass, a second Veil still with its price tag.
+Put it on.
+Not yet.
+:: rea_culla2
+Ten, nine, eight, seven, six, five, four, three, two.
+
+:: nuc_olmo
+Fancy seeing you. I feel strange, one foot here and one in bed. I need a wee as well.
+Is this going to take long or will it be quick?
+If there's waiting I'll wait. I waited eleven years with the roast in front of me.
+The little girl said sorry to me about my wife. She says she made her out of the things they'd told her. I told her the shirts were ironed beautifully.
+Don't forget the gas. Don't know why I said that.
+Cold, these feet.
+:: nuc_bruna
+You can see better from here. It's there, that little light. See it? Follow my finger. There.
+I told her she'll catch cold, doing windows in winter. It took me twenty minutes, in signals.
+She has a voice, the little girl, you can't tell if she's nine or ninety. I asked her if she'd eaten. Nobody had asked her.
+She answered “I know”. My daughter, I mean.
+Off you go, young man.
+:: nuc_greg
+I did a shift! For a man with a moustache! He got up, had a glass of water and then rang his brother, who he hadn't rung for ages.
+I didn't do the brother bit on purpose, mind.
+Where do I go afterwards?
+I don't know, Gregorio.
+Okay. No, just so I know, for the suitcase.
+I've put the mug in it.
+If you like I'll scare you a bit, for company.
+:: nuc_zeno
+Partner. I was sure there'd be an accountant at the bottom of it. There's a little girl.
+I'm not saying anything. Nothing comes to me, you look.
+I did the coin trick for her. She already knew where it was. But she laughed anyway, to be polite.
+I asked her if among all the sleepers there's a Livio. She said there are nine thousand. I said: one who falls asleep when he's keeping lookout. She said: oh, that one.
+Nothing's coming, I swear.
+You go, you've got the right face.
+:: nuc_pim
+Ivo! I'm back where I was born! It's that one there, crooked.
+It's lovely.
+When you go over there and close it, does it stay lit here?
+It depends.
+On what?
+Oh. On you.
+Don't worry, okay. I'll give you light anyway.
+Go.
+I can see you really well from here.
+:: nuc_andrea
+Hi. You're the one with the lock.
+Yes.
+It makes a horrible noise when people bang into it. Like flies on a window.
+I'm sorry.
+Dad said just one night, because I was scared. Then another little girl was scared and I told her to come too. Then the grown-ups came.
+One wanted his wife and I made her for him. But I don't know what a wife is like, so I put in the roast.
+You did well.
+I stopped the sea because there was a lady crying. Then I couldn't remember how it moves.
+Is Dad coming?
+He's just fallen asleep.
+Really? He never sleeps. Then maybe he'll come.
+No.
+All right. I was only asking.
+There are some who aren't here any more. They made a little noise, when they went. Was that you?
+That was me.
+There's someone else here. He's big. He's been round me for ages, I think he's scared of me getting up.
+“I'll talk to him.”
+“Wait a moment.”
+:: nuc_aspetta
+Okay. I'll count the stars.
+All right. I'm here.
+Take your time.
+I'm not going anywhere.
+Then I'll close my eyes and you tell me when.
+:: nuc_sonno
+The water rises. The sky comes down. In the middle, something opens.
+The water is low. There's a door, in the middle, with no wall. I recognise the lock.
+
+:: scelta
+The key turns both ways. I tried.
+This way it goes off. Me too. They all get up and then there's nothing left to go back to.
+That way it opens and stays open. Whoever wants to go, goes, whoever wants to come, comes. I stay and do the light, but someone has to be with me sometimes, or I get bored.
+Which do you want?
+Nobody ever asked me, I have to think.
+I'm tired. But I like it when they laugh. I don't know. Will you do it?
+Pim, on his island, is standing on tiptoe to see.
+Gregorio has his suitcase in his hand.
+The key is cold. The hand is mine.
+This way.
+That way.
+:: nuc_conta
+Wait. First I'll count the stars, or afterwards I won't remember where we were.
+You count them with your eyes shut. If you look at them they run away.
+That's enough. The rest tomorrow.
+:: conf_buio
+It goes off.
+Turn it.
+Wait.
+:: conf_due
+It stays open.
+Turn it.
+Wait.
+:: scelta2
+This way: it goes off.
+That way: it stays open.
+
+:: fine_buio
+Okay.
+Will you tell me something while I wait? Something true, though.
+I'd like to tell her about my mother calling me for dinner. My voice won't come.
+I tell her about my mother calling me for dinner. I'd pretend not to hear, so she'd call me again.
+I start telling her about a time it snowed. I don't know how it goes on.
+I tell her about the snow. That my father picked me up and I stuck my tongue out.
+I tell her about a little girl who was crying, and that I didn't know what to do.
+I tell her I make my bed every morning. The corners, the sheet.
+I tell her I make my bed every morning. The corners, the sheet.
+And then?
+She doesn't ask any more.
+It's quarter past. I'm clocking off. Bye, then.
+Ivo? I can't see you.
+I'm here.
+Okay. Don't move, then.
+There are bunks that didn't open. I know which ones. I go and sweep them myself, with Nives.
+Every so often someone stops me and says we've talked before. Usually they're right.
+Nobody dreams any more. You lie down, then it's morning.
+Last night I didn't make the bed. I just threw myself on it.
+Above the bed I've stuck up the five drawings, with tape. In the morning the sun hits them and the colours fade a little at a time. I let them go.
+I woke up with a dead arm and the sun in my face. I felt around on the floor for the clock.
+Eighteen minutes past four.
+THE DARK
+:: ep_a
+The first thing anyone heard was coughing. Everyone at once, for almost a day.
+The winter was bad. There wasn't enough food for half of them. A woman spat at me outside the bakery, and she was right to be angry, I think.
+I've got a lantern on the windowsill. I got it at a stall, it was cheap.
+Elio always looks under the bed before he turns the light off. He's twenty-two. Nives tells him to pack it in.
+At three minutes to nine I find myself checking the time. Then I put my scarf on.
+
+:: fine_due
+Click.
+There's a draught.
+It's open.
+Will you come back?
+Tomorrow evening.
+They all say straight away.
+I said tomorrow evening.
+There's someone behind me, barefoot, with water up to his ankles.
+Andrea.
+Dad. Your hair's white.
+Yes. I was late.
+It's still lit! Ivo, look, it's still lit!
+So do I unpack the suitcase?
+Some names are missing. I wrote them on a sheet by the entrance, in my handwriting. Some people leave flowers, others spit on it.
+When I go down there's always someone who says hello. I don't remember all of them.
+People fight over shifts. People fight over bread. There are people who went down in October and haven't come back up yet. Someone goes and knocks for them, once a week.
+Yesterday I went to see Andrea. I took her an apple. She wanted to know about the worm.
+I took her the drawings back too. She looked at them one by one and gave them back, all except the one with the scales.
+Then I came back up. My back hurt. I felt around on the floor for the clock.
+Eighteen minutes past four.
+THE DOOR
+:: ep_b
+On the first day only a few came out. They stood in the doorway with a hand over their eyes.
+On the second day half went back in. On the third some came out again, with shoes on.
+Some nights there's a reflection on the ceiling. I haven't got any lamps on.
+Gregorio sees people by appointment. A quarter of an hour each. There's a list.
+Clara is doing a cookery course. At first she couldn't manage to burn anything.
+The Seawatch asked how many real ones there are. We told him we don't know. He was terribly upset, then he asked if he could count them himself.
+The House has learnt to play cards. It loses, and wants a rematch.
+At the entrance there's the Director. She asks everyone what time they want to be woken, and writes it down.
+
+:: ep_comune
+Olmo went to the cemetery. He took a sandwich. He said he burnt the roast himself this time, and it wasn't easy.
+Olmo got up and laid the table for two. He kept it up for a while.
+Bruna and Ada do windows together. They argue about the coffee.
+Bruna walked round the city for eleven months. She came to ask me if I had a torch.
+Zeno lends hours. You fix a curtain, and then you mind his stall for him. He writes it all down in an exercise book; I still haven't worked out where the con is.
+I saw Zeno in the bread queue. He tipped his hat to me. He didn't have a hat.
+Tullia organises the relief. She shouts. She only sits where she can see the door.
+Tullia's bunk was the first one after the stairs.
+Fermo took the Veil off his wife. I don't know what they said to each other. Now when you ask him something he thinks about it, even for ten minutes.
+Fermo's wife asked me where her husband was. I gave her the photograph.
+Dario did forty metres in half an hour, holding on to the wall. Milo had his sleeve sticking out.
+Dario searched for six weeks. Then someone told him about a wall covered in drawings.
+Nives made the cake. Elio ate four slices and didn't say anything.
+Nives sweeps and asks all the young lads their names.
+An old woman with a broom handle clipped me round the ear, in the middle of the street. Then she asked me if I'd eaten.
+
+:: rea_vecchia_g
+You're still here. Sit down, go on, that's nobody's seat. It was my husband's.
+How did he die?
+
+:: rea_vecchia_c
+Floors, yes. The Tower's too. He'd kneel down, knock with his knuckles and say to me: hear how hollow it is, they've left rooms down there.
+If you go back down and find him, tell him I'm the one coughing at night now. So we're even.
+Raining, you say? And him without a hat, I bet. I bought him three.
+Cover up, you.
+Three hats.
+
+:: rea_ada3
+I told you to go.
+When I was little she gave me a torch and then took the batteries out. Just one night. The next night she put them back herself, in the dark, thinking I was asleep.
+I don't know why I'm telling you, when you're the one who switched it off.
+The old man, up there, at four-something he stands in front of the door by the fireplace and talks quietly. I'm telling you so it's over quicker.
+Work.
+Move, it's dripping.
+
+:: rea_ricca2
+Is that Augusto snoring? In thirty years I've never heard him. He snores like my father.
+I can't hear the armchair creaking any more. Don't tell me now. Tell me later.
+The little girl, through there. All four hundred of us knew. At Christmas we'd send her a present, one by one, taking turns. This year it was my turn, a book.
+I saw her once. I'd gone through the wrong door. One of her hands had come uncovered and I tucked it back under. Then I went to dinner.
+Go on. I'll watch the snow.
+I've put my shoes by the door, just in case.
+
+:: nuc_disegni
+I've got the sheets in my pocket, folded. She sees them sticking out and reaches for them.
+Those are mine.
+I drew the roast lady before I made her. To see if she'd come out right.
+I did the straight sea with Dad's ruler. Then I broke it.
+The scales were for Dad. I didn't give it to him, because he was already crying.
+The purple one isn't mine, it's a little boy's. I copied it.
+In that one I'm counting. I'm always the one counting.
+You found them all. I hid them well, though.
+There were some others. Doesn't matter.
+She gives them back to me. She says I'll look after them better.
+:: nuc_andrea2
+I counted fifty-two. Then one moved.
+At the clinic there was a lady who did the mopping. I'd tell her: you missed a bit. It wasn't true. It was to make her stay.
+Dad sewed the band three times. The first two it came out crooked and he swore under his breath.
+If I wake up, how old am I?
+I don't know. More than nine.
+Oh, bother. I haven't done my first communion, I haven't done anything.
+I lost count. Your fault.
+The big one is listening to us.
+If you're quiet I'll show you how I make the clouds.
+Are your hands cold? I can't remember.
+“I'll talk to him.”
+“Wait a moment.”

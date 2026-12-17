@@ -1,0 +1,463 @@
+:: mar_barca
+if _mb -> mar_barca2
+- Sullo scafo c'è il nome. RITORNO.
+set _mb
+end
+:: mar_barca2
+- NESSUN RITORNO.
+set _mb 0
+end
+:: mar_vecchio
+if mar_fatto -> mar_vecchio2
+--
+vecchio: Qui non abbocca nessuno.
+ivo: E lei?
+vecchio: Io ho abboccato nove anni fa.
+- L'amo è appoggiato sull'acqua. Sopra, come su un tavolo.
+--
+vecchio: Di notte però qualcosa si muove, là dal faro. Accende, spegne. Accende.
+--
+vecchio: Quando ci hanno portati qui si muoveva, sa? Poi una signora s'è messa a piangere perché aveva visto un'onda alta. Uno, due, tre. Fermo. Come se qualcuno l'avesse sentita.
+--
+vecchio: Qualcuno di piccolo, voglio dire. Un grande non l'avrebbe fermato tutto.
+~~
+vecchio: Niente.
+vecchio: Se vuole le presto la canna. Tanto.
+vecchio: Uno, due, tre.
+==
+end
+:: mar_vecchio2
+--
+vecchio: Tira! Oh! Mi dia una mano, tira!
+--
+vecchio: Scappato! Scappato, ha visto? Era grosso così!
+~~
+vecchio: Torna, torna.
+vecchio: Zitto, che li spaventa.
+vecchio: Guardi come balla il galleggiante.
+==
+end
+:: mar_bagnante
+if mar_fatto -> mar_bagnante2
+--
+bagnante: Permesso, questo è il quattromilacentodiciassette? No? Scusi. È che sono tutti uguali.
+--
+bagnante: Ho lasciato l'asciugamano per segnare il posto. Ce n'è uno uguale su ogni sdraio.
+--
+bagnante: Le dirò, non mi dispiace. È che ogni tanto mi alzo e non so perché mi sono alzato.
+~~
+bagnante: Di qua no. Di là nemmeno.
+bagnante: Prima o poi lo trovo.
+bagnante: Lei che numero ha?
+==
+end
+:: mar_chiosco
+if mar_fatto -> mar_chiosco2
+--
+bagnante: Ghiaccio ne vuole? Non si scioglie, glielo dico subito.
+--
+bagnante: Le caramelle al sale le faccio io. Col sale vero, ne avevo un sacchetto in tasca quando mi hanno messo il Velo. È l'ultimo.
+--
+bagnante: Non so se in tasca ce l'ho ancora. Dico, in quella vera.
+~~
+bagnante: Dica.
+bagnante: Un'ora, un giorno, per me è uguale.
+bagnante: Le incarto tutto?
+==
+shop mare
+end
+:: mar_donna
+if mar_fatto -> mar_donna2
+--
+donna: Una volta avevo paura dell'acqua alta. Mi è passata. Non mi ricordo più come faceva.
+--
+donna: Il primo giorno ho pianto. Una cosa da niente, un'onda. Poi ho sentito una voce di bambina che diceva: così va bene?
+donna: Ho detto di sì. Non sapevo che lo faceva per sempre.
+--
+donna: Se la incontra, quella bambina, le dica che non volevo disturbare.
+~~
+donna: Che pace.
+donna: Non era neanche tanto alta.
+donna: Lei nuota?
+==
+end
+:: mar_donna2
+--
+donna: Mi ha toccato un piede! È fredda!
+--
+donna: Ho paura! Guardi, mi tremano le mani! Guardi!
+~~
+donna: Un altro. Ancora un'altra!
+donna: Non la fermate.
+==
+end
+:: mar_bimbo
+if mar_fatto -> mar_bimbo2
+--
+bimbo: Non pestare il castello. L'ho fatto quando sono arrivato.
+ivo: Quando?
+bimbo: Prima.
+bimbo: Se vai agli scogli c'è uno con la testa strana che piange. Io gli ho tirato un sasso, però piano.
+--
+bimbo: Non piangeva per il sasso. Piangeva già.
+--
+bimbo: Ho chiesto se voleva giocare e lui mi ha chiesto quanti ne ho, di letti. Uno, gli ho detto. E lui zero.
+~~
+bimbo: Attento alla torre.
+bimbo: Se lo vedi digli scusa per il sasso.
+bimbo: La bandierina l'ho fatta con una gomma.
+==
+end
+:: mar_bandiera
+if _mba -> mar_bandiera2
+- Bandiera rossa. Balneazione vietata.
+set _mba
+end
+:: mar_bandiera2
+- Bandiera rossa. Vietata.
+set _mba 0
+end
+:: mar_grottabuia
+- Una grotta. Dopo due passi non mi vedo le mani.
+end
+
+:: mar_pim
+if pim_luce -> mar_pim_dopo
+if ho_stoppino -> mar_pim_dai
+if pim_visto -> mar_pim_att
+set pim_visto
+pim: Ciao. Non mi tiri i sassi?
+ivo: No.
+pim: Ok.
+- Ha una lanterna al posto della testa. Dentro è quasi spenta.
+ivo: Cosa ci fai qui?
+pim: Sto. Tu hai un letto?
+ivo: ...Sì. A casa.
+pim: Io no. Ho chiesto a tutti e tutti ce l'hanno, di sopra. Io ho guardato e non c'è.
+pim: Mi è caduto lo stoppino dentro la nave rotta. È buio e non ci vado. Me lo prendi?
+end
+:: mar_pim_att
+--
+pim: È bianco. Lungo così.
+--
+pim: Quando sono nato non lo sapevo che ero nato. C'era uno che sognava un porto con la nebbia e si è detto: ci vorrebbe una lanterna. Ed ero io.
+--
+pim: Poi si è girato dall'altra parte e il porto è andato via. Io no.
+~~
+pim: Nella nave rotta.
+pim: Non ci mettere tanto, mi viene buio da dentro.
+pim: Ti aspetto qui.
+==
+end
+:: mar_pim_dai
+ivo: È questo?
+pim: Sì!
+sfx cura
+- Se lo infila da sopra. Ci vuole un po'. Poi prende.
+pim: Adesso ti vedo la faccia. Sei vecchio!
+ivo: Grazie.
+pim: Posso venire con te? Tu vai al faro. Ci vanno tutti dalla grotta, al faro, ma nessuno ci va mai.
+set pim_luce
+set pim_amico
+add svegli 1
+refresh
+end
+:: mar_pim_dopo
+--
+pim: Sto dietro. Cammina, cammina.
+--
+pim: Tu di notte la spegni, la luce?
+ivo: No.
+pim: Allora siamo amici di lavoro.
+~~
+pim: La grotta!
+pim: Vai avanti tu che sei alto.
+pim: Ti vedo la nuca.
+==
+end
+:: mar_leva
+if rel_a&rel_b&rel_c -> mar_leva_ok
+if rel_b&!rel_a -> mar_leva_no
+if rel_c&!rel_b -> mar_leva_no
+end
+:: mar_leva_no
+sfx danno
+- Scattano indietro tutte.
+set rel_a 0
+set rel_b 0
+set rel_c 0
+refresh
+end
+:: mar_leva_ok
+if rel_ok | end
+- Qualcosa si apre, nella stiva grande.
+set rel_ok
+refresh
+end
+:: mar_relcart
+- Il giornale di bordo. «6:10, mollato a ponente. 7:00, su l'ancora, a levante; non veniva. 7:40, vela.»
+- Dopo le 7:40 le pagine sono bianche.
+end
+:: mar_stoppino
+if ho_stoppino -> mar_stoppino2
+if !rel_ok -> mar_stoppino0
+- Dentro la cassa c'è un fazzoletto, e dentro il fazzoletto uno stoppino.
+sfx oggetto
+set ho_stoppino
+end
+:: mar_stoppino0
+- Una cassa. Dal coperchio partono tre cavi che vanno via nel buio.
+end
+:: mar_stoppino2
+- La cassa è vuota.
+end
+:: mar_relitto
+- Del nome si legge solo la fine. «...ANDREA».
+end
+:: mar_pim2
+if mar_fatto -> mar_pim3
+--
+pim: Lì ci abita Bruna. Di notte accende e io rispondo. Corto, lungo, corto.
+ivo: Che vuol dire?
+pim: Non lo so. Però poi lei rifà uguale.
+--
+pim: Non le ho mai detto che ero io. Magari pensava che era la figlia e ci restava male.
+--
+pim: Quando la gente si sveglia, dove va quello che ha sognato?
+wait 0.5
+ivo: Non lo so, Pim.
+pim: Nemmeno gli altri.
+~~
+pim: Vai, vai. Io guardo il faro.
+pim: È come me ma grande.
+pim: Corto, lungo, corto.
+==
+end
+:: mar_pim3
+--
+pim: Senti? Fa ssss. Fa sempre così?
+ivo: Sempre.
+pim: E non vi dà fastidio?
+--
+pim: Mi si è mossa l'ombra! Da sola!
+~~
+pim: Ssss.
+pim: Ne arriva un'altra. Come fa a sapere quando?
+pim: Resto qui ancora un po'.
+==
+end
+:: mar_brace
+if _mbr -> mar_brace2
+brace: Ti sei fatto un amico.
+ivo: Mi serviva la luce.
+brace: Mh-mh. Gli hai chiesto dove dorme?
+ivo: Non dorme da nessuna parte.
+brace: Ecco.
+- Vado per chiederle cosa vuol dire. Poi mi viene in mente da solo.
+set _mbr
+end
+:: mar_brace2
+--
+brace: Che c'è? Non ho detto niente.
+--
+brace: Sono in tanti, eh. Quelli senza letto. Non li ha contati nessuno perché non rispondono all'appello.
+~~
+brace: La vecchia ti aspetta.
+brace: È simpatico, il lampioncino.
+brace: Pensaci su, non c'è fretta. Ce n'è un po'.
+==
+end
+:: mar_portafondo
+--
+bruna: Dove va? Di lì si scende. Prima mi dica cosa vuole.
+~~
+bruna: Prima viene qui e parla. Poi si vede.
+bruna: La porta non scappa. Venga.
+bruna: Ma lei entra sempre così, in casa degli altri?
+==
+end
+:: mar_bruna
+if bruna_scelta -> mar_bruna_fine
+if mar_fatto -> mar_bruna_scelta
+if bruna_parlato -> mar_bruna_vai
+bruna: Si pulisca le scarpe.
+ivo: Bruna Salis?
+bruna: Chi vuole che sia. L'hanno mandata per la lampada.
+ivo: Dicono che fa dei segnali.
+bruna: Punto, linea, punto. È una cosa che facevamo con mia figlia, con la pila, da una stanza all'altra. Vuol dire «ci sei?».
+bruna: Lei è rimasta su. Aveva le mani buone, l'hanno presa a fare i vetri, i palazzi alti. Ada. Ventinove, ne ha adesso. Trenta a giugno.
+ivo: E le risponde?
+bruna: No. La luce va fino là, vede? Batte sul mare e torna indietro. Come una palla contro il muro. È perché sta fermo.
+ivo: Il mare.
+bruna: C'è una chiusa, qui sotto. L'hanno messa loro. Io ci ho provato con una spranga, ma ho sessantotto anni e c'è il coso di guardia.
+- Mi guarda la tasca della giacca. Poi guarda altrove.
+bruna: La porta è quella. Io intanto faccio il caffè.
+set bruna_parlato
+end
+:: mar_bruna_vai
+--
+bruna: È sotto. Si tenga al corrimano che scivola.
+--
+bruna: La pila gliel'avevo regalata a otto anni. Doveva dormire e invece mi faceva i segnali da sotto la porta. Le ho tolto le batterie. Pensi che cattiva.
+--
+bruna: Poi gliele ho ridate. La notte dopo, ma gliele ho ridate.
+~~
+bruna: Il caffè è sul fuoco.
+bruna: Scenda, scenda.
+bruna: Stia attento al coso.
+==
+end
+:: mar_bruna_scelta
+bruna: Zitto un momento. Senta.
+wait 1.0
+bruna: Nove anni.
+- Si è seduta sul primo gradino. La lampada gira sopra di noi. La manopola è a portata di mano.
+bruna: Allora? L'hanno mandata per quello.
+foto mar
+?
+> Spegnere. -> mar_spegni
+> Girarla dall'altra parte, fino in fondo. -> mar_accendi
+:: mar_spegni
+set bruna_scelta
+- Fa un clic piccolo.
+bruna: Ah.
+bruna: No, niente. È che mi ero abituata alla luce. Aspetti che le trovo la porta.
+sospetto -5
+ore 16
+if pim_amico | pim: Si è spenta. Si riaccende?
+if pim_amico | - Non gli rispondo.
+-> mar_rientro
+:: mar_accendi
+set bruna_scelta
+set bruna_sveglia
+- La lampada ronza, poi fischia. Il fascio esce dritto sull'acqua e va. Non torna.
+bruna: Corto, lungo, corto. Lo faccia lei, mi tremano le mani.
+- Lo faccio io. Poi aspettiamo. Il caffè si è fatto freddo.
+wait 1.2
+- Laggiù, dietro la linea del cielo. Lungo. Corto. Lungo.
+bruna: ...
+bruna: «Dove sei stata», dice. Dove sono stata io! Ma senti questa!
+- Ride e si asciuga la faccia con lo strofinaccio dei piatti.
+level 1
+sospetto 6
+-> mar_rientro
+:: mar_rientro
+quiete: Lenti? Quando ha finito.
+-> rientro
+:: mar_bruna_fine
+if bruna_sveglia -> mar_bruna_vs
+--
+bruna: Vada, vada. Qui è a posto.
+--
+bruna: Salis, il cognome. In dialetto è il sale. Ci siamo nate, in mezzo.
+--
+bruna: La sera mi siedo qui e guardo dove c'era la luce. Per abitudine. Poi vado a letto presto.
+~~
+bruna: Si copra, che è umido.
+bruna: Buon viaggio.
+==
+end
+:: mar_bruna_vs
+--
+bruna: Ah, è lei. Stanotte mi ha risposto tre volte. La terza ha fatto lungo, lungo e basta. Secondo me si è addormentata con la pila in mano.
+--
+bruna: Le ho chiesto se mangia. Ha risposto sì in un modo che vuol dire no. La conosco, l'ho fatta io.
+--
+bruna: Il caffè adesso lo faccio per due. Il secondo lo butto, però lo faccio.
+~~
+bruna: Si sieda. Il mare fa rumore, adesso. Mi ci devo abituare.
+bruna: Stasera le chiedo del giugno. Trenta anni, a giugno.
+==
+end
+:: mar_disegno
+- Un foglio piegato, incastrato tra due sassi. È asciutto.
+- Il mare fatto a righe blu, tutte dritte, col righello. Sulla spiaggia una signora piccola piange, e le lacrime sono più grandi di lei.
+- Sopra, con un altro colore: «COSÌ VA BENE?». Sotto, a matita, qualcuno ha scritto «sì» e l'ha cerchiato.
+set dis_2
+nota Disegno: il mare a righe dritte. «Così va bene?»
+call disegno_preso
+end
+:: mar_boss
+- Una paratia alta come un palazzo. Dietro preme qualcosa.
+shake 8
+- Si muove la sabbia. Si muove tutto il fondo.
+if pim_amico | pim: Ivo. Ivo. Ivo.
+battle guardamare
+set granchio_ok
+if _r==1 | set guardamare_vivo
+if _r==1 -> mar_boss_w
+- Non si muove più. Passo intorno alle zampe.
+end
+:: mar_boss_w
+- Si sposta per farmi passare. Un passo avanti, storto. Ne fa un altro.
+end
+:: mar_cardine
+if mar_fatto -> mar_cardine2
+if !granchio_ok | call mar_boss
+- La macchina della chiusa. Vicino al perno la ghisa è scheggiata.
+?
+> Mettere la mano in tasca. -> mar_card_si
+> Lasciar stare. -> mar_card_no
+:: mar_card_no
+end
+:: mar_card_si
+call crepa
+set mar_fatto
+music mare
+- Dalla paratia esce un filo d'acqua. Poi due.
+- Sopra di me, lontano, un rumore lungo.
+end
+:: mar_cardine2
+- Dalla fessura viene odore di sale.
+end
+
+:: mar_bagnante2
+--
+bagnante: È bagnato! L'asciugamano! È l'unico bagnato di tutta la fila, allora è il mio!
+--
+bagnante: Mi sono alzato e sapevo perché. Volevo vedere se arrivava fin qui.
+~~
+bagnante: Arriva, arriva. Si sposti.
+bagnante: Tiro indietro la sdraio di un metro. Poi vediamo.
+==
+end
+
+:: mar_chiosco2
+--
+bagnante: Si scioglie! Il ghiaccio! Faccia presto, prenda qualcosa finché c'è!
+--
+bagnante: Ho messo un dito nell'acqua e l'ho assaggiata. È salata. Il sacchetto lo tengo, però.
+~~
+bagnante: Dica, dica, che qui gocciola tutto.
+bagnante: È mezz'ora che asciugo il banco. Che bellezza.
+==
+shop mare
+end
+
+:: mar_bimbo2
+--
+bimbo: È venuta e mi ha buttato giù il castello!
+ivo: Mi dispiace.
+bimbo: No! L'hai visto? Ha fatto splash e poi non c'era più!
+--
+bimbo: Adesso lo faccio più indietro. Se non lo prende è noioso, se lo prende subito pure. Devo trovare il punto.
+~~
+bimbo: Qui. No, più in qua.
+bimbo: Eccola, eccola, eccola!
+==
+end
+
+// a occhi chiusi, la prima volta (eco in mar_faro_in)
+:: mar_eco
+- Sotto la porta la polvere è smossa. Due segni di gomiti, piccoli.
+end
+// (12/12) cartello accanto alla barca degli scogli (moto in mar_scogli)
+:: mar_traghetto
+if _mtr -> mar_traghetto2
+- TRAGHETTO PER GLI SCOGLI. Parte quando nessuno guarda.
+set _mtr
+end
+:: mar_traghetto2
+- TRAGHETTO PER GLI SCOGLI. Il barcaiolo è a casa. Si parte lo stesso, quando nessuno guarda.
+set _mtr 0
+end

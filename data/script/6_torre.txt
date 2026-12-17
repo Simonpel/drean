@@ -1,0 +1,136 @@
+:: tor_ascensore
+- Il pulsante è disegnato. Bene, anche.
+end
+
+:: cap6_quiete
+if quiete_ok -> cap6_dopo
+quiete: Lenti. Si è spettinato.
+- Ha in mano un Modulo 7. Lo gira verso di me, perché veda la firma.
+quiete: Me l'ha lasciato sulla scrivania stamattina. Glielo leggo, così sente come suona.
+quiete: «Reparto Bianco. Arena Tullia: interruttore premuto, nessuna reazione. Revisore Fermo: in servizio. Note: nessuna.»
+if tullia_viva | ivo: Non l'ho premuto.
+if tullia_viva | quiete: Qui c'è scritto di sì. È la sua calligrafia, anche le virgole.
+if !tullia_viva | - Non dico niente. Le virgole sono dove le metto io.
+ivo: Li ho rotti tutti.
+quiete: Lo so. Li abbiamo messi lì per quello.
+wait 0.6
+quiete: Non se la prenda. Ogni sei, sette anni capita uno come lei. Se gli si dice di no diventa triste. Se gli si danno cinque cose da rompere, le rompe, si sfoga, e il lunedì è di nuovo qui. La Arena si è fermata a tre.
+ivo: Qui dove?
+quiete: Al lavoro.
+ivo: Da quanto non mangio?
+quiete: Non si agiti.
+ivo: Ieri cos'ho mangiato?
+quiete: Lenti, lei ha un bell'appartamento, una finestra, dei colleghi che le vogliono bene. Piove, va bene, ma a lei la pioggia piace. Ci abbiamo messo tanto a trovare la pioggia giusta.
+if giallo_detto | ivo: Anche Dario?
+if giallo_detto | quiete: È a quaranta metri dal bambino. Più vicino di così non si poteva, gliel'ho detto io di metterli nella stessa ala.
+if sospetto>=60 | quiete: I suoi rapporti erano terribili, sa? Ci ho riso tanto.
+if sospetto<60 | quiete: I suoi rapporti li rileggevo. Mi dispiaceva quando finivano.
+ivo: Mi faccia passare.
+quiete: Dietro di me c'è un muro.
+ivo: Allora si sposti.
+quiete: Lei non si ricorda com'è, fuori. Io non l'ho mai visto, però mi dicono che fa freddo. Torni a casa, su.
+battle quiete
+set quiete_ok
+if _r==1 | set quiete_viva
+music torre
+if _r==1 -> cap6_w
+- Nel cassetto ci sono i miei rapporti. Tutti. Sono in ordine di data.
+refresh
+load quiete:1
+end
+:: cap6_w
+quiete: Si copra.
+refresh
+load quiete:1
+end
+:: cap6_dopo
+if quiete_viva -> cap6_dopo_v
+- La penna rotola ancora, sul piano.
+end
+:: cap6_dopo_v
+--
+quiete: Mi scusi, mi gira un po' la testa. È normale, quando si cambia idea?
+--
+quiete: Amalia lavorava di notte, con la radio accesa. L'ho trovato scritto in fondo a una riga, tra due sbarrette. «Scusa il disordine.»
+ivo: A chi lo diceva?
+quiete: A me, credo. Non c'era nessun altro.
+--
+quiete: Là fuori a che ora si alzano?
+ivo: Dipende.
+quiete: Dipende! E come fanno?
+~~
+quiete: Vada. Io rifaccio l'agenda.
+quiete: Si copra, davvero.
+==
+end
+:: tor_fascicolo
+if visto_fasc -> tor_fascicolo2
+set visto_fasc
+- Uno schedario alto fino al soffitto. Su ogni cassetto: NOLENTI. NOLENTI, A-AB. NOLENTI, AC-AD.
+- L'ultimo in basso è piccolo, come quelli delle posate. Senza etichetta.
+- Lo apro. Dentro c'è una scheda sola.
+- «LENTI Ivo. Div. Sicurezza del Sonno. Progetto: blocco del risveglio spontaneo (CH-1). Autore unico.»
+- «Attivato il giorno 8. Il giorno 9 l'autore chiede il Velo per sé, con rimozione dei ricordi relativi. Concesso.»
+- C'è la firma.
+nota 90.417. CH-1. Autore unico.
+end
+:: tor_fascicolo2
+- Una scheda sola, in tutto il cassetto. La rileggo. La rileggo ancora.
+- Non cambia.
+end
+
+:: tor_brace
+if brace_ok -> tor_brace_fine
+set brace_ok
+music silenzio
+brace: Ci hai messo.
+ivo: L'hai letto anche tu?
+brace: Non mi serviva.
+ivo: Da sopra la mia spalla.
+brace: Da un po' più vicino.
+- Si guarda le mani. Le guardo anch'io. Ha un taglio sul pollice, lo stesso, nello stesso punto.
+ivo: Quella mattina. Quando ho premuto invio.
+brace: Ti ho detto di no. Non forte, perché eravamo in ufficio.
+ivo: Dovevi dirlo forte.
+brace: Eh. Adesso lo so.
+foto tor
+?
+> «Cosa devo fare?» -> tor_b1
+> «Sono stanco.» -> tor_b2
+> Non dire niente. -> tor_b3
+:: tor_b1
+brace: Lo vedi? Ancora che chiedi.
+-> tor_b4
+:: tor_b2
+brace: No che non sei stanco. È il contrario.
+-> tor_b4
+:: tor_b3
+brace: Ecco, questo è nuovo.
+-> tor_b4
+:: tor_b4
+if staccati>svegli | brace: Ti fanno male le nocche? No? Di là ti faranno male.
+if svegli>=staccati | brace: Con gli altri hai parlato. Con me è più difficile, io le risposte le so già.
+brace: Su le mani.
+battle brace
+music silenzio
+glitch 2
+eye close 2.0
+set cap 7
+set stato 0
+load rea_dorm:L
+heal full
+wait 2.0
+- Male.
+wait 0.9
+- La schiena. I denti. La luce.
+wait 0.9
+eye open 2.4
+title VII|La Veglia
+music veglia
+- C'è una lamiera, a un palmo dalla faccia. Un numero, al contrario.
+- Provo a muovere le dita. Quelle dei piedi ci mettono di più.
+- Ho freddo.
+autosave
+end
+:: tor_brace_fine
+end

@@ -1,0 +1,221 @@
+// DREAN — English: data/script/8_dopo.txt (after the credits). finale 1 = THE DARK, 2 = THE DOOR.
+:: dopo
+The cold comes in through my shoes. Someone has lit a fire in a bin and people warm their hands at it in turns, without talking.
+The cold comes in through my shoes. People are coming out of the Tower door, slowly. Some others go back in.
+
+:: dopo_su
+My back's broken. The cot next to me is breathing.
+I sit up. My head spins for a while, like when you get up too fast off a lawn.
+The plastic is cold. Over there it was warm.
+I put my shoes on. Over there I didn't have them.
+
+:: rea_letto_d
+My bunk. Someone slept in it last night: there's a blanket that isn't mine, neatly folded.
+On the nameplate, over IVOLENTI, someone has stuck a strip of tape. On the tape, in pen: IVO.
+The plastic still has my shape. It's tight on me now.
+I don't lie down in it. I sit on the edge, a moment.
+:: rea_cartello_d
+The sign is still there. The numbers have been scratched off with a key. Underneath, in chalk: “Sleeping here in shifts. Wake anyone who snores”.
+:: rea_cartello_d2
+Under the number of bunks someone has started making tally marks, in groups of five. They reach the bottom of the sign and carry on along the wall.
+:: rea_macchina_b
+The screen is off. I can see my face in it, with a beard.
+:: rea_macchina_p
+An eye, half open. Under it, a file name: ANDREA_N_0. The cursor is blinking.
+:: rea_culla_buio
+The cot is empty. The sheets are pulled back the way people do when they get up on their own.
+The second Veil is gone. The price tag is left on the bedside table.
+The mattress still has the shape, a small one. I put my hand on it. It's been cold for a while.
+The cables hang loose. One is still swinging a little.
+The glass on the bedside table is empty. Someone drank it.
+:: rea_culla_porta
+Andrea is asleep. Breathing slowly, regularly. The second Veil is on the bedside table, with its tag.
+Put it on.
+Not yet.
+:: rea_culla_d2
+Ten, nine, eight. This time I get to three.
+
+:: rea_vecchia_d
+You're still alive. Good. There are lots of us round the bins now. We don't count each other any more.
+I had a cross put up for Guido. Wooden, they took the marble for houses. I wrote on it: he's stopped coughing.
+I buried my husband in winter, under the snow. Before he died he wanted to tell me something and I told him to be quiet. I don't know what it was.
+They asked me if I'm going down too. To see what, I said, to see him? They said nobody knows. Then no.
+Now at night they all sleep, and snore. I stay awake listening to them. I feel rich.
+Cover up.
+Sit down a bit, go on. The step belongs to everyone now.
+:: rea_uomo_d
+I found the salt! On the third floor, in a cupboard. There's a family living on the third floor now. Their little one wears the bib.
+Forty people pay the service charge now. In potatoes, mostly.
+The second floor empties in the evening and fills up in the morning. They go down to sleep down there and come up for breakfast. I feel like I've got a hotel.
+At night the building makes noise. Someone turning over in bed, someone coughing. Thirty years I hadn't heard it.
+Good evening to you.
+Need some salt? I've got some now.
+:: rea_banchetto_d
+Apples. Now there's more worm than apple. The trees went thirty years with nobody, you've got to understand them.
+I put up a sign: one each. They read it and take two. Fine, I know they're hungry.
+This morning a little girl took one without paying. Red hair, barefoot in the snow. She was laughing. I let her go, what was I supposed to do.
+On Sundays I take a crate down. They don't need them down there. There's a little girl who asks me for them anyway, and then just looks at them.
+With worm?
+Take it, take it.
+:: rea_ada_d
+I do windows. Nobody wants the tall buildings any more, but the low windows, yes.
+My mother woke up, they told me. In Stillsea. I don't know where she is. If she wants, she knows where I am.
+Does she know where you are?
+No. But she ought to.
+Move, it's dripping.
+I've still got half a shop front.
+:: rea_ada_d2
+Did she tell you to come? I told her to stay sitting down. She won't sit down.
+She makes the coffee too strong. I drink it, then when she's not looking I pour it away. Then she makes it again.
+On Fridays she goes down to the lighthouse. She comes back happy and with sand in her shoes, which isn't there.
+At night she signals to me from her bed, with the lighter. We're in the same room.
+Hold the bucket for me, while you're here.
+East side, fortieth floor. No, not any more. You just feel like saying it.
+:: rea_bruna_d
+Young man! Come and hold my ladder, my daughter says I'm old.
+I make the coffee and she pours it away. She says I make it too strong. I make it the way she always drank it.
+Have you seen the real sea? They tell me it's three days' walk. Does it move, at least?
+It moves.
+Thank goodness.
+Every so often I go down to see the lighthouse. I keep it lit, even if it's no use to anyone any more. It's use to me.
+The lighthouse is gone. That's fine. Now if I do short, long, short, she's in the next room and says to me: stop it, Mum.
+Wrap up well.
+Are you someone who answers signals? You never know.
+:: rea_bruna_ada
+Have you got a torch? No, eh. I ask everyone.
+Mrs Salis. That one over there, with the buckets.
+She turns round. She looks for a long time.
+She's shorter.
+No. It's me who's got shorter.
+She goes towards her slowly, then faster. I can't hear what they say. At one point Ada gives her the bucket to hold.
+:: rea_olmo_d
+Ah, you. I burnt the potatoes this morning. There's nobody left to blame.
+Ah, you. I laid the table for two again this morning. Then I ate both plates, so as not to waste them.
+My legs won't have it. Eleven years sitting down. The doctor says walk. Which doctor, anyway: a lady who used to be a nurse.
+At night I don't dream anything. I shut my eyes and then it's day. Feels like I've missed the rest of the film.
+The ones who go back down ask me if I'm coming. I've thought about it. Then I thought that down there the roast doesn't burn.
+They told me today is Tuesday. I wrote it on my hand, look.
+Cold, eh.
+Wrap up, you're thin.
+If you pass the house, there's roast. Burnt, but it's there.
+:: rea_dario_d
+Ivo! Look who's here. See him? His jumper's too small. It's tiny on him.
+Forty metres. I did them counting, like the register. At thirty-one I sat down on the floor and he goes: come on, sir.
+Six weeks I looked for him. Then someone tells me: there's a wall, down on level four, covered in eyes. I recognised them straight away, the eyes.
+I asked him if he remembers his mum. He said yes, but he described her like the art teacher. I didn't tell him.
+He sleeps with the light on. He didn't before. He says if he shuts his eyes there's nothing there any more, and he doesn't like it.
+On Saturdays he wants to go back down, to finish an exercise book. I take him. Then at six I go and pick him up.
+I'm not letting him out of my sight, sorry if I don't look at you.
+Milo, your scarf.
+I'm teaching again, you know? Seven pupils. Four of them are grown-ups.
+:: rea_milo_d
+You're the one who wasn't the supply teacher.
+I finished the book. Now I do faces. Noses are hard.
+Dad cries when he laughs. He does it at school too, and the others laugh.
+Saturday I'm going back down. Down there the pencil doesn't wear down.
+When I shut my eyes I don't see anything any more. Before, I saw all the eyes I'd done.
+Keep still, I'm drawing you.
+Your ears are crooked. It's not your fault.
+:: rea_zeno_d
+Partner! Need anything? A curtain, a pan. I lend, and then you mind my stall for an hour.
+Ah. You. Remember the cable ties? I do, I've still got the marks.
+I'm sorry.
+Get away. That was your job. Mine was cheating people. We're even.
+I found Livio. Dormitory eleven, row forty-two. He woke up and asked me: did I keep lookout? I told him yes, brilliantly.
+I've got a brother. Livio. I don't know where he is. I started from Dormitory one. I'm on six.
+Nobody sells hours here. They're just there, and they run out. A con, if you think about it.
+On Thursdays I go back down to play. No money, for beans. It's the same.
+I tried dreaming of winning. Nothing. You lie down and then it's morning.
+Watch your wallet. Joking, nobody's got one.
+Partner.
+:: rea_tullia_d
+Lenti. Got your hands free? Good. That crate goes to the bakery, that other one to Dormitory three.
+Don't thank me for the White. I woke up with a shaved head and a needle in my arm. I'm still deciding who to blame.
+The ones who go down in the evening, I count them at the entrance. In the morning I count them again. If one's missing I go and get them.
+There are too many of us and not enough bread. Every morning someone says it was better before. I give them a crate to carry and it passes.
+Nives showed me the broom handle. The notches, one a day. We argued about how many there were. She was right.
+Get moving, it's freezing.
+Don't stand in front of the door. I need to see it.
+:: rea_fermo_d
+Lenti.
+He waits. I wait too. A good while goes by.
+Your tie. No. Nothing, never mind.
+My wife says I snored all night. I say I didn't sleep a wink. We're both right.
+I slid the Veil off her myself. Gently, one side first, like the lady with the broom said. She opened her eyes and said: you've put on weight.
+Sometimes she wants to go back down, to see the lighthouse woman's sea. I take her as far as the door. Not inside.
+We went to the seaside, the real one. It's grey. It rained the whole time. She said it was better that way.
+I'm thinking about it.
+Go slowly, Lenti.
+:: rea_nives_d
+Feet up. Joking. There's nothing to sweep here, it all needs throwing out.
+You. I clipped you round the ear, last time. Did you deserve it? I can't remember why.
+Elio's at the bakery. He makes the bread at night. He says he's used to staying awake at night, because of someone under the bed.
+I've got a grandson, Elio. I ask all the tall lads. One said yes to make me happy.
+The little girl from seven. Has she gone?
+I don't know.
+Then yes. People like you say I don't know when it's yes.
+She's still there.
+Then I'll take her the mop. I'll tell her: you missed a bit. That'll make her laugh.
+I put the notched handle in the fire. It made green smoke. I've stopped counting.
+Have you eaten?
+Straighten your back.
+Go on, go on, you're under my feet.
+:: rea_sveglio_d
+Excuse me. What year is it?
+I tell him. He thinks for a moment.
+Ah. Oh well. I thought it'd be worse.
+My feet hurt. I hadn't used them for eleven years. They told me to walk a bit every day. I'm walking now. From here to there.
+Tonight I'm going back down. I left a card game half finished, with someone from Stillsea. I was winning.
+Last night I shut my eyes and it was dark. Just dark. I loved it, I'd forgotten.
+From here to there.
+What year did you say?
+
+:: rea_ricca_d
+They took the armchairs away, to burn them. I kept the piano stool. They'd already burnt the piano.
+Augusto sleeps through there, in the little girl's room. Every so often I open the door and look at him. He doesn't snore any more. He smiles, which is worse.
+I had Augusto's armchair taken away. I never looked at it, but it was there.
+I gave my shoes to a girl. They were a size too big. She said thank you in a way that offended me.
+My husband's given up tennis. He said he's not a hundred and forty any more. He's seventy-eight. He liked that, I think.
+Go on. I'll watch the snow.
+The fireplace works, you know? I've only just found out.
+
+:: nuc_andrea_d
+You came back. You said tomorrow evening and it's tomorrow evening.
+I told you.
+Everyone says that. But you came.
+If you want to go back over there, there's the alarm clock. Dad put it there for the grown-ups.
+Today a lady came and asked me for the sea that moves. I made it for her. She said it was too wet.
+Dad comes on Tuesdays. As soon as he gets here he falls asleep. So I watch him.
+Dad doesn't come. I know why. A man with a moustache told me, quietly, thinking I couldn't hear.
+What's it like, over there? Is it cold?
+Fairly.
+And do people wake up on their own? With nothing?
+With an alarm clock.
+How horrible. I wake them up with music.
+I tried making snow. It comes out warm. I don't know how you make it cold.
+Tomorrow evening?
+Bring me something real. Anything.
+If you fall asleep over there I'll see you coming.
+:: nuc_greg_d
+Ivo! I've got a list! Look: a quarter of an hour each. The one with the moustache has booked two slots.
+Someone asked me to scare him, so he wakes up sooner. You can wake up like that too, you know? I learned it.
+I unpacked the suitcase. There was only the mug in it. But it was nice having it ready.
+Grr. Is that all right?
+The next one's at nine. From nine to quarter past nine.
+:: nuc_pim_d
+It's still lit! Ivo, can you see? It's still lit.
+Over there, where you are, is there a ceiling? Sometimes I come and make the reflection. You pretend it's a lamp.
+I've got a bed! Andrea made it for me. It's small and I don't sleep, but it's mine.
+I'll give you light as far as the alarm clock.
+Short, long, short.
+:: nuc_quiete_d
+Lenti. What time shall I wake you?
+I don't know. Early.
+Early. I'll write it like that. Someone will understand.
+I used to make people sleep. Now I wake them. It's the same job, turned the other way round.
+In my office there was a drawer that wouldn't open. Inside there were sheets written at night, you could tell from the handwriting. At the bottom of each one it said: sorry about the mess.
+May I ask you something? What's it like, waking up?
+It's cold.
+I'll make a note of it.
+Early, I wrote.
+Take your time, Lenti.

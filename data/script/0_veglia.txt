@@ -1,0 +1,2526 @@
+// ===================================================================== PROLOGO
+// Stanza sette della clinica, trentun anni prima (mappa cli_stanza). Si gioca la bambina: nessuno dice chi è.
+// Il padre finisce la fascia, lei si addormenta alle 4:17; poi lo spot delle Andrelline, che rimpicciolisce nella TV di Ivo.
+:: prologo
+music silenzio
+eye close 0
+wait 1.2
+papa: Drea. Dormi?
+wait 0.9
+drea: No.
+wait 0.7
+papa: Neanch'io.
+eye open 1.6
+luogo
+end
+
+:: cli_occhi
+drea: Uno, due, tre, quattro. Li riapro. È uguale a prima.
+end
+
+:: cli_letto
+--
+drea: Il cuscino l'ho girato tre volte. È freddo da tutte e due le parti per un po', poi basta.
+--
+drea: Sotto non c'è niente. Ho guardato con la pila, prima che l'infermiera se la riprendesse.
+--
+drea: Quando chiudo gli occhi quella cosa sta lì che aspetta. Tanto io non dormo.
+~~
+drea: Se mi sdraio adesso papà smette di cucire. Allora no.
+
+:: cli_sveglia
+--
+drea: Quattro, uno, sei.
+--
+drea: Quando la guardo non cambia mai. Appena mi giro cambia.
+--
+drea: Papà dice che a quest'ora dormono anche i dottori. Uno l'ho sentito russare.
+~~
+drea: Quattro, uno, sei. Ancora.
+
+:: cli_finestra
+--
+drea: Ci sono sette finestre accese. Come la stanza.
+--
+drea: Sei. Uno è andato a letto.
+--
+drea: Quella in alto è accesa sempre. Secondo me lì c'è una bambina come me.
+~~
+drea: Le stelle non le conto, se no non finisco più.
+
+:: cli_disegni
+--
+drea: Questa è una torre con l'orologio. Le lancette non le so fare, allora è sempre la stessa ora.
+--
+drea: Il faro. Il giallo è finito a metà, la luce l'ho fatta col dito.
+--
+drea: Una bilancia. Da una parte ci sono le ore. Dall'altra non mi ricordo.
+--
+drea: Quello è tutto bianco. Non l'ho ancora fatto. Cioè sì, è qui.
+~~
+drea: Domani faccio il mare. Oggi non mi viene.
+
+:: cli_mare
+--
+drea: Il mare sul muro l'ha fatto una signora con la scala. Ci ha messo tre giorni. Un gabbiano me l'ha fatto fare a me.
+--
+drea: Il mio è quello storto. Gli altri sono suoi.
+--
+drea: Il mare vero va avanti e indietro. Questo sta fermo. Mi piace di più.
+~~
+drea: Sulla barca non c'è nessuno. Ci si può salire.
+
+:: cli_lampada
+--
+drea: La lampada l'ha portata papà da casa. Quella della clinica ronza.
+--
+drea: Scotta. Non l'ho toccata, lo so e basta.
+~~
+drea: Se la spengo papà non vede l'ago.
+
+:: cli_papa
+// il contatore sale prima di leggere questa riga: >=4 vuol dire dopo le tre visite
+if n_cli_papa>=4 -> cli_fascia
+--
+papa: Ancora un minuto.
+drea: L'hai detto prima.
+papa: Prima era un altro minuto.
+--
+- Il filo è scappato dall'ago. Lo rimette dentro con la punta della lingua fuori dai denti.
+papa: Non guardare, che se guardi mi viene storta.
+drea: Ti è venuta storta anche quando non guardavo.
+papa: Quella era la prima.
+--
+papa: Porca...
+papa: Niente. Niente, Drea. Mi sono punto.
+drea: Fammi vedere.
+papa: Non c'è niente da vedere. Vai a sederti.
+
+:: cli_fascia
+amb
+papa: Vieni qua. Girati.
+- Le passa sugli occhi una striscia di stoffa e la chiude dietro la testa. Dentro la stoffa c'è un filo che luccica.
+papa: Stretta?
+drea: No.
+papa: Storta?
+drea: Non lo so. Non vedo.
+papa: Giusto.
+papa: A letto, adesso. Io resto qui.
+eye close 0.6
+set _cli_letto
+refresh
+ivo hide
+wait 0.8
+eye open 1.2
+wait 0.8
+drea: Papà.
+papa: Mh.
+drea: Si vede il mare.
+papa: Quale mare?
+drea: Quello del muro. Però vero.
+wait 0.6
+drea: Sta fermo. Le onde stanno su e non vengono giù.
+papa: E ti piace?
+drea: Sì.
+wait 1.4
+foto cli
+drea: C'è posto.
+papa: Per chi?
+wait 2.2
+set _cli_ora
+refresh
+wait 1.4
+papa: Drea?
+wait 1.8
+papa: Brava.
+set _cli_buio
+refresh
+music andrea
+wait 3.0
+eye close 2.5
+wait 1.0
+set _ivo_letto
+spot casa:Y hide
+-> prologo_ivo
+
+// dopo lo spot, che è finito nella sua TV: Ivo è a letto a occhi aperti, si gira, si alza
+:: prologo_ivo
+wait 1.4
+- Quattro e diciassette.
+wait 0.5
+set _ivo_girato
+refresh
+- Provo a girarmi dall'altra parte.
+wait 1.2
+set _ivo_girato 0
+refresh
+- Quattro e diciassette.
+wait 0.4
+music ufficio
+set _ivo_letto 0
+refresh
+ivo show
+end
+
+:: occhi_veglia
+if cap>=7 -> occhi_vero
+- Chiudo gli occhi. Vedo le palpebre, da dentro. Li riapro.
+end
+:: occhi_vero
+- Chiudo gli occhi. Mi lacrimano, per la luce.
+end
+
+:: casa_letto
+if cap>=6 -> casa_letto6
+if !pro_letto -> casa_letto1
+- Il letto è rifatto. Non ci ho dormito neanche stanotte.
+end
+:: casa_letto1
+- Tiro il lenzuolo, gli angoli, il cuscino.
+- Sotto il materasso c'è ancora. Me la metto in tasca.
+set pro_letto
+nota Turno alle nove meno tre.
+end
+:: casa_letto6
+- Sollevo la coperta. Ce n'è un'altra sotto. Sollevo anche quella.
+- Smetto alla nona.
+end
+:: casa_porta
+- Così no. Prima il letto. Se passano a controllare e lo trovano sfatto mi tocca la visita.
+end
+:: casa_specchio
+if cap>=6 -> casa_specchio6
+- Uno specchio, con un lenzuolo sopra. Ce l'ho messo io il primo anno. Non mi ricordo perché.
+end
+:: casa_specchio6
+- Tolgo il lenzuolo. Nello specchio ci sono il letto, la lampada, la finestra.
+wait 0.8
+- Davanti allo specchio non c'è nessuno. Rimetto il lenzuolo.
+end
+:: casa_tv
+if cap>=6 -> casa_tv6
+--
+voce: ...e con questi siamo a dieci miliardi e novecento milioni di residenti. Il Ministero ricorda che il rientro non è previsto per le fasce dalla C alla F.
+voce: Il tempo. Pioggia.
+--
+voce: ...festeggiato al circolo del tennis il più anziano degli abbonati al Canone. Centoquarant'anni. Erano presenti i soci, tutti e due.
+--
+voce: ...il Ministero smentisce che qualcuno si sia svegliato da solo. Chi ne conoscesse uno è pregato di accompagnarlo allo sportello.
+--
+voce: Per la rubrica dei ricordi, una signora ci scrive: avevamo un cane che sapeva aprire la porta. Grazie, signora.
+~~
+- Un documentario sulle nuvole. Sono sempre le stesse tre.
+- Pubblicità di materassi. Nessuno ci sta sopra.
+- Il monoscopio. In basso l'ora: 4:17.
+==
+end
+:: casa_tv6
+--
+voce: Il tempo. Il tempo. Il tempo.
+--
+voce: Buonanotte. Sono le quattro e diciassette, buonanotte. Sono le quattro e diciassette.
+~~
+- Lo schermo è di cartone. Le righe le hanno fatte col righello.
+- Dietro non c'è il filo.
+==
+end
+:: casa_tavolo
+if cap>=6 -> casa_tavolo6
+- Una busta, già aperta. «Gentile Lenti, la Sua domanda di Canone di Veglia è stata respinta. Resta valida la deroga riservata ai volenti.»
+- È la sesta. Le altre sono nel cassetto.
+end
+:: casa_tavolo6
+- La busta. «Gentile Lenti, la Sua domanda di risveglio è stata respinta.»
+- Veglia, c'era scritto. Di Veglia.
+end
+
+// ---- a occhi chiusi, al cap. VI, la prima volta (eco in casa e nell'ufficio della Direttrice)
+:: casa_eco
+- Il cuscino ha il buco di una testa. Non ci ho dormito.
+end
+:: qui_eco
+- Per terra, lì, è bagnato. Un alone che si asciuga mentre lo guardo.
+end
+
+// ---- la credenza: una cosa per ogni Distretto chiuso (casa, A B E F G)
+:: casa_dom
+if cap>=6 -> casa_dom6
+if olmo_sveglio -> casa_dom_t
+--
+- La fetta di torta del signor Pace, nella carta. Non mi ricordo di averla portata su.
+--
+- La annuso. Zucchero e detersivo, come laggiù.
+--
+- Ieri l'ho buttata nel secchio. Stamattina era qui, incartata uguale.
+~~
+- La carta è ancora unta. Non asciuga.
+- Non ha fatto la muffa. Non fa niente, questa torta.
+- Prima o poi la mangio.
+end
+:: casa_dom_t
+--
+- Un tovagliolo a quadri, piegato in quattro. È quello che gli tiravo su per i piedi.
+--
+- Sul bordo c'è una P ricamata, storta. Lo ha fatto qualcuno che aveva fretta, o che non ci vedeva più.
+--
+- Sa di arrosto. Bruciato, ma poco.
+~~
+- Lo apro e lo ripiego. Prima era piegato meglio.
+- Ha un angolo bruciacchiato.
+- Non è mio. Lo lascio dov'è.
+end
+:: casa_dom6
+if olmo_sveglio -> casa_dom6t
+--
+- La fetta di torta. Il piatto sotto è di cartone, la credenza è di cartone. La torta no: la carta si stropiccia e unge le dita.
+--
+- La sollevo. Pesa quanto pesa una fetta di torta.
+~~
+- Me la metto in tasca, poi la rimetto giù.
+- È l'unica cosa in casa che fa ombra.
+end
+:: casa_dom6t
+--
+- Il tovagliolo del signor Pace. Il tavolo è disegnato a pennarello, le sedie pure. Il tovagliolo si piega.
+--
+- Lo stringo. Sotto le dita ci sono i fili, uno per uno.
+~~
+- La P storta c'è ancora.
+- Lo appoggio piano, come se dormisse qualcuno.
+end
+:: casa_mar
+if cap>=6 -> casa_mar6
+if bruna_sveglia -> casa_mar_p
+--
+- Una conchiglia. Laggiù erano bagnate tutte, anche quelle sulla sabbia asciutta. Questa no.
+--
+- Me la metto all'orecchio. Niente. Neanche il rumore che fanno tutte.
+--
+- Ha un forellino in cima. Qualcuno ci aveva infilato uno spago, per portarsela al collo.
+~~
+- È leggera. Sembra di carta.
+- Ci soffio dentro. Esce un po' di sabbia.
+- La giro. Dall'altra parte è uguale.
+end
+:: casa_mar_p
+--
+- Una pila da tasca, blu. È di Ada. Non so come ci è arrivata, qui.
+--
+- La accendo verso la finestra. Corto, lungo, corto. Di fuori non risponde nessuno, ovviamente.
+--
+- Le batterie sono nuove. Bruna gliele ha ridate.
+~~
+- La spengo. Si scalda in fretta.
+- Sul fondo c'è un graffio a forma di A.
+- La lascio girata verso la finestra.
+end
+:: casa_mar6
+if bruna_sveglia -> casa_mar6p
+--
+- La conchiglia. In questa casa le pareti si piegano se ci si appoggia. Lei è dura, mi graffia il pollice.
+--
+- La batto sulla credenza. Fa toc. La credenza fa un rumore di scatola.
+~~
+- Ha ancora la sabbia dentro.
+- La lascio al centro, che non cada.
+end
+:: casa_mar6p
+--
+- La pila di Ada. La lampada qui di fianco è un cono di carta colorato di giallo. La pila fa luce davvero.
+--
+- Corto, lungo, corto. Sul muro di cartone si vede il tondo.
+~~
+- Si scalda, come prima.
+- La spengo per non consumarla.
+end
+:: casa_mer
+if cap>=6 -> casa_mer6
+if registro_bruciato -> casa_mer_f
+--
+- Il cappello di Zeno Lotto. L'ultima volta era sulla slot, girato dalla parte sbagliata.
+--
+- Dentro, sulla fodera, c'è scritto a penna: «se trovato, ridare a Lotto». E un numero che non ha abbastanza cifre.
+--
+- Me lo provo. È piccolo. Lo rimetto giù prima di guardarmi.
+~~
+- Lo giro dalla parte giusta.
+- Sulla tesa c'è un bruciaticcio di sigaretta.
+- Me lo tenga lei, aveva detto. Lo tengo.
+end
+:: casa_mer_f
+--
+- Due fiammiferi. Uno spento al primo colpo, l'altro bruciato fino alle dita.
+--
+- Sanno ancora di zolfo. E di carta, tanta.
+--
+- Non fumo. Non ho fornelli a gas. Non so cosa farmene, e non li butto.
+~~
+- Li metto in fila, testa contro testa.
+- Quello buono è rimasto quello spento.
+- Odorano di Mercato.
+end
+:: casa_mer6
+if registro_bruciato -> casa_mer6f
+--
+- Il cappello di Zeno. Ci batto le nocche sopra, poi sulla credenza. Il cappello fa feltro, la credenza fa cartone.
+--
+- Ci metto dentro la mano. È tiepido. Qualcuno se l'è appena tolto.
+~~
+- Lo giro dalla parte giusta.
+- Lo lascio dove sta.
+end
+:: casa_mer6f
+--
+- I due fiammiferi. In una casa di cartone, non li dovrei tenere qui.
+--
+- Li stringo. Le teste sono nere, sporcano.
+~~
+- Li metto più lontano dalla parete.
+- Quello spento lo potrei accendere ancora. Non lo faccio.
+end
+:: casa_arc
+if cap>=6 -> casa_arc6
+if gregorio_amico -> casa_arc_t
+--
+- Un pezzo di spago. Era quello della valigia di Gregorio. Ha ancora la piega del nodo.
+--
+- Lo avvolgo sul dito. Basta per tre giri.
+--
+- Il nodo l'aveva fatto doppio, perché la valigia non si aprisse per strada. La valigia non è arrivata da nessuna parte.
+~~
+- Odora di polvere e di biscotti.
+- Lo srotolo e lo arrotolo.
+- Non ci lego niente.
+end
+:: casa_arc_t
+--
+- Una tazza di latte. È tiepida. Non l'ho scaldata io.
+--
+- La pellicina sopra si è rifatta. L'avevo tolta ieri.
+--
+- La bevo. Domani la tazza è di nuovo piena, e tiepida.
+~~
+- Sul bordo c'è un segno, come di un dente grosso.
+- Diplodoco, dico alla tazza. Non so perché.
+- La lascio lì. Di latte ne ha altro.
+end
+:: casa_arc6
+if gregorio_amico -> casa_arc6t
+--
+- Lo spago della valigia. Qui i nodi non tengono: le cose sono incollate.
+--
+- Lo tiro. Resiste.
+~~
+- Lo avvolgo sul dito e lo tolgo.
+- Lo lascio arrotolato.
+end
+:: casa_arc6t
+--
+- La tazza di latte, tiepida. Il fornello qui è disegnato, con le fiamme a pastello. Il latte scotta un poco lo stesso.
+--
+- Ci tengo le mani intorno finché passa il tepore alle dita.
+~~
+- La pellicina c'è sempre.
+- La rimetto giù senza far rumore.
+end
+:: casa_bia
+if tullia_viva&bia_fatto&cap>=6 -> casa_bia6t
+if tullia_viva&bia_fatto -> casa_bia_t
+if cap>=6 -> casa_bia6
+--
+- Un barattolo di vetro, vuoto. È quello che mi ha ridato Madama Usura. Il tappo è avvitato forte.
+--
+- C'è ancora l'etichetta, scritta da lei: il mio nome, una data, «buono stato».
+--
+- Lo apro. Non esce niente. Lo richiudo lo stesso, in fretta.
+~~
+- Il vetro è appannato da dentro.
+- Lo giro. Sul fondo c'è un prezzo cancellato.
+- Lo lascio chiuso.
+end
+:: casa_bia_t
+--
+- Un braccialetto del Reparto Bianco, di plastica. C'è scritto a penna: TULLIA e un numero.
+--
+- È tagliato con le forbici, di netto. Non se l'è strappato, se l'è tolto.
+--
+- Dentro, piccolo: «riga». E una freccia verso il basso.
+~~
+- È ancora caldo di polso.
+- La plastica si è ingiallita dove c'era il nome.
+- Lo metto in fila con le altre cose.
+end
+:: casa_bia6
+--
+- Il barattolo di Usura. Il vetro è vetro, anche qui. Lo batto con l'unghia, suona.
+--
+- Lo tengo davanti alla lampada di carta. Sul fondo c'è un cerchio più chiaro, dove stava appoggiato qualcosa.
+~~
+- Il tappo non gira più. Va bene così.
+- Lo rimetto in fila.
+end
+:: casa_bia6t
+--
+- Il braccialetto di Tullia. Il tavolo, il letto, il muro: tutto cartone. Il braccialetto si piega e torna come era.
+--
+- Lo giro. «Riga», e la freccia.
+~~
+- Guardo per terra. Non c'è niente.
+- Lo lascio con le altre cose. Sono le uniche che pesano.
+end
+
+:: str_cartello
+if _cart -> str_cartello2
+- VIA DEI LAMPIONI. Zona residenti in servizio.
+set _cart
+end
+:: str_cartello2
+- VIA DEI LAMPADARI. Zona residenti in servizio.
+set _cart 0
+end
+:: str_monitor
+--
+voce: DREAN. Cercate il riposo? Ve lo diamo noi.
+--
+voce: DREAN, da trentun anni. Il primo Velo fu cucito a mano.
+--
+voce: Cercasi personale di vigilanza. Turni di quarantotto ore, vitto compreso, posti in piedi.
+~~
+- Una bambina di profilo che dorme. È il marchio, credo. Non si vede mai intera.
+- «Ve lo diamo noi.» Poi lo schermo resta blu per un pezzo.
+- Un numero che sale. Dieci miliardi e novecento milioni, e qualcosa.
+==
+end
+:: str_bidone
+- Un bidone vuoto e pulito. In sei anni non ho mai visto passare chi lo svuota.
+end
+:: str_vecchio
+if cap>=6 -> str_vecchio6
+if cap>=3 -> str_vecchio3
+--
+vecchio: Piove.
+ivo: Eh.
+vecchio: Han detto che smetteva.
+--
+vecchio: Lei lavora lì dentro?
+ivo: Al tredici.
+vecchio: Io ci ho messo i pavimenti. Cioè, mi ricordo di averli messi.
+--
+vecchio: Scusi la tosse.
+ivo: Non ha tossito.
+vecchio: No? Ero sicuro.
+--
+vecchio: Mi chiamo Guido, comunque. Non me l'ha chiesto nessuno ma mi faceva piacere dirlo.
+~~
+vecchio: Vada, vada. Io aspetto qui.
+vecchio: Mia moglie dice che mi bagno. Ma dov'è che lo dice, poi.
+vecchio: Oggi mi pare più fitta.
+==
+end
+:: str_vecchio3
+--
+vecchio: Piove.
+ivo: Han detto che smetteva.
+vecchio: Chi?
+--
+vecchio: Stanotte tossivo e mia moglie mi diceva di stare zitto. Però io non ce l'ho, un letto. Sto qui.
+--
+vecchio: Lei se lo ricorda l'odore della legna? Io so che c'era. So la parola.
+~~
+vecchio: Guardi come cade dritta.
+vecchio: Se vede una signora coi capelli raccolti, le dica che ho smesso. Di tossire.
+vecchio: Non mi bagno neanche, ci ha fatto caso?
+==
+end
+:: str_vecchio6
+--
+vecchio: Piove.
+vecchio: Piove.
+- Di profilo non si vede.
+--
+vecchio: Gui. Gui. Gui.
+--
+- Ha la bocca aperta su una parola che non gli hanno finito di disegnare.
+~~
+vecchio: Pio.
+vecchio: Ve.
+==
+end
+:: str_donna
+if cap>=6 -> str_donna6
+if cap>=4 -> str_donna4
+--
+donna: Lei è quello del terzo, no? Le si vede la luce accesa.
+ivo: Sì. Scusi.
+donna: No, per carità. Fa compagnia.
+--
+donna: Io sto di fronte. La sera vedo lei che va su e giù, su e giù. Poi si siede sul letto e rifà gli angoli.
+ivo: Alle quattro di notte?
+donna: Non dormo nemmeno io.
+--
+donna: Ha mai provato col latte caldo? A me lo portava mia nonna. Per dormire non serviva a niente. Però la sentivo salire le scale con le ciabatte.
+~~
+donna: Buon lavoro.
+donna: La saluto dalla finestra, stasera.
+donna: Non si stanchi troppo.
+==
+end
+:: str_donna4
+--
+donna: Lei è quello del terzo. Ieri sera la luce era spenta.
+ivo: Non l'ho mai spenta.
+donna: Allora era un'altra finestra.
+--
+donna: Le ho fatto ciao, ieri. Lei era in piedi in mezzo alla stanza con gli occhi chiusi. Per delle ore.
+--
+donna: Ho provato a contare i piani del suo palazzo. Mi viene tre ogni volta, e poi ricomincia da tre.
+~~
+donna: Si guardi, quando rientra.
+donna: Non ci faccia caso, sono stanca.
+donna: Stasera tengo la tenda chiusa, se non le dispiace.
+==
+end
+:: str_donna6
+--
+donna: Lei è quello del terzo, no? Lei è quello del terzo, no?
+--
+donna: Le si vede la luce. Le si vede la luce attraverso.
+~~
+donna: No?
+donna: Lei è quello.
+==
+end
+:: str_bimbo
+if cap>=3 -> str_bimbo3
+--
+bimbo: Signore, ha visto una palla?
+ivo: No. Di che colore?
+bimbo: Non mi ricordo.
+--
+bimbo: Se la trova, è mia. C'è scritto il nome col pennarello.
+ivo: E come ti chiami?
+bimbo: C'è scritto sulla palla.
+--
+bimbo: Mia sorella dice che di là dalla strada finisce. Io non ci vado perché poi non so tornare.
+~~
+bimbo: Ha guardato bene?
+bimbo: Conto fino a cento e poi la cerco io.
+bimbo: Novantotto. Novantanove. Novantotto.
+==
+end
+:: str_bimbo3
+--
+bimbo: Signore, perché cammina sempre dritto?
+ivo: Vado al lavoro.
+bimbo: Però non gira mai.
+--
+bimbo: Se metto il dito sul muro, il dito non si sporca. Provi.
+--
+bimbo: Ho trovato la palla, però era in un sogno. Non si può portare fuori.
+ivo: Fuori da dove?
+bimbo: Dal sogno! Come fa a non saperlo, lei ci lavora.
+~~
+bimbo: Dritto, dritto, dritto.
+bimbo: Oggi piove più a sinistra.
+bimbo: Io so fare la ruota ma qui non gira.
+==
+end
+:: atr_lucilla
+if cap>=6 -> atr_lucilla6
+if vista_targa&!_lt -> atr_lucilla_t
+if cap==0 -> atr_lucilla0
+if cap>=4 -> atr_lucilla4
+--
+lucilla: Buongiorno Lenti! Badge, grazie. Perfetto. Buon lavoro!
+--
+lucilla: Ah, sempre lei. Le do un consiglio: la macchinetta al tredici mangia le ore. Faccia finta di niente e le restituisce.
+--
+lucilla: Sa che lei è il mio preferito? Non lo dica agli altri. Glielo dicevo anche a quella di prima, la Arena, e ci rideva.
+--
+lucilla: Io qui ci sto da sempre. Cioè, so che c'è stato un colloquio, so cosa mi hanno chiesto. Com'ero vestita no.
+~~
+lucilla: Buona giornata!
+lucilla: Le sta bene, la cravatta così.
+lucilla: Badge. Scherzo, l'ho già visto.
+lucilla: Se serve qualcosa sono qui. Sono sempre qui.
+==
+end
+:: atr_lucilla0
+--
+lucilla: Buongiorno Lenti! Badge, grazie.
+lucilla: Ah, la Direttrice la vuole su appena arriva. Non so cosa, eh. Era di buonumore.
+ivo: È sempre di buonumore.
+lucilla: Vero!
+--
+lucilla: L'ascensore è quello. Cioè, lo sa. Oggi ha la faccia di uno che non lo sa.
+--
+lucilla: Vuole una caramella? No? Nemmeno io, non sanno di niente.
+~~
+lucilla: Al tredici, Lenti.
+lucilla: Si sbrighi che poi sembra che l'ho tenuta io.
+lucilla: In bocca al lupo!
+==
+end
+:: atr_lucilla4
+--
+lucilla: Buongiorno Lenti! Badge, grazie.
+- Glielo do. Lo tiene in mano. Continua a tenerlo in mano.
+ivo: Lucilla?
+lucilla: Perfetto. Buon lavoro!
+--
+lucilla: Buongiorno Arena! Badge, grazie.
+ivo: Lenti.
+lucilla: Lenti. Ho detto Lenti.
+--
+lucilla: Mi è venuta una cosa in mente e non so dove metterla. Una bambina coi capelli rossi che mi pettina. Io non ho figlie. Mi pettinava come si pettina una bambola.
+~~
+lucilla: Buon... buon.
+lucilla: Scusi, oggi sono un po' indietro.
+lucilla: Perfetto. Perfetto. Perfetto.
+==
+end
+:: atr_lucilla6
+--
+lucilla: Buongiorno Lenti! Badge, grazie.
+lucilla: Badge, grazie.
+- Non me lo ridà.
+--
+lucilla: Buongiorno Arena. Buongiorno Corsi. Buongiorno Vella. Buongiorno Lenti.
+--
+lucilla: Era brava a pettinare.
+~~
+lucilla: Badge.
+lucilla: Gra. Zie.
+==
+end
+:: atr_targa
+if cap>=6 -> atr_targa6
+if _targa -> atr_targa2
+- La targa del fondatore. «DREAN. Abbiamo tolto una gamba alla M, così si corre meglio. A. Norden.»
+- Ai lati del nome ci sono dei buchi per le viti.
+set _targa
+end
+:: atr_targa2
+- Due buchi a sinistra, cinque a destra. E tra la A e la N c'è più spazio che tra le altre.
+set _targa 0
+set vista_targa
+nota Targa nell'atrio: · · D R E A  N · · · · ·
+end
+:: atr_targa6
+- Le lettere che mancano sono cadute dietro. Le tiro fuori una alla volta.
+- A, N. Poi una O, una R, una D, una E, un'altra N.
+- Le appoggio sui buchi.
+set sa_nome
+refresh
+nota ANDREA NORDEN
+end
+
+// --------------------------------------------------------------- PIANO 13
+:: uff_macchinetta
+shop ufficio
+end
+:: uff_fotocopia
+if _foto -> uff_fotocopia2
+- Un foglio dimenticato. «La mensa del piano 12 resta chiusa per lavori.»
+set _foto
+end
+:: uff_fotocopia2
+- Un foglio dimenticato. «La mensa del piano 12 resta aperta per lavori.»
+set _foto 0
+end
+:: uff_impiegata
+if cap>=5 -> uff_impiegata5
+if cap>=3 -> uff_impiegata3
+--
+impiegata: Hai da fare? No, dico per dire. Anch'io.
+--
+impiegata: Ho finito una pratica e me ne hanno data una identica. Allora ho ricopiato la prima. Pensi che se ne accorgano?
+--
+impiegata: Prima facevo la cuoca. Sai cosa mi manca? Bruciarmi.
+~~
+impiegata: Torno al lavoro.
+impiegata: Se passi dalla macchinetta non mi prendere niente.
+impiegata: È lunedì? Va bene, non importa.
+==
+end
+:: uff_impiegata3
+--
+impiegata: Senti, tu che strada fai per tornare?
+ivo: Esco e... giro a destra. No.
+impiegata: Ecco. Pensavo di essere io.
+--
+impiegata: Ieri ho provato a farci caso. Chiudo il cassetto, prendo la borsa, e sono nel letto. In mezzo non c'è niente. Come quando salta la pellicola.
+--
+impiegata: Ho messo un pezzetto di scotch sulla porta di casa, per vedere se la apro. È ancora lì. Da tre giorni.
+~~
+impiegata: Non lo dire a Fermo.
+impiegata: Tu come fai a non pensarci?
+impiegata: Lo scotch è ancora lì.
+==
+end
+:: uff_impiegata5
+--
+impiegata: Quello che camminava. Lunedì si è seduto. Mercoledì c'era la scatola.
+--
+impiegata: Gli tengo il 12-B. Me n'era avanzato uno, gliel'avevo promesso.
+--
+impiegata: Lo scotch sulla porta, stamattina non c'era più. Non so se l'ho aperta io o qualcun altro.
+~~
+impiegata: Se mi siedo me lo dici?
+impiegata: Il 12-B ce l'ho io, se torna.
+==
+end
+// la Veglia si svuota: le scatole di chi è andato di sotto, una per capitolo (mappa uffici, U V W X)
+:: uff_scatola1
+--
+- Una scatola accanto alla sedia. Dentro: una tazza col manico rotto, un calendario dell'anno scorso, un caricabatterie.
+--
+- Sul coperchio, a pennarello: MARINI. Sotto, più piccolo: «-4».
+~~
+- La tazza ha un segno di rossetto sul bordo.
+- Nessuno è passato a prenderla.
+==
+end
+:: uff_scatola2
+--
+- Un'altra scatola. Chiusa con lo scotch, girato due volte.
+--
+- BASSI, -4. Qualcuno ci ha appoggiato sopra un panino, ancora nella carta.
+~~
+- Il panino non c'è più.
+- Ha un angolo schiacciato. Qualcuno ci si è seduto sopra.
+==
+end
+:: uff_scatola3
+--
+- Scatola. Un maglione piegato, una foto girata contro il fondo.
+--
+- FERRI, -4. La foto non la giro.
+~~
+- Il maglione sa di naftalina.
+- Qualcuno ha spostato la sedia, per non inciamparci.
+==
+end
+:: uff_scatola4
+--
+- La scatola di quello che camminava sempre. In cima c'è una cravatta, col nodo già fatto.
+--
+- Niente nome sul coperchio. Un conto a matita: undicimila diviso trecentosessantacinque, uguale trentuno.
+--
+- L'ho rifatto. Fa trenta. Il trentuno l'ha cerchiato due volte.
+~~
+- Il nodo è uguale al mio.
+- Sotto, più piccolo, ha provato con undicimila e trecento. Poi ha smesso.
+==
+end
+:: uff_impiegato
+if cap>=4 -> uff_impiegato4
+--
+impiegato: Se passi dall'archivio mi prendi un 12-B? Quello di ieri si è rovinato.
+--
+impiegato: Il 12-B serve per chiedere il 12-A. Il 12-A non esiste ma va allegato.
+--
+impiegato: Io ci ho provato a farla, la domanda di Canone. Alla voce reddito ho messo quello che prendo. Mi hanno risposto con una poesia.
+ivo: Una poesia?
+impiegato: Un no, ma scritto bene.
+~~
+impiegato: Il 12-B, mi raccomando.
+impiegato: Anche usato.
+impiegato: Cammino perché se mi siedo mi viene in mente mia madre.
+==
+end
+:: uff_impiegato4
+--
+impiegato: Ho chiesto le ferie. Mi hanno detto che ne ho undicimila giorni, di scegliere con calma.
+impiegato: Undicimila. Boh.
+--
+impiegato: Trent'anni. Undicimila giorni sono trent'anni. Io ne ho ventisei.
+--
+impiegato: Prima di me qui c'era un certo Vella. Ha lasciato una cravatta nel cassetto. Ha il mio stesso nodo.
+~~
+impiegato: Ho fatto il conto due volte.
+impiegato: Non fa niente, lo rifaccio.
+impiegato: Hai visto una cravatta?
+==
+end
+:: uff_nives
+if cap==0 -> uff_nives0
+if cap==1 -> uff_nives1
+if cap==2 -> uff_nives2
+if cap==3 -> uff_nives3
+if cap==4 -> uff_nives4
+if cap==5 -> uff_nives5
+-> uff_nives6
+:: uff_nives0
+--
+nives: Alza i piedi.
+ivo: Buongiorno, Nives.
+nives: Sei anni che pulisco qua dentro e non ho mai riempito un sacchetto. Ti sembra normale?
+ivo: Siamo ordinati.
+nives: Mh. Alza anche l'altro.
+--
+nives: Prima stavo in clinica. Reparto bambini. Lì sì che si sporcava: pappa, cerotti, disegni sui muri.
+nives: Uno ti vomitava addosso e poi ti chiedeva scusa. Con quegli occhi.
+--
+nives: Vai, che la Direttrice aspetta. E tirati su, che sembri un punto di domanda.
+~~
+nives: Sono qui, dove vuoi che vada.
+nives: Non pestare dove ho passato.
+nives: Vai, vai.
+==
+end
+:: uff_nives1
+--
+nives: Domenica, t'hanno mandato? Mio nipote la odiava. Dalle cinque in poi gli veniva il mal di pancia.
+ivo: Come si chiama?
+nives: Elio. Adesso spostati che lì ho appena passato.
+--
+nives: Undici anni quando l'hanno preso. Aveva paura del buio, poi un giorno ha smesso, così. Diceva che sotto al letto c'era uno a posto.
+--
+nives: La domenica io pulivo la stanza sette. C'era una bimba che non dormiva mai. Mi guardava passare lo straccio e mi diceva: lì ce n'è ancora.
+~~
+nives: Stanza sette, primo piano. Ci avevano dipinto il mare.
+nives: Dai che ho da fare.
+nives: Se hai fame ho un biscotto. Cioè, ho l'idea.
+==
+end
+:: uff_nives2
+--
+nives: Tu ci guardi mai, sotto le cose?
+ivo: Sotto quali?
+nives: Così. In generale.
+--
+nives: La bimba della sette aveva i capelli rossi. Il padre veniva tutte le sere con una borsa, e dentro c'era una stoffa, e cuciva. Un uomo così, coi polsini d'oro, che cuciva.
+--
+if vista_targa | nives: Hai visto la targa giù? Le lettere ai lati le ha svitate lui. Di notte, con un cacciavite da occhiali. Io ero lì con la scopa e ha fatto finta che non c'ero.
+if !vista_targa | nives: Ci sei mai stato a guardare la targa, giù nell'atrio? Guardala. Poi riguardala.
+~~
+nives: Cuciva malissimo.
+nives: Sotto, Ivo. Sotto le cose.
+nives: Adesso lasciami finire il corridoio.
+==
+end
+:: uff_nives3
+--
+nives: Chiudi un po' gli occhi.
+ivo: Perché?
+nives: Niente, niente. Hai la faccia stanca.
+--
+nives: Una mattina sono entrata nella sette e la bimba dormiva. Finalmente, ho pensato. Ho fatto piano. Ho spento pure la radio.
+nives: L'orologio sul muro faceva le quattro e diciassette. Poi ha smesso, gli si era scaricata la pila. Non l'ha cambiata più nessuno.
+--
+nives: Elio l'hanno preso vent'anni dopo. Io gli ho messo il pigiama.
+~~
+nives: Non ci pensare, a quello che ti dico.
+nives: Anzi, pensaci.
+nives: Dammi quella pezza.
+==
+end
+:: uff_nives4
+if !_lq | nives: Tieni, l'ho trovata dietro il termosifone. È buona, l'ho assaggiata.
+if !_lq | give liquirizia
+set _lq
+--
+nives: Lo sai cosa mi dà noia? Che la scopa pesa. Tutto il resto qui non pesa niente, e la scopa pesa.
+--
+nives: La stanza accanto alla sette era di un ragazzino che parlava sempre. Dopo che lei si è addormentata ha chiesto se poteva dormire anche lui. Poi quello dopo. Poi i genitori.
+--
+nives: Nessuno li ha obbligati, all'inizio. Questo me lo ricordo. C'era la fila. Volenti erano, tutti.
+~~
+nives: È dopo che hanno chiuso la porta.
+nives: Pesa, senti. Tieni un momento. Ecco.
+nives: Vai che Fermo ci guarda.
+==
+end
+:: uff_nives5
+--
+nives: Se laggiù vedi una con la testa rasata... una che lavorava qui prima di te.
+ivo: Tullia.
+nives: Dille che li segno ancora. Lei sa cosa.
+set nives_tullia
+--
+nives: Tacche. Sul manico. Una al giorno. Se me ne dimentico una le faccio due e mi sgrido.
+--
+nives: E se vedi uno che si chiama Elio... no. Non lo vedi. È grande, ormai.
+~~
+nives: Vai piano, sulle scale.
+nives: Contale.
+nives: Io sono qui, dietro di te. Più o meno.
+==
+end
+:: uff_nives6
+if _niv6 -> uff_nives6b
+nives: Oh. Sei arrivato.
+ivo: Nives, che succede? Gli altri...
+nives: Lasciali stare, gli altri. Tu dove dormi?
+ivo: A casa.
+nives: No. Io sono nella fila dietro, 90.416. Ti sento, russi. È da sei anni che ti sento.
+- Me lo dice come se ne avessimo già parlato.
+nives: Vai da quella, poi. Ma non ci parlare troppo, che ti convince.
+give benda
+nives: Era tua. Non me lo chiedere, l'ho trovata per terra.
+set _niv6
+end
+:: uff_nives6b
+--
+nives: Vai, dai. Qui finisco io.
+--
+nives: Ivo. Quella bimba, se la vedi. Dille che il pavimento l'ho poi passato bene.
+~~
+nives: Su.
+nives: Cosa aspetti, che ti spazzo via?
+==
+end
+:: uff_dario
+if cap==0 -> uff_dario0
+if cap==1&stato<3 -> uff_dario1p
+if cap==1 -> uff_dario1
+if cap==2&n_uff_dario1==0 -> uff_dario1
+if cap==2 -> uff_dario2
+if cap==3 -> uff_dario3
+if cap==4 -> uff_dario4
+if _dario_notte -> uff_dario5n
+-> uff_dario5
+:: uff_dario0
+--
+dario: Ivo! Allora è vero che oggi scendi da solo? Cavolo. Io ci ho messo tre anni.
+dario: Senti, so che non si può. Però se ti capitasse... ecco. Milo, sette anni. Ha un maglione giallo. O almeno ce l'aveva.
+ivo: Dario.
+dario: No no, lo so. Lascia stare. Solo se ci passi proprio davanti.
+--
+dario: Non è che ti sto mettendo in mezzo, vero? Se ti chiedono, io non t'ho detto niente.
+--
+dario: Gliel'ha fatto mia suocera. Il maglione. Le maniche erano venute una più lunga dell'altra e allora ho messo la toppa su quella corta. Non c'entra, lo so. Però lui diceva che così erano pari.
+~~
+dario: Vai, vai. In bocca al lupo.
+dario: Giallo. Giallo tipo limone, non tipo uovo.
+dario: Scusa. Smetto.
+==
+end
+:: uff_dario1
+if giallo -> uff_dario_g
+--
+dario: Com'era? C'erano... boh, bambini? Scuole?
+ivo: Case.
+dario: Ah. Sì, beh. Di domenica.
+--
+dario: Ti hanno fatto il discorso, dopo? Quello che sei stato bravo? A me lo fecero e poi sono andato in bagno a vomitare. Cioè, ci ho provato. Non veniva niente.
+--
+dario: Quando l'hanno addormentato gli ho detto che era come andare dal dentista. Non c'era mai stato, dal dentista. Mi sono inventato anche quello.
+~~
+dario: Ho una pratica. Dopo, dai.
+dario: Se scendi ancora... niente.
+dario: Hai mangiato?
+==
+end
+:: uff_dario2
+--
+dario: M'hanno dato l'aumento! Venti minuti al giorno. Ho chiesto se posso usarli per andare giù a vederlo, anche solo dal vetro. Dice che c'è un problema d'igiene.
+dario: Vabbè. Me li tengo da parte.
+--
+dario: Venti al giorno fa centoventi ore l'anno. Cinque giorni. Cinque giorni di fila, capisci? Si potrebbe andare al mare.
+--
+dario: Fermo ha firmato la mia pratica, quella per Milo. C'è la sua firma. Però ci ha messo quaranta minuti a farla, ho aspettato fuori.
+~~
+dario: Centoventi ore.
+dario: Tu com'è, il mare, te lo ricordi?
+dario: Sì, sì, lavoro.
+==
+end
+:: uff_dario3
+if giallo -> uff_dario_g
+--
+dario: Ho rifatto i conti. Centosei anni. Se salto la pausa, centoquattro.
+ivo: Non la saltare.
+dario: Tanto il caffè fa schifo.
+--
+dario: Io ero maestro. Elementari. L'ultimo giorno in classe eravamo in quattro, me compreso. Ho fatto l'appello lo stesso.
+--
+dario: Quando ha chiuso la scuola ho fatto domanda qui. Pensavo: se sto dentro, lo vedo. Bel ragionamento.
+~~
+dario: Quattro, me compreso.
+dario: Non la salto, la pausa. Promesso.
+dario: Ci vediamo dopo.
+==
+end
+:: uff_dario4
+if giallo -> uff_dario_g
+--
+dario: Ti posso chiedere una cosa stupida? Stanotte ho sognato mia madre. Era lì in cucina che mi sgridava.
+dario: Noi però non sogniamo. Cioè, da contratto.
+ivo: Ti sarai appisolato.
+dario: Sì, infatti. Infatti.
+--
+dario: Il fatto è che non mi sono svegliato. Mi sgridava e poi ero qui alla scrivania. Non c'è stato il pezzo in mezzo in cui uno si sveglia.
+~~
+dario: Lascia stare. Davvero.
+dario: Diceva che dovevo mettermi la maglia di lana.
+dario: Secondo te mia madre dov'è?
+==
+end
+:: uff_dario5
+if giallo -> uff_dario_g
+--
+dario: Oh, se oggi esci prima dimmelo. Anzi no. Dimmelo dopo.
+--
+dario: Hai una faccia, Ivo. Come quando a scuola uno sta per dire una parolaccia.
+~~
+dario: Dopo, dopo.
+dario: Buona fortuna, allora.
+dario: Io resto qui. Qualcuno ci deve stare.
+==
+end
+// cap. V, dopo la notte in cui Dario è sceso al -4 (dar_)
+:: uff_dario5n
+if giallo&!giallo_detto -> uff_dario_g
+--
+dario: Stanotte sono sceso. Credo.
+ivo: Dove?
+dario: Di sotto. Al quattro. Poi ero qui alla scrivania, con la giacca addosso.
+--
+dario: C'era una cuccetta vuota. Il cuscino col buco della testa. Ho pensato: sarà andato in bagno. Te lo giuro, ho pensato questo.
+--
+if _dn_g | dario: Sul muro c'erano gli occhi. Ne ho contati sei. Poi non mi ricordo.
+if !_dn_g | dario: Sul muro qualcuno aveva disegnato degli occhi. Tanti. Ne ho contati sei, poi non mi ricordo.
+--
+dario: Hai una faccia, Ivo. Come quando a scuola uno sta per dire una parolaccia.
+~~
+dario: Dopo, dopo.
+dario: Buona fortuna, allora.
+dario: Io resto qui. Qualcuno ci deve stare.
+==
+end
+:: uff_dario_g
+if giallo_detto -> uff_dario_g2
+ivo: Dario. C'era un maglione giallo.
+dario: ...
+dario: Grande così? Con la toppa al gomito?
+ivo: Ha detto che gli sta piccolo. Disegnava.
+dario: Disegnava. Che cosa?
+ivo: Occhi. Un quaderno intero.
+- Si toglie gli occhiali. Li pulisce, li guarda in controluce, li ripulisce.
+dario: Grazie. Scusa. Vai, vai, che fai tardi.
+set giallo_detto
+end
+:: uff_dario_g2
+--
+dario: La toppa ce l'ho cucita io. È storta, l'hai vista? È storta.
+--
+dario: Occhi aperti, hai detto. È perché da piccolo gli dicevo: se hai paura apri gli occhi, che i mostri ci stanno solo quando li chiudi. Pensa te che scemo.
+--
+dario: Non so se posso dirlo ma sono contento. Mi fa male tutto e sono contento.
+~~
+dario: Ora so dov'è. Più o meno, ma so dov'è.
+dario: Disegnava bene? No, non importa.
+dario: Vai, che Fermo guarda.
+==
+end
+:: uff_fermo
+if cap==0 -> uff_fermo0
+if cap==1&stato<3 -> uff_fermo1p
+if cap==1 -> uff_fermo1
+if cap==2&n_uff_fermo1==0 -> uff_fermo1
+if cap==2&olmo_sveglio&clara_viva&!_ff1 -> uff_fermo_c
+if cap==2 -> uff_fermo2
+if cap==3&bruna_sveglia&!_ff2 -> uff_fermo_b
+if cap==3 -> uff_fermo3
+if registro_bruciato&!_ff3 -> uff_fermo_z
+-> uff_fermo4
+:: uff_fermo0
+--
+fermo: Lenti. La cravatta.
+ivo: Sì, capo.
+fermo: Sì capo cosa? La stringa.
+--
+fermo: Non si faccia raccontare niente, là sotto. Lei parla, loro ascoltano. Se comincia ad ascoltare lei, si fa sera.
+--
+fermo: È ancora qui.
+~~
+fermo: Vada.
+fermo: La cravatta, Lenti.
+fermo: ...
+==
+end
+:: uff_fermo1
+--
+fermo: Ho letto il suo rapporto. Due volte.
+ivo: C'è qualche problema?
+fermo: No. Per questo l'ho letto due volte.
+--
+fermo: Com'era la signora?
+ivo: Quale signora?
+fermo: Quella con l'arrosto. Mi hanno detto che è ben fatta.
+- Si gira la fede sul dito. La porta sotto il guanto.
+--
+fermo: Non è una domanda di servizio. La dimentichi.
+~~
+fermo: Al lavoro.
+fermo: L'ho già salutata.
+fermo: Non mi stia davanti.
+==
+end
+:: uff_fermo2
+--
+fermo: A Mareferma il livello è salito di quattro millimetri.
+ivo: Può capitare.
+fermo: No.
+--
+fermo: Ci sono andato in viaggio di nozze, al mare. Quello vero. Aveva piovuto tutta la settimana e mia moglie diceva che era meglio così perché si stava in camera.
+fermo: Perché glielo racconto?
+--
+fermo: Quattro millimetri, Lenti. Li ho misurati io.
+~~
+fermo: Vada.
+fermo: Quattro.
+fermo: Non mi guardi così.
+==
+end
+:: uff_fermo3
+--
+fermo: Lei ha moglie, Lenti?
+ivo: No.
+fermo: Bene. Vada.
+--
+fermo: Quando toccò ai familiari, mi proposero di esentarla. Dissi di no. Dissi che non volevo favori.
+fermo: Le ho allacciato il Velo io. Si fidava di come faccio i nodi.
+--
+fermo: Ha sentito qualcosa, Lenti?
+ivo: No, capo.
+fermo: Neanch'io.
+~~
+fermo: Non volevo favori. È scritto nel verbale.
+fermo: Torni alla sua scrivania.
+fermo: Ne abbiamo già parlato. Anzi, no.
+==
+end
+:: uff_fermo4
+--
+fermo: Dove l'ha messa, la mano destra?
+ivo: In tasca.
+fermo: La tolga. Vada pure.
+- Non si sposta finché non sono passato.
+--
+fermo: Ottantottomila e sedici. Terza fila. Non ci sono mai andato.
+--
+fermo: Lei va in fretta. Ci vada piano, che mi tocca arrivare.
+~~
+fermo: La guardo.
+fermo: Vada.
+fermo: Dopo di lei.
+==
+end
+:: uff_scrivania
+if stato==3 -> rapporto
+if cap==4&stato==1 -> uff_crollo
+if cap>=6 -> uff_scrivania6
+- La mia scrivania. Apro il cassetto con la chiave.
+if crepe==0 | - Un foglio con cinque righe a matita.
+if crepe==1 | - Un foglio con cinque righe a matita. Ne cancello una.
+if crepe==2 | - Ne restano tre.
+if crepe==3 | - Ne restano due.
+if crepe==4 | - Ne resta una.
+end
+:: uff_crollo
+- Il foglio è sopra le cinque righe. «Inventario, Archivio. Firma del Revisore:» e uno spazio.
+- Mi siedo per firmare. La sedia è calda.
+- La penna non scrive. La scaldo col fiato, faccio dei giri sul bordo del foglio.
+- Appoggio la testa sul braccio. Un momento, mentre si scalda.
+set _crollo4 1
+-> crollo4
+:: crollo4
+set stato 2
+eye close 1.6
+wait 1.2
+heal full
+sogno arc_ingresso:S archivio|IV|L'Archivio
+- Freddo. Carta vecchia.
+- Mi tocco la faccia. Sugli occhi non ho niente.
+end
+:: uff_scrivania6
+if !quiete_ok | - Sul piano c'è un rettangolo senza polvere, della misura di un foglio.
+- Il cassetto è aperto. Il foglio c'è ancora. Cinque righe cancellate.
+- Ce n'è una sesta. È la mia calligrafia, ma non l'ho scritta io.
+- «Svegliati».
+end
+
+// --------------------------------------------------------------- TETTO
+:: tet_bidone
+- Un bidone mezzo pieno d'acqua piovana. Ci galleggiano delle cicche. Contandole, fumo più io di Brace.
+end
+:: tet_brace
+if cap>=3&cap<6&pegno>=1&!_tb3 -> tet_brace3
+if cap==1 -> tet_brace1
+if cap==2 -> tet_brace2
+if cap==3&pegno>=1 -> tet_rip3
+if cap==3 -> tet_brace3p
+if cap==4 -> tet_brace4
+if cap==5 -> tet_brace5
+if cap>=6 -> tet_brace6
+end
+:: tet_brace1
+if _tb1 -> tet_rip1
+ivo: Come hai fatto a salire?
+brace: Con le scale. Tu?
+ivo: Qui serve il badge.
+brace: Vuoi che me ne vada o vuoi una sigaretta?
+- Ne prendo una. Non sa di niente.
+brace: Già. Anche le mie.
+set _tb1
+end
+:: tet_brace2
+if _tb2 -> tet_rip2
+brace: Ti vengono bene i rapporti. Ne ho letto uno.
+ivo: Come l'hai letto?
+brace: Da sopra la tua spalla, come vuoi che l'abbia letto.
+- Butta giù la cicca. Aspetto di sentirla cadere. Dopo un po' smetto.
+set _tb2
+end
+:: tet_brace3
+set _tb3
+brace: Cos'hai venduto?
+ivo: Non mi ricordo.
+brace: Eh. È così che funziona.
+ivo: Serviva per entrare.
+brace: L'hai detto anche l'altra volta.
+ivo: Quale altra volta? Ci conosciamo da due mesi.
+- Non risponde.
+end
+:: tet_brace4
+if _tb4 -> tet_rip4
+brace: Stai mangiando?
+ivo: Cosa c'entra?
+brace: Niente. Cos'hai mangiato ieri?
+wait 0.6
+ivo: ...Ieri.
+brace: Non importa. Era per parlare.
+set _tb4
+end
+:: tet_brace5
+if _tb5 -> tet_rip5
+brace: Ultimo, eh.
+ivo: Non sembri contenta.
+brace: Ho freddo.
+ivo: Sei scalza.
+brace: Non è per quello.
+set _tb5
+end
+:: tet_brace6
+--
+brace: Guarda giù.
+- Guardo giù. Al decimo piano le finestre finiscono. Al nono finisce anche il palazzo.
+--
+brace: Ti ricordi com'era tenere i piedi per terra? Non è un modo di dire.
+~~
+brace: Scendi da dentro.
+brace: Io ti aspetto in fondo.
+==
+end
+// --------------------------------------------------------------- QUIETE: incarichi
+:: qui_quadro
+if _quadro -> qui_quadro2
+- Il suo ritratto. Occhi aperti.
+set _quadro
+refresh
+end
+:: qui_quadro2
+- Il suo ritratto. Occhi chiusi.
+set _quadro 0
+refresh
+end
+:: qui_main
+if cap==6 -> cap6_quiete
+if _vq&stato==0 -> qui_visita
+if stato==1 -> qui_vai
+if stato==3 -> qui_rapporto
+if cap==0 -> qui_0
+if cap==1 -> qui_1
+if cap==2 -> qui_2
+if cap==3 -> qui_3
+if cap==4 -> qui_4
+if cap==5 -> qui_5
+end
+:: qui_visita
+set _vq 0
+--
+quiete: Lenti. Il suo lettino risulta usato, stamattina. Senza un incarico.
+ivo: Ho controllato una cosa.
+quiete: Bene. Mi piace quando controlla.
+--
+if vis_ult==1 | quiete: È stato a Domenica. L'orologio ormai lo sentono anche qui, sa? Al dodicesimo piano si sono lamentati.
+if vis_ult==2 | quiete: Mareferma. Mi dicono che la gente si bagna i piedi. Prima non succedeva.
+if vis_ult==3&registro_bruciato | quiete: Al Mercato non vende più nessuno. Lei ci va a fare cosa, a guardarli seduti?
+if vis_ult==3&!registro_bruciato | quiete: È tornato al Mercato. Spero non abbia comprato niente. Ha la faccia di uno che compra.
+if vis_ult==4 | quiete: L'Archivio è vuoto, Lenti. Non c'è più niente da inventariare. L'ha fatto lei, l'inventario.
+--
+quiete: Io non ci sono mai scesa. Mi dicono che è come qui, ma più comodo. Lei cosa dice?
+ivo: Che è più comodo.
+quiete: Allora va bene.
+--
+quiete: Non lo scrivo da nessuna parte, stia tranquillo. Me lo ricordo e basta. Ho una buona memoria.
+--
+quiete: Sa cosa penso? Che lei ai posti ci si affeziona. Non è un difetto. Lo dico per lei.
+~~
+quiete: Il lettino è per il lavoro, Lenti.
+quiete: Bentornato. Di nuovo.
+quiete: Ha le scarpe sporche. Di cosa, non glielo chiedo.
+==
+end
+:: qui_vai
+if cap==1 -> qui_vai1
+if cap==2 -> qui_vai2
+if cap==3 -> qui_vai3
+if cap==4 -> qui_vai4
+if cap==5 -> qui_vai5
+--
+quiete: La aspettano in Sala Veli.
+--
+quiete: Si è dimenticato qualcosa?
+ivo: No.
+quiete: Capita di dimenticarsi. Fa parte del benessere.
+--
+quiete: Le posso chiedere una cosa, Lenti? Perché prende la tazza con due mani?
+ivo: Per scaldarmele.
+quiete: Ah. E si scaldano?
+~~
+quiete: In fondo al corridoio.
+quiete: Con comodo.
+quiete: Ha una bella andatura, sa? Riconosco sempre quando è lei.
+==
+end
+:: qui_rapporto
+if cap==4&!_l4 -> qui_rap4
+--
+quiete: Bentornato. Mi lascia due righe sulla scrivania, prima? La sua, non la mia.
+--
+quiete: Anche breve. Mi piace come mette le virgole.
+--
+quiete: A voce no, Lenti. A voce si dicono cose che poi non si possono correggere.
+--
+quiete: Lo sa che li tengo tutti? In un cassetto, in ordine di data.
+--
+quiete: L'ultimo l'ho letto due volte. C'era una parola cancellata così bene che mi è venuta voglia di saperla.
+~~
+quiete: Le due righe, Lenti.
+quiete: Aspetto, aspetto. È una cosa che so fare.
+quiete: Prima il modulo, poi mi racconta.
+==
+end
+:: qui_rap4
+set _l4
+if _c4v | quiete: Bentornato. In Sala Veli mi dicono che il suo Velo era a lavare. Non so come abbia fatto, allora.
+if !_c4v | quiete: Bentornato. In Sala Veli mi dicono che il suo lettino è rimasto rifatto. Il Velo piegato, come l'avevano lasciato.
+wait 0.6
+quiete: Le due righe sulla scrivania, quando vuole.
+end
+:: qui_0
+quiete: Lenti, entri. Chiuda pure. Come sta?
+ivo: Bene, grazie.
+quiete: Dorme?
+ivo: Abbastanza.
+quiete: Lo chiedo a tutti, non si preoccupi. Da oggi va giù da solo. Se la sente?
+ivo: Sì, Direttrice.
+quiete: Sono persone normali, sa. Si confondono un po', fanno domande, e le fanno ai vicini. Lei ci parla, li calma, torna su. Come ha sempre fatto con Fermo.
+quiete: Facciamo prima una prova, così si scalda. Sala Veli, il lettino in fondo.
+set stato 1
+end
+:: qui_1
+quiete: Allora. Distretto Uno. Un signore anziano, Pace. Olmo Pace. Da una settimana racconta in giro che non è domenica.
+ivo: E cos'è?
+quiete: Domenica.
+quiete: Ci scambi due parole. È vedovo, o meglio, lo era. Adesso stanno bene. Non vorrei che si rovinasse tutto per una sciocchezza.
+quiete: Ah, e se passa dalla torre dell'orologio guardi che sia in ordine. Ci tengo.
+set stato 1
+nota PACE OLMO, 71. Distretto Uno. Dice che non è domenica.
+end
+:: qui_2
+quiete: L'orologio di Domenica fa rumore. Se n'è accorto?
+ivo: No.
+quiete: Manderò qualcuno. Senta, conosce Mareferma? Il mare fa molto bene. C'è una guardiana del faro che accende e spegne la luce di notte, non si capisce a chi.
+ivo: Alle barche.
+quiete: Non ci sono barche. La faccia smettere, con garbo. È una donna in gamba.
+set stato 1
+nota SALIS BRUNA. Faro. Segnali, di notte.
+end
+:: qui_3
+quiete: Si sieda. Ah, no, hanno portato via la sedia. Scusi.
+quiete: Al Mercato gira della valuta falsa. Ore che nessuno ha mai lavorato. Il responsabile è un certo Lotto, un simpaticone. Mi serve il registro dei crediti, quello grande. E Lotto, se lo trova.
+ivo: E al Mercato la gente che dice?
+quiete: È contenta. È questo il guaio.
+set stato 1
+nota LOTTO ZENO. Ore false. Riportare il registro.
+end
+:: qui_4
+quiete: È pallido. Ha mangiato?
+ivo: Sì.
+quiete: Cosa?
+wait 0.5
+ivo: Un panino.
+quiete: Bravo. Le do una cosa tranquilla: un inventario. Nell'Archivio teniamo del materiale vecchio che non usa più nessuno. C'è un foglio da firmare e poi ci pensano loro.
+quiete: Uno è un po' insistente, sta sotto un letto. Lei firmi lo stesso.
+quiete: Il foglio gliel'ho fatto mettere nel cassetto, così non lo perde.
+set stato 1
+nota Archivio. Un foglio da firmare. Uno sta sotto un letto.
+end
+:: qui_5
+if sospetto>=50 -> qui_5b
+quiete: Lenti, questa è delicata. Si ricorda di Tullia Arena?
+ivo: È stata trasferita.
+quiete: È al Bianco. Non collabora. Ho pensato a lei perché vi conoscevate, magari con una faccia amica è più semplice. C'è un interruttore, accanto al letto. Non sente niente.
+ivo: E dopo?
+quiete: Dopo la promuovo. Se lo merita.
+set stato 1
+nota ARENA TULLIA. Reparto Bianco. Un interruttore.
+end
+:: qui_5b
+quiete: Lenti. Ha sentito dei guasti? L'orologio, la chiusa, la bilancia. Adesso il pendolo.
+ivo: Ho sentito.
+quiete: Lei era lì tutte e quattro le volte. È sfortunato.
+- Sorride. Aspetta che dica qualcosa. Non dico niente.
+quiete: Vada al Reparto Bianco. Tullia Arena, se la ricorda. C'è un interruttore accanto al letto. Fermo verrà con lei, così non è solo.
+set stato 1
+nota ARENA TULLIA. Reparto Bianco. Un interruttore. Fermo viene con me.
+end
+
+// --------------------------------------------------------------- SALA DEI VELI
+:: vel_altri
+--
+- Un collega. Ha una briciola sul mento. Ce l'aveva anche la settimana scorsa.
+--
+- Sul comodino ha mezzo bicchiere d'acqua. Il livello non scende.
+--
+- Dorme con la bocca aperta. Avvicino l'orecchio: niente.
+~~
+- La briciola è ancora lì.
+- Gli tiro su la manica. Il polso non ha vene, o non le vedo con questa luce.
+==
+end
+:: vel_infermiera
+if cap>=6 -> vel_inf6
+--
+infermiera: Si sdrai, dica quando è comodo.
+--
+infermiera: L'orologio? No, non va. Li fanno tutti così, fermi lì.
+ivo: Alle quattro e diciassette.
+infermiera: È il modello.
+--
+infermiera: Sa come si chiamavano, i primi? Non Veli. Andrelline. C'era scritto sulla scatola. Poi hanno cambiato la scatola.
+--
+infermiera: Il collega lì accanto? È arrivato prima di tutti. Non l'ho mai visto alzarsi, ma io faccio solo il giorno.
+ivo: E la notte chi c'è?
+infermiera: Il giorno.
+--
+infermiera: Il suo l'ha voluto mettere lei da solo, si ricorda? Le tremavano le mani. Le ho chiesto se aveva freddo.
+ivo: Quando?
+infermiera: Scusi. L'ho scambiata per un altro.
+~~
+infermiera: Quando vuole.
+infermiera: Respiri col naso.
+infermiera: Il lettino in fondo, quello suo.
+==
+end
+:: vel_inf6
+--
+infermiera: Si è già sdraiato.
+--
+infermiera: Le rimbocco?
+~~
+infermiera: Dorma.
+infermiera: Dorme.
+==
+end
+:: vel_usa
+if cap==6 -> vel_usa6
+if cap==4&stato==1 -> vel_usa4
+if stato==1 -> vel_scendi
+if stato==0&cap>=2&cap<=5 -> vel_visita
+- Il mio lettino. Il Velo è ancora piegato sul cuscino, oggi non mi hanno chiamato.
+end
+:: vel_visita
+- Il mio lettino. Il Velo è piegato sul cuscino. Nessuno mi ha chiamato.
+? Lo prendo lo stesso. Le cuciture sanno ancora dove sono stato.
+> [dom_fatto] Domenica. -> vis_dom
+> [mar_fatto] Mareferma. -> vis_mar
+> [mer_fatto] Il Mercato. -> vis_mer
+> [arc_fatto] L'Archivio. -> vis_arc
+> Lasciar stare. -> vel_novisita
+:: vel_novisita
+- Lo ripiego come l'ho trovato. Un lembo stava a destra, lo rimetto a destra.
+end
+:: vis_dom
+set vis_ult 1
+call vis_scendi
+sogno dom_viale:S domenica|I|Domenica
+- Le campane. Stavolta vanno avanti.
+end
+:: vis_mar
+set vis_ult 2
+call vis_scendi
+sogno mar_molo:S mare|II|Mareferma
+- Mi arriva un'onda sulle scarpe. Faccio un passo indietro, come uno scemo.
+end
+:: vis_mer
+set vis_ult 3
+call vis_scendi
+sogno mer_porta:S mercato|III|Il Mercato delle Ore
+if registro_bruciato | - C'è meno gente. Qualcuno dorme sotto i banchi, con la testa sui sacchi.
+if !registro_bruciato | - Mi danno una spallata. Mi chiedono scusa, come la prima volta, senza girarsi.
+end
+:: vis_arc
+set vis_ult 4
+call vis_scendi
+sogno arc_ingresso:S archivio|IV|L'Archivio
+- È più caldo. Qualcuno ha lasciato una porta aperta, in fondo.
+end
+:: vis_scendi
+set visita 1
+set _vq 1
+add visite 1
+sospetto 3
+- Mi sdraio. Nessuno conta per me. Conto io, e sbaglio dopo il sei.
+eye close 1.0
+heal full
+end
+:: vis_sveglia
+? La sveglia fa tic. Se la carico, mi tira su.
+> Caricarla. -> vis_su
+> Non ancora. -> _
+:: vis_su
+if dopo -> dopo_su
+-> rientro
+:: vel_usa4
+- Il Velo non c'è. Sul cuscino è rimasta la piega.
+- Mi siedo sul lettino ad aspettare che qualcuno lo porti. Poi mi sdraio, che è uguale.
+set _crollo4 2
+set _c4v
+-> crollo4
+:: vel_usa6
+- Provo a prendere il Velo. È cucito al cuscino.
+end
+:: vel_scendi
+- Mi sdraio. Dieci, nove, otto.
+set stato 2
+eye close 1.0
+heal full
+if cap==0 -> vai_0
+if cap==1 -> vai_1
+if cap==2 -> vai_2
+if cap==3 -> vai_3
+if cap==4 -> vai_4
+-> vai_5
+:: vai_0
+sogno prova:1 prova||
+end
+:: vai_1
+sogno dom_viale:S domenica|I|Domenica
+- Arrosto, da qualche parte. Campane.
+end
+:: vai_2
+sogno mar_molo:S mare|II|Mareferma
+- Non c'è vento. Ci metto un po' a capire che manca anche il rumore.
+end
+:: vai_3
+sogno mer_porta:S mercato|III|Il Mercato delle Ore
+- Qualcuno mi dà una spallata e chiede scusa senza girarsi.
+end
+:: vai_4
+sogno arc_ingresso:S archivio|IV|L'Archivio
+- Freddo. Carta vecchia.
+end
+:: vai_5
+sogno bia_corsia:S bianco|V|Il Reparto Bianco
+- È tutto bianco. Devo guardarmi le scarpe per capire dov'è il pavimento.
+end
+
+// --------------------------------------------------------------- ADDESTRAMENTO
+:: pro_cartello
+if k_prova_M -> pro_cartello2
+--
+nessuno: Il modulo.
+ivo: Quale modulo?
+nessuno: È di là. Senza modulo no.
+--
+nessuno: Non glielo posso compilare io. Io archivio e basta.
+--
+nessuno: Prima di lei è passata una signorina. Arena. L'ha piegato in quattro e gli ha chiesto scusa.
+~~
+nessuno: Di là, il modulo.
+nessuno: Senza, qui non risulta nemmeno che è entrato.
+nessuno: In triplice copia.
+==
+end
+:: pro_cartello2
+if sa_occhi -> pro_cartello3
+nessuno: Va bene. Per uscire è giù di lì.
+ivo: C'è un buco.
+nessuno: A me non risulta.
+- Lo dice con gli occhi chiusi.
+set sa_occhi
+end
+:: pro_cartello3
+--
+nessuno: Giù di lì. Vada, vada.
+--
+nessuno: Ha paura? Anch'io, la prima volta. Poi ho smesso di guardare e mi è passata.
+--
+nessuno: Io non sono nessuno, eh. Non dia retta a me.
+~~
+nessuno: Giù.
+nessuno: Nessuno le dice niente.
+nessuno: Si passa benissimo.
+==
+end
+:: pro_modulo
+- Addestramento. Figuriamoci.
+end
+:: pro_tunnel
+glitch
+- Non credo fosse previsto.
+end
+:: pro_brace_vista
+music silenzio
+emote 2 !
+end
+:: pro_brace
+if brace_nota -> pro_brace_rip
+brace: Ci hai messo.
+ivo: Lei chi è? Questa è un'area chiusa.
+brace: Eh, infatti non si usciva più. Brace.
+ivo: Non la trovo in elenco.
+brace: Non credo di esserci. Ce l'hai in tasca?
+ivo: Che cosa?
+brace: Quella che tieni sotto il materasso.
+wait 0.7
+- Non lo sa nessuno. Non l'ho detto a nessuno.
+ivo: Non so di cosa parla.
+brace: Bravo, così. Di' sempre così.
+? Mi tende una mano. È fasciata.
+> Stringerla. -> pro_stringi
+> «Chi la manda?» -> pro_trappola
+:: pro_trappola
+brace: Mi manda una che ha freddo. Dai, che mi stanco a tenerla su.
+-> pro_stringi
+:: pro_stringi
+- Scotta.
+brace: Io sto sul tetto, se vuoi fumare. E fai quello che ti dicono, eh. Non farti buttare fuori proprio adesso.
+set brace_nota
+set cap 1
+set stato 0
+heal full
+eye close 0.8
+risveglio sala_veli:W
+music ufficio
+- Il neon. La briciola del collega.
+nota Una scalza. Sapeva della tasca.
+autosave
+end
+:: pro_brace_rip
+--
+brace: Vai.
+~~
+brace: Su.
+brace: Ci si vede di sopra.
+==
+end
+// --------------------------------------------------------------- RIENTRO E RAPPORTI
+:: rientro
+if visita -> rientro_vis
+if _crollo4==1 -> rientro4
+set _crollo4 0
+set stato 3
+eye close 1.0
+risveglio sala_veli:W
+heal full
+music ufficio
+- Il neon. Ho la bocca asciutta.
+end
+:: rientro4
+set _crollo4 0
+set stato 3
+eye close 1.0
+risveglio uffici:R
+heal full
+music ufficio
+- Ho la guancia sul foglio. Lo spazio della firma è pieno: la mia, già asciutta.
+if gregorio_amico | - Giù l'avevo strappato in due.
+end
+:: rientro_vis
+set visita 0
+eye close 1.0
+risveglio sala_veli:W
+heal full
+music ufficio
+--
+- Il neon. Il collega accanto ha girato la testa dall'altra parte. Prima guardava di qua.
+--
+- Il neon. L'infermiera sta scrivendo su un foglio. Quando mi tiro su lo gira.
+--
+- Il neon. Ho le mani fredde e le dita non si aprono subito.
+~~
+- Il neon. Nessuno mi chiede dove sono stato.
+- Il neon. Mi rimetto le scarpe. Erano già allacciate.
+- Il neon. Ripiego il Velo, il lembo a destra.
+==
+autosave
+end
+:: rapporto
+if cap==1 -> rap1
+if cap==2 -> rap2
+if cap==3 -> rap3
+if cap==4 -> rap4
+end
+:: rap1
+- MODULO 7. Distretto: Domenica. Residente: Pace Olmo.
+? Stato del residente.
+> Calmo. -> rap1a
+> Non in casa. -> rap1b
+> Ha ragione. -> rap1c
+:: rap1a
+if olmo_sveglio | sospetto 6
+-> rap1d
+:: rap1b
+sospetto 10
+-> rap1d
+:: rap1c
+- Lo scrivo. Poi ci passo sopra la penna finché il foglio si buca.
+sospetto 16
+-> rap1d
+:: rap1d
+? Stato delle strutture.
+> Regolare. -> rap1e
+> Usura lieve. -> rap1f
+:: rap1e
+sospetto 8
+-> rapfine
+:: rap1f
+sospetto 2
+-> rapfine
+:: rap2
+- MODULO 7. Distretto: Mareferma. Residente: Salis Bruna.
+? Segnali luminosi.
+> Cessati. -> rap2a
+> Lampada difettosa. Sostituita. -> rap2b
+> Non ho visto segnali. -> rap2c
+:: rap2a
+if bruna_sveglia | sospetto 8
+-> rap2d
+:: rap2b
+sospetto 3
+-> rap2d
+:: rap2c
+sospetto 15
+-> rap2d
+:: rap2d
+? Livello del mare.
+> Invariato. -> rap2e
+> Nei limiti. -> rap2f
+:: rap2e
+sospetto 7
+-> rapfine
+:: rap2f
+sospetto 2
+-> rapfine
+:: rap3
+- MODULO 7. Distretto: Mercato. Residente: Lotto Zeno.
+? Registro.
+> Consegnato. -> rap3a
+> Perduto in un incendio. -> rap3b
+> Mai trovato. -> rap3c
+:: rap3a
+if registro_bruciato | sospetto 12
+-> rap3d
+:: rap3b
+sospetto 6
+-> rap3d
+:: rap3c
+sospetto 16
+-> rap3d
+:: rap3d
+? Spese del Revisore.
+> Nessuna. -> rap3e
+> Una. -> rap3f
+:: rap3e
+sospetto 2
+-> rapfine
+:: rap3f
+- Di che tipo, chiede il modulo. Non me lo ricordo.
+sospetto 9
+-> rapfine
+:: rap4
+- MODULO 7. Distretto: Archivio.
+? Elementi eliminati.
+> Tutti. -> rap4a
+> Parte. Il resto era in sciopero. -> rap4b
+> Nessuno. -> rap4c
+:: rap4a
+if gregorio_amico | sospetto 10
+-> rap4d
+:: rap4b
+sospetto 4
+-> rap4d
+:: rap4c
+sospetto 16
+-> rap4d
+:: rap4d
+? Note.
+> (lascio in bianco) -> rap4e
+> Dormito poco. -> rap4f
+> A chi arrivano questi moduli? -> rap4g
+:: rap4e
+sospetto 3
+-> rapfine
+:: rap4f
+sospetto 6
+-> rapfine
+:: rap4g
+- L'inchiostro è ancora fresco. Sotto la mia riga se ne forma un'altra, da sola, piano.
+- «A te».
+glitch
+sospetto 8
+-> rapfine
+:: rapfine
+set stato 0
+add cap 1
+sfx salva
+- Firma, timbro. Lo infilo nella fessura.
+if cap==3 -> rapglitch
+if cap==5 -> rapglitch5
+autosave
+end
+:: rapglitch
+glitch
+- Va via la luce. Torna.
+- Dario sta parlando. Nessuno si è interrotto.
+autosave
+end
+:: rapglitch5
+glitch 1.4
+eye close 0.08
+wait 0.15
+eye open 0.08
+- Letti. Erano letti, in fila.
+- No. Scrivanie.
+autosave
+-> dar_inizio
+
+// ===================================================================== LA NOTTE DI DARIO
+// Dopo il rapporto del cap. IV (rapglitch5) si gioca Dario: i suoi venti minuti al giorno messi da parte (uff_dario2),
+// spesi per scendere al -4 a vedere Milo dal vetro. Non lo trova; trova una cuccetta vuota (la sua, 90.377: rea_dario)
+// e il muro degli occhi. Poi è di nuovo alla scrivania, senza il pezzo in mezzo (uff_dario4). Mappe dar_piano, dar_sotto.
+:: dar_inizio
+set _dario_notte
+eye close 1.4
+wait 1.0
+load dar_piano:A
+music silenzio
+amb ufficio
+wait 0.8
+eye open 1.6
+luogo
+- Il piano è vuoto. Sono accese solo le macchinette.
+dario: Venti minuti. Quelli dell'aumento li ho messi da parte tutti. Stanotte ne uso venti.
+end
+:: dar_occhi
+dario: No no. Se li chiudo mi addormento qui, e poi chi mi sveglia.
+end
+:: dar_scrivania
+--
+- Sotto il vetro della scrivania, una foto: un bambino col maglione giallo, una manica più lunga dell'altra.
+--
+- Un registro di classe, vecchio. L'ultima pagina ha quattro nomi. Accanto a tutti, a matita: «presente».
+--
+dario: Tre anni che lo tengo nel cassetto. Non ci scrivo niente, lo apro e basta.
+~~
+- La foto, il registro, una penna senza tappo.
+dario: Dopo. Prima vado.
+==
+end
+:: dar_ivo
+--
+- La scrivania di Ivo. La sedia è spinta sotto bene, come fa lui.
+--
+dario: Il rapporto l'ha già infilato. Firma sempre in fondo, attaccato al bordo, che sotto non ci sta più niente.
+--
+dario: Ivo, se adesso passi di qui non dire niente a nessuno. Neanche a me.
+~~
+dario: Sta bene. Credo. Mangia poco.
+- Una tazza col fondo asciutto.
+==
+end
+:: dar_scatola
+--
+- Una scatola. Sopra, una cravatta annodata, come se uno se la potesse rimettere dalla testa.
+dario: Si era seduto, lui. Gli faceva male la schiena.
+--
+dario: Gli avevo detto io: siediti un attimo. Gliel'ho detto io.
+~~
+dario: Non gliel'ho detto solo io. Glielo dicevano tutti.
+dario: Domani gliela porto, la scatola. Dove, poi.
+==
+end
+:: dar_fotocopia
+--
+- Nel cassetto della carta è rimasto un foglio. «Il personale trovato addormentato in servizio sarà trasferito al Livello -4 con effetto immediato. Gli effetti personali vanno ritirati entro la settimana.»
+--
+dario: Entro la settimana. Ritirati da chi?
+~~
+- La fotocopiatrice si scalda da sola, fa un rumore e smette.
+dario: Va bene, va bene.
+==
+end
+:: dar_macchinetta
+--
+dario: Ottanta centesimi. No. Dopo, se avanza tempo.
+--
+- Nel vetro della macchinetta c'è una faccia. Gli occhiali, la cravatta storta. È la sua.
+~~
+dario: Che poi di notte il caffè non lo prendo mai. Non so perché, tanto non si dorme.
+dario: Dopo.
+==
+end
+:: dar_orologio
+--
+- Le quattro e diciassette.
+--
+dario: È rotto. Lo dico da anni, a Fermo. Mi fa: e a lei cosa serve sapere l'ora.
+~~
+dario: Venti minuti. Da adesso.
+- La lancetta dei secondi va. Le altre no.
+==
+end
+:: dar_quiete
+--
+- Sotto la porta della Direttrice c'è la luce accesa.
+dario: Anche lei a casa non ci va mai. O ci va e torna.
+--
+dario: E se bussassi? No.
+~~
+- Dentro, qualcuno gira un cucchiaino in una tazza.
+dario: Piano, piano.
+==
+end
+:: dar_vetro1
+--
+- Dietro il vetro, le cuccette. Una sopra l'altra, in file, fino in fondo. Sul bordo di ognuna c'è un numero.
+dario: Novantamila trecentosessantuno. Sessantadue. Sessantatré.
+--
+dario: Come l'appello. Si dice il numero e uno risponde presente. Qui no.
+--
+- Nella prima in basso c'è una signora con la retina in testa. Ha la bocca un po' aperta.
+~~
+dario: Scusi.
+dario: Avanti. Sessantaquattro.
+==
+end
+:: dar_vetro2
+--
+- Questa è vuota. Il cuscino ha ancora il buco della testa.
+dario: Novantamila trecentosettantasette.
+dario: Sarà andato in bagno. C'è un bagno, qui sotto? Ci sarà.
+--
+- Sulla coperta c'è una piega lunga, come quando uno si alza piano per non svegliare nessuno.
+--
+dario: Mi sembra di conoscerlo. Il cuscino, dico. Che scemo.
+~~
+dario: Trecentosettantasette.
+dario: Torno dopo a vedere se è tornato.
+==
+end
+:: dar_vetro3
+--
+dario: Trecentonovanta. No, sono tornato indietro. Trecentottantotto.
+--
+dario: Sono tanti. Lo sapevo che erano tanti. Uno lo sa, e poi.
+~~
+dario: Più avanti.
+- Ognuno ha una lucina verde. Una sola è rossa.
+==
+end
+:: dar_fine
+if giallo_detto | set _dn_g
+- In fondo, sopra le cuccette, il muro è disegnato. Occhi. Piccoli, a matita, tutti aperti.
+if giallo_detto | dario: Occhi. Ivo ha detto occhi. Un quaderno intero.
+if giallo_detto | - Appoggia la mano sul vetro, all'altezza di un bambino.
+if !giallo_detto | dario: E questi chi li ha fatti? Chi è che disegna sui muri, qui?
+dario: Uno. Due. Tre. Quattro.
+wait 0.6
+dario: Cinque. Sei.
+wait 1.0
+- Non dice più niente. Conta con le labbra.
+eye close 2.0
+wait 1.2
+load dar_piano:A
+wait 0.8
+eye open 1.2
+- La scrivania, la foto sotto il vetro, la luce delle macchinette.
+dario: Ma io non mi sono addormentato. Ero là. Contavo.
+wait 1.0
+eye close 1.6
+wait 0.8
+load uffici:R
+amb ufficio
+music ufficio
+wait 0.6
+eye open 1.2
+autosave
+end
+
+:: disegno_preso
+add disegni 1
+sfx oggetto
+maxhp 2
+refresh
+end
+
+:: crepa
+shake 10
+sfx crepa
+add crepe 1
+- La tiro fuori. Cerco un punto dove entra.
+wait 0.6
+if crepe==1 | brace: Uno.
+if crepe==2 | brace: Due.
+if crepe==3 | brace: Tre.
+if crepe==4 | brace: Quattro.
+if crepe==5 | brace: Cinque.
+maxhp 5
+end
+
+:: rea_vecchia_b
+--
+vecchia: Se hai fame, là c'è quello delle mele.
+--
+vecchia: La sera ci mettiamo attorno ai bidoni. Non si dice quasi niente. Però ci si conta.
+--
+vecchia: Faceva i pavimenti, mio marito. Anche quelli della Torre. Finito il lavoro non c'è più voluto entrare: ci camminavano scalzi, diceva, e nessuno guardava giù.
+~~
+vecchia: Copriti.
+vecchia: Ieri eravamo trentuno.
+vecchia: Vai, che viene buio.
+==
+end
+:: pro_ciglio
+emote E !
+call pro_cart_occhi
+end
+
+:: pro_cart_occhi
+if !sa_occhi -> pro_cart_occhi0
+if _hf -> pro_cart_caduta
+--
+- Un cartello. «Il passaggio c'è. È lei che lo guarda troppo.»
+- Sotto, più piccolo: «Per non guardare, tenere premuto {occhi}. Non in eterno, che bruciano.»
+--
+- Dietro, a matita: «Il buco dura quanto uno lo fissa. Il resto dura quanto uno tiene {occhi}.»
+~~
+- «È lei che lo guarda troppo.»
+- «Tenere premuto {occhi}.» Qualcuno ci ha disegnato accanto un occhio chiuso.
+==
+end
+:: pro_cart_occhi0
+--
+- Un cartello. «Riservato a chi ha consegnato il modulo.»
+~~
+- «Riservato.» Di là c'è solo un buco.
+- Il cartello è rivolto dall'altra parte, verso il buco. Non c'è scritto altro.
+==
+end
+:: pro_cart_caduta
+--
+- Al cartello hanno aggiunto una riga. «Chi riapre a metà strada è pregato di ricominciare.»
+--
+- «Si cammina anche senza vedere. Tenere {occhi} finché non si sente la moquette.»
+~~
+- «Chi riapre a metà è pregato di ricominciare.»
+- «Tenere {occhi}.» È sottolineato due volte.
+==
+end
+:: pro_caduta
+- Ho riaperto gli occhi. Sotto non c'era più niente, e poi ero di nuovo qui.
+end
+:: pro_cart_dopo
+--
+- Un cartello. «Visto?» Qualcuno ha cancellato il punto di domanda.
+- Sotto: «Vale anche per certi muri. E per certi signori: chi non guarda, di solito, non viene guardato.»
+~~
+- «Vale anche per certi muri.»
+- «Chi non guarda, di solito, non viene guardato.»
+==
+end
+
+:: pro_cart_lotta
+--
+- Un cartello. «Si avvisa che le cose arrivano addosso solo a chi le vede arrivare.»
+- Sotto: «I moduli, se si capisce cosa vogliono, si svegliano da soli. Se si ha fretta ci sono le mani. Non è la stessa cosa.»
+--
+- Sul retro: «È permesso battere le palpebre ({occhi}). Dopo, gli occhi vogliono un momento.»
+--
+- In fondo, a penna, un'altra calligrafia: «Quelli che luccicano non si scansano. Si chiudono gli occhi quando ce li hai addosso. Poi a parlare viene meglio.»
+--
+- Sotto, più piccolo, con la stessa penna: «A chi trema la mano: tenendo {menu} ci si sposta piano.»
+--
+- Nell'angolo, a matita, quasi cancellato: «Ai grossi si parla quando buttano fuori l'aria.»
+~~
+- «Se si capisce cosa vogliono, si svegliano.»
+- «È permesso battere le palpebre.»
+- «Quelli che luccicano non si scansano.»
+- «Tenendo {menu}, piano.»
+- «Quando buttano fuori l'aria.»
+==
+end
+
+:: atr_lucilla_t
+set _lt
+lucilla: L'ho vista che guardava la targa. Anche la Arena, ci contava i buchi col dito.
+ivo: Sette.
+lucilla: Sette, sì. Il lunedì vengono a spolverarla e io mi giro dall'altra parte. Non so perché. Mi viene di girarmi, come quando uno si spoglia.
+end
+
+:: uff_dario1p
+--
+dario: Com'è andata la prova? Ti sei perso?
+ivo: Un po'.
+dario: Io la prima volta sono rimasto due ore davanti a un cartello. Mi faceva domande.
+--
+dario: Domenica... È un bel posto, dicono. Ci vanno quelli con le famiglie. Cioè, gliele mettono.
+--
+dario: Oh, se vedi un cortile di scuola fammi un fischio. Guarda, non so neanche perché te lo dico, la domenica son chiuse.
+~~
+dario: Vai, vai. Io son qui.
+dario: Attento alle pasticcerie. Fermo se ne accorge dall'alito.
+dario: Dopo mi racconti?
+==
+end
+
+:: uff_fermo1p
+--
+fermo: Ho letto quello che ha scritto dell'addestramento.
+ivo: Non ho ancora scritto niente.
+fermo: Infatti.
+--
+fermo: Il Pace le offrirà da mangiare. Offrono tutti. Non si sieda.
+ivo: E se insiste?
+fermo: Resti in piedi e dica che è buono.
+--
+fermo: Io in quella casa ci sono stato, quando l'hanno finita. Per il collaudo. Non c'era ancora nessuno e il forno era già acceso.
+~~
+fermo: In piedi, mi raccomando.
+fermo: Cosa aspetta.
+fermo: Va meglio, la cravatta. Quasi.
+==
+end
+
+:: uff_fermo_c
+set _ff1
+fermo: La signora del mestolo. Lei l'ha lasciata dov'era.
+ivo: Non dava fastidio.
+fermo: Le copie non sbagliano. Questa ha bruciato l'arrosto, l'ho letto nei consumi del gas.
+- Ha il modulo davanti. La penna sta sopra la riga e non scende.
+fermo: Ho finito l'inchiostro. Vada.
+end
+
+:: uff_fermo_b
+set _ff2
+fermo: Da Mareferma qualcuno trasmette. Corto, lungo, corto. Per venti minuti.
+ivo: Un guasto.
+fermo: Nel nostro codice è una erre. Vuol dire ricevuto.
+ivo: Ricevuto da chi?
+fermo: È quello che vorrei non dover scrivere.
+end
+
+:: uff_fermo_z
+set _ff3
+fermo: Al Mercato si sono seduti per terra. Tutti. Sono sceso io a farli alzare.
+ivo: E si sono alzati?
+fermo: Uno mi ha fatto posto.
+- Aspetta che gli chieda se si è seduto. Ha i pantaloni segnati dietro, di polvere.
+end
+
+:: tet_brace3p
+--
+brace: Adesso ti mandano dove si paga.
+ivo: Lo so.
+brace: Cos'hai in tasca?
+ivo: Qualche ora. Poca roba.
+brace: Non ti chiederanno quelle.
+--
+if bruna_sveglia | brace: Stanotte c'era una luce, là in fondo. Tre colpi. Ho risposto con l'accendino.
+if !bruna_sveglia | brace: La luce del faro da qui si vedeva, sai. Ci guardavo quando ero stufa delle finestre.
+--
+brace: Se ti fanno scegliere tra due cose, guarda quella che non ti fanno vedere.
+ivo: Cioè?
+brace: Cioè quella che ti stanno per prendere.
+~~
+brace: Vai, che chiudono.
+brace: Tienile chiuse, le tasche.
+==
+end
+
+:: tet_rip1
+--
+brace: Vai, che ti cercano.
+--
+brace: Ancora qui? Guarda i piccioni, allora. Quello grigio si chiama Fermo.
+ivo: Sono tutti grigi.
+brace: Infatti non si muove nessuno.
+--
+brace: Il mozzicone che hai tu in mano è finito da un pezzo. Continui a tirare.
+~~
+brace: Tira vento.
+brace: Scendi, dai.
+==
+end
+
+:: tet_rip2
+--
+if olmo_sveglio | brace: Il vecchio dell'arrosto si è addormentato sulla sedia. Domani gli farà male il collo. Glielo invidio.
+if !olmo_sveglio | brace: Gli hai detto che era domenica. Ti ha ringraziato?
+if !olmo_sveglio | ivo: Mi ha dato una fetta di torta.
+--
+brace: Da bambino contavi le finestre accese, per addormentarti. Sei arrivato fino a quattrocentodiciassette.
+ivo: Chi te l'ha detto?
+brace: E chi lo sapeva?
+--
+brace: Quelle laggiù si accendono sempre le stesse. Guarda. Quarta fila, adesso. Ecco.
+~~
+brace: Non mi manchi, se è quello che vuoi sapere.
+brace: Adesso la sesta fila. Ecco.
+==
+end
+
+:: tet_rip3
+--
+brace: Una volta qui ci saliva la Arena. Si metteva contro il casotto e contava le scale a voce alta. Le ho detto ciao due volte.
+ivo: E lei?
+brace: Ha detto: tira vento.
+--
+brace: Le scale le conti, tu?
+ivo: No.
+brace: Nemmeno io. Arrivo e basta.
+~~
+brace: Stai andando in giro con un buco, lo sai?
+brace: Scendi. Quello che manca non è quassù.
+==
+end
+
+:: tet_rip4
+--
+if registro_bruciato | brace: Hai bruciato un libro. E da piccolo li foderavi.
+if !registro_bruciato | brace: Quello col cappello non te l'hanno più fatto vedere, vero?
+--
+if pegno_reso | brace: Te l'ha ridato, il barattolo. Cammini meno storto.
+if !pegno_reso | brace: Ogni tanto ti fermi con la mano a mezz'aria, come se cercassi gli occhiali. È lì che manca.
+--
+brace: Io la fame me la ricordo. Comincia qui, poi ti viene da litigare.
+ivo: Con chi?
+brace: Col primo che passa. Poi mangi e gli chiedi scusa.
+~~
+brace: Mi andrebbe un'arancia. Così, coi filamenti.
+brace: Vai giù. Salutami quello sotto il letto.
+==
+end
+
+:: tet_rip5
+--
+if gregorio_amico | brace: Stanotte ha urlato qualcuno, tre piani sotto. Poi ha riso. Che bel rumore.
+if !gregorio_amico | brace: L'hai firmato contro il legno. È venuta storta.
+--
+brace: Dopo il quinto, qualunque cosa succede, tu continua a scendere.
+ivo: Scendere dove?
+brace: Promesso o no?
+ivo: Promesso.
+--
+brace: Ti ho tenuto da parte l'ultima sigaretta. Ce la fumiamo quando sa di qualcosa.
+~~
+brace: Su, che non mi piace guardarti la schiena.
+brace: Ho freddo, ti ho detto.
+==
+end
+
+:: qui_vai1
+--
+quiete: Il signor Pace è uno che offre. Accetti pure un assaggio, così si rilassa.
+--
+quiete: Lei da bambino cosa faceva, la domenica?
+ivo: Non mi ricordo bene.
+quiete: Allora le piacerà.
+--
+quiete: Le campane le ho scelte io. Ne ho ascoltate millecento. Alcune mettevano tristezza.
+~~
+quiete: Lo stesso lettino di prima.
+quiete: Vada, che il signor Pace mangia tardi.
+==
+end
+
+:: qui_vai2
+--
+quiete: A Mareferma non le serve il costume.
+--
+quiete: La luce di quel faro io la vedo solo scritta, nelle relazioni. Accesa, spenta, accesa. È così ordinata. Un po' mi dispiace.
+--
+quiete: La signora Salis ha una figlia. Non gliene parli, se può.
+ivo: E se ne parla lei?
+quiete: Annuisca. Lei annuisce molto bene.
+~~
+quiete: Il mare la aspetta. Per modo di dire.
+quiete: Il lettino in fondo.
+==
+end
+
+:: qui_vai3
+--
+quiete: Al Mercato non contratti. Si offendono se uno non contratta, ma lei non contratti.
+--
+quiete: Le sta crescendo la barba? No, ha ragione. Che domanda.
+--
+quiete: Mi hanno detto che là vendono anche gli sbadigli. Me ne descriva uno, quando torna.
+~~
+quiete: Il registro, quello grande.
+quiete: Non compri niente, Lenti.
+==
+end
+
+:: qui_vai4
+--
+quiete: Il foglio ce l'ha? Basta la sigla, non serve il nome per esteso.
+--
+quiete: Io non ho mai avuto un incubo. Mi hanno spiegato come sono fatti. Tutto quel lavoro per una notte sola.
+--
+quiete: Si copra, che è un seminterrato.
+ivo: Fa freddo?
+quiete: C'è scritto così sulla porta.
+~~
+quiete: Il cassetto, Lenti. Il foglio è lì.
+quiete: Una firma e torna.
+==
+end
+
+:: qui_vai5
+--
+quiete: L'interruttore è accanto al letto, all'altezza giusta. L'ho fatto misurare.
+--
+quiete: Lei conosce un'Amalia?
+ivo: No. Chi è?
+quiete: Nessuno. Mi è venuto in mente e non so da che parte.
+--
+quiete: È l'ultima volta che glielo chiedo, poi si riposa.
+ivo: L'ultima di quante?
+quiete: Che bella domanda. Me la segno.
+~~
+quiete: La Arena non sentirà niente.
+quiete: Vada, Lenti. Dopo prendiamo un caffè.
+==
+end
+
+// nella stanza sette (prologo), quando la bambina ha già detto tutto su una cosa
+:: gesti_cli
+- Si gratta un ginocchio.
+- Conta fino a dieci. Poi ricomincia da uno.
+- Sbadiglia. Il sonno no, quello non arriva.
+- Si siede per terra a gambe incrociate. Si rialza subito.
+- Canticchia due note. Sempre le stesse due.
+- Si tira la camicia da notte sulle ginocchia.
+- Guarda papà. Papà guarda l'ago.
+
+:: gesti_veglia
+- Mi fa un cenno con la testa. Rispondo con la mia.
+- Comincia una frase, poi scuote la testa e lascia perdere.
+- Mi guarda le scarpe. Sono asciutte. Fuori piove.
+- Restiamo zitti. Non è neanche male.
+- Dice qualcosa sottovoce, non a me.
+- Avevo una domanda. Intanto che la cercavo se n'è andata.
+- Alza le spalle. Le alzo anch'io.
+- Ci siamo già detti tutto, per oggi.
+- Sbadiglio io. Qui dentro non l'ho mai visto fare a nessun altro.
+- Guarda l'orologio. Le quattro e diciassette. Non ci trova niente di strano.
+
+:: gesti_tor
+- Non si muove.
+- Mi sposto di lato. Scompare quasi.
+- Ripete lo stesso gesto da capo, e da capo.
+- La faccia è stampata bene. Da vicino si vedono i puntini.
+- Fa il rumore della carta quando cambia l'aria.
+- Sta dicendo qualcosa, molto piano. Le labbra sono disegnate chiuse.
+- Ha finito le parole. Gli occhi mi seguono ancora.
+- Lo tocco con un dito. È tiepido, come le cose lasciate sotto la lampada.
+
+:: gesti_dom
+- Mi sorride. Ricambio, poi non so come smettere.
+- Guarda il sole, poi me, come se l'avessi portato io.
+- Suonano le campane. Aspettiamo che finiscano e non finiscono.
+- Si sistema il vestito, che era già a posto.
+- Vorrebbe offrirmi qualcosa. Si guarda intorno e non trova niente che io non abbia già rifiutato.
+- Un piccione passa in mezzo. Lo seguiamo tutti e due.
+- Si gratta un braccio e ci pensa su.
+- Mi ha già salutato due volte. Mi saluta.
+- Non dice altro. Di domenica si parla poco.
+- Tira su col naso l'odore di arrosto. Lo faccio anch'io.
+
+:: gesti_mar
+- Guarda l'acqua. La guardo anch'io.
+- Si toglie la sabbia dalle dita, un granello alla volta.
+- Non aggiunge altro. Mi accorgo che respiro più piano.
+- Indica un punto lontano. Non vedo cosa.
+- Ha sentito qualcosa. No, niente.
+- Mi fa posto senza guardarmi.
+- Ci passa sopra un gabbiano. Aspettiamo che abbia finito.
+- Sospira. Vale come risposta.
+- Canticchia due note, sempre quelle.
+- Scuote la testa, ma non per me.
+
+:: gesti_mer
+- Mi guarda le tasche.
+- Muove le labbra: sta contando. Non interrompo.
+- Qualcuno passa in mezzo e per un momento non ci vediamo.
+- Fa segno che ha da fare.
+- Tende l'orecchio verso i tabelloni.
+- Mi squadra, arriva a una cifra, se la tiene.
+- Guarda dietro di me. Mi giro: niente.
+- Fa per dire qualcosa, poi chiude la bocca e risparmiamo un minuto.
+- Annuisce a una cosa che ho detto prima.
+- Si guarda il polso. Non c'è niente, sul polso.
+
+:: gesti_arc
+- Abbassa la voce finché non resta niente.
+- Si scosta per farmi passare. Non dovevo passare.
+- Ascolta il buio in fondo. Ascolto anch'io.
+- Mi guarda la tasca dove tengo il foglio.
+- Fa un rumorino, poi si scusa con un cenno.
+- Non dice niente. Su uno scaffale qualcosa si gira su un fianco.
+- Si soffia via la polvere di dosso. Ne viene giù dell'altra.
+- Conta qualcosa e ricomincia.
+- Mi viene freddo alle mani. Le metto in tasca, quella senza foglio.
+- Resta lì. Se faccio un passo indietro, ne fa uno avanti.
+
+:: gesti_bia
+- Mi guarda la bocca, come se dovesse uscirne qualcosa.
+- Annuisce. Non avevo detto niente.
+- Sta per parlare e si dimentica.
+- Fissa un punto del muro. È bianco come gli altri.
+- Passa un carrello, lontano. Ci giriamo insieme.
+- Prova a dire come mi chiamo. Si ferma alla prima.
+- Muove un dito a tempo. Di che musica, non lo so.
+- Sorride, poi controlla se l'ho visto.
+- Il neon ronza. Per un po' parla solo lui.
+- Si tocca la tempia, dove c'è il segno della fascia.
+
+:: gesti_rea
+- Si stringe nelle spalle per il freddo. Mi stringo anch'io in quello che ho.
+- Tossisce, si scusa con la mano.
+- Mi guarda i segni sui polsi, poi guarda altrove.
+- Batte i piedi per terra. Li batto anch'io, mi fanno male.
+- Il fiato fa una nuvola. Anche il mio.
+- Fa sì con la testa.
+- Si soffia sulle dita.
+- Tira su col naso.
+- Non c'è altro da dire. Restiamo vicini perché è più caldo.
+- Guarda in alto, verso la Torre. C'è una finestra accesa.
+
+:: gesti_nuc
+- Guarda in su. Le stelle si sono spostate.
+- L'acqua fa il suo rumore. Lo stiamo a sentire.
+- Mi fa ciao, anche se sono qui.
+- Indica un punto nell'acqua. Un riflesso, credo.
+- Aspetta. Nessuno ha fretta, qui.
+- Si siede un momento sul bordo, poi si rialza.
+- Respira piano, come chi non vuole svegliare qualcuno.
+- Mi guarda le mani. Ho ancora la chiave.

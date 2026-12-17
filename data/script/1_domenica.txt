@@ -1,0 +1,546 @@
+:: dom_cartello
+if _dc -> dom_cartello2
+- VIALE DELLE CAMPANE. Oggi: domenica. Domani: domenica.
+set _dc
+end
+:: dom_cartello2
+- VIALE DELLE CAMPANE. Oggi: domenica. Ieri:
+set _dc 0
+end
+:: dom_vecchia
+if dom_fatto -> dom_vecchia3
+if sa_olmo -> dom_vecchia2
+vecchia: Buon pomeriggio! Va in chiesa?
+ivo: Cerco il signor Pace.
+vecchia: Ah, Olmo. Il portone in mezzo al viale. Però adesso staranno mangiando. Mangiano tardi, quelli.
+set sa_olmo
+end
+:: dom_vecchia2
+--
+vecchia: Ha ragione lei a preoccuparsi. L'altro giorno ha assaggiato il caffè e ha fatto una faccia... E io il caffè lo faccio bene.
+--
+vecchia: Io ci sono venuta da sola, qui. Mio marito non ha voluto. Diceva che la domenica è bella perché dopo c'è il resto.
+--
+vecchia: Gli ho detto: vieni almeno a trovarmi. Ma non so se si può. Lei sa se si può?
+~~
+vecchia: Il portone in mezzo.
+vecchia: Vado in chiesa. O torno.
+vecchia: Che bel sole, eh?
+==
+end
+:: dom_vecchia3
+--
+vecchia: Ha sentito che fa l'orologio? Mi è venuta in mente mia sorella. Aveva una sveglia con quello stesso rumore, ci faceva impazzire tutti.
+vecchia: Non ci pensavo da... mah.
+--
+vecchia: Anna. Si chiama Anna. È viva? Dovrebbe avere ottant'anni.
+~~
+vecchia: Tic, tac. Senti.
+vecchia: Anna. Anna, Anna.
+vecchia: Dopo le scrivo.
+==
+end
+:: dom_uomo
+if dom_fatto -> dom_uomo2
+--
+uomo: Le piace? L'ho appena lavato.
+ivo: Molto bello.
+uomo: Lo lavo ogni pomeriggio. Si sporca, sa.
+- È asciutto e pulito.
+--
+uomo: Di mestiere facevo il chirurgo. Le mani, vede? Se non le tengo occupate si mettono a fare delle cose.
+--
+uomo: L'ultima operazione era una bambina. No, non sono riuscito. Non aveva niente da operare: non dormiva e basta.
+uomo: Comunque il vialetto è venuto bene.
+~~
+uomo: Attento, è bagnato. No, è asciutto.
+uomo: Stia bene.
+uomo: Domani lo rifaccio.
+==
+end
+:: dom_uomo2
+--
+uomo: Guardi qui. Una foglia.
+uomo: La lascio, eh. La lascio lì.
+--
+uomo: Capelli rossi, aveva. Il padre mi ha chiesto: ma lei cosa farebbe? E io ho detto: non la sveglierei mai. Per consolarlo. L'ho detto per consolarlo.
+~~
+uomo: Ce n'è un'altra.
+uomo: Sta lì da sola, la foglia.
+==
+end
+:: dom_bimbo
+if dom_fatto -> dom_bimbo_d
+--
+bimbo: Quanti anni hai?
+ivo: Trentaquattro. E tu?
+bimbo: Sette. Quando ne compio otto mi fanno la bici.
+ivo: E quando li compi?
+bimbo: Domani.
+--
+bimbo: La bici la voglio rossa. Prima la volevo blu. Ci ho pensato tanto.
+--
+bimbo: Il dondolo non va perché non c'è il seggiolino. Però se stai fermo ti sembra che va.
+~~
+bimbo: Domani!
+bimbo: Rossa, ho detto.
+bimbo: Vuoi giocare a quello che sta fermo?
+==
+end
+:: dom_bimbo2
+if _db2 -> dom_bimbo2b
+bimbo: Ssst! Giochiamo a nascondino!
+ivo: Chi conta?
+bimbo: Elio. Cioè, contava. Poi non so dov'è andato.
+- Il maglione gli arriva sopra l'ombelico.
+bimbo: Se vuoi ti faccio vedere un posto. Nell'angolo lassù c'è una porta appoggiata alla siepe. Dietro è brutto.
+give panino
+set _db2
+end
+:: dom_bimbo2b
+if dom_fatto -> dom_bimbo2d
+--
+bimbo: Vai via che mi trovano!
+--
+bimbo: Elio contava fino a cento. Era arrivato a novanta. Poi sono venuti due signori e l'ho sentito che diceva aspetta, non ho finito.
+--
+bimbo: Se esco adesso ho perso, no? Allora resto.
+~~
+bimbo: Ssst.
+bimbo: Novantuno, novantadue...
+bimbo: È un buon posto, questo.
+==
+end
+:: dom_giardiniere
+if dom_fatto -> dom_giardiniere2
+--
+vecchio: Le taglio alle tre. Poi ricrescono.
+ivo: Quando?
+vecchio: Alle tre.
+--
+vecchio: Questo posto l'hanno fatto per uno solo, sa? Per il signor Pace. Una casa, una strada. Poi sono arrivati gli altri e hanno tirato su le facciate.
+--
+vecchio: Le case dietro non ce le hanno. Io poto davanti, dietro lascio andare.
+~~
+vecchio: Attento ai rami.
+vecchio: Oggi ne ho fatte seicento.
+vecchio: Se vuole passare, passi.
+==
+end
+:: dom_portachiusa
+--
+- Sul campanello: PACE. Qualcuno, a penna, ci ha aggiunto davanti «riposa in».
+clara: Stiamo mangiando! Torni più tardi, grazie!
+--
+clara: Siamo ancora al primo!
+--
+clara: No, guardi, abbiamo già tutto! Anche l'aspirapolvere!
+~~
+clara: Le ho detto più tardi!
+clara: Adesso c'è l'arrosto!
+- Posate, di là. Poi una voce di vecchio, e una sedia che si muove.
+==
+end
+:: dom_pastporta
+- La vetrina della pasticceria, col banco fuori in piazza. I babà sono tutti girati dalla stessa parte, verso di me.
+end
+:: dom_pasticcera
+if dom_fatto -> dom_pasticcera2
+--
+donna: Dica pure. Di fresco ho tutto.
+--
+donna: Ancora lei! Guardi che non si ingrassa, qui. È l'unica cosa buona.
+--
+donna: Mia madre la pasticceria ce l'aveva davvero. Alle quattro del mattino impastava. Io mi svegliavo per l'odore e facevo finta di dormire.
+--
+donna: Non so perché gliel'ho detto. Che le do?
+~~
+donna: Il solito?
+donna: Prego.
+donna: Vuole un sacchetto?
+==
+shop domenica
+end
+:: dom_vecchio
+if dom_fatto -> dom_vecchio2
+--
+vecchio: Ogni tanto mi sembra che la lancetta faccia uno scattino. Poi guardo bene e niente.
+vecchio: Mia moglie dice che sono gli occhi.
+--
+vecchio: Io li aggiustavo, gli orologi. Quello lì andrebbe benissimo. C'è qualcosa che lo tiene.
+--
+vecchio: Sa cosa mi disse il mio maestro? Un orologio fermo lo capisci dal rumore che non fa. Qui è un rumore enorme.
+~~
+vecchio: Le tre.
+vecchio: Le tre, ancora.
+vecchio: Si sieda, se vuole. C'è posto.
+==
+end
+:: dom_vecchio2
+--
+vecchio: Tre e uno.
+vecchio: Tre e due. Oh, signore.
+--
+vecchio: Va avanti di due secondi l'ora. Bisognerebbe regolarlo. Non lo tocco nemmeno morto.
+~~
+vecchio: Sente?
+vecchio: Va, va.
+vecchio: Adesso poi viene buio. Pensi.
+==
+end
+:: dom_fontana
+if _df -> dom_fontana2
+- Ci sono delle monetine, sul fondo. Tutte con la testa in su.
+set _df
+end
+:: dom_fontana2
+- Adesso sono tutte con la croce in su. Ne prendo qualcuna.
+ore 4
+set _df 0
+end
+:: dom_torrechiusa
+- La porta della torre. Al posto della maniglia c'è un tappo di legno verniciato.
+end
+:: dom_torrefuori
+if dom_fatto | - La torre dell'orologio. Adesso le lancette vanno. La grande fa uno scatto, e si sente fin qui.
+if !dom_fatto | - La torre dell'orologio. Sono le tre. Erano le tre anche quando sono arrivato.
+end
+:: dom_versoretro
+if _vr | end
+- È una porta vera, con lo stipite. Solo che dietro non c'è la casa.
+set _vr
+end
+:: dom_brace
+if _dbr -> dom_brace2
+brace: Carino, no? Da davanti.
+ivo: Le case finiscono.
+brace: Quasi tutte. Quella in fondo è intera. Ha pure lo sgabuzzino.
+ivo: Perché quella sì?
+brace: Boh. Chiedilo a lui.
+set _dbr
+end
+:: dom_brace2
+--
+brace: Io di là non ci vado, mi gira la testa.
+--
+brace: Sai che Olmo la casa se la ricorda tutta? Anche lo scalino che scricchiola. Tu casa tua com'era?
+wait 0.6
+ivo: ...C'era una cucina.
+brace: Bravo.
+~~
+brace: Vai, che si fredda.
+brace: Occhio ai piedi.
+brace: Una cucina, dici.
+==
+end
+:: dom_retrocart
+if _rc -> dom_retrocart2
+- NON SPORGERSI
+set _rc
+end
+:: dom_retrocart2
+- SPORGERSI
+set _rc 0
+end
+:: dom_tavola
+if dom_fatto -> dom_tavola2
+- È apparecchiato per due. C'è un terzo piatto, capovolto.
+end
+:: dom_tavola2
+- È apparecchiato per tre.
+end
+:: dom_clara
+--
+clara: Oh! Non l'ho sentita bussare. Si accomodi, aggiungo un posto. Le piace l'arrosto? A tutti piace.
+clara: Olmo è un po' giù. È il tempo.
+--
+clara: Ci conosciamo? No. È che lei mi guarda come uno che conosce qualcun'altra.
+--
+clara: Stavo contando le camicie. Dodici. Sono sempre dodici, ma mi piace contarle.
+~~
+clara: Si sieda, si sieda.
+clara: È quasi pronto.
+clara: Parli con mio marito, io bado al forno.
+==
+end
+:: dom_olmo
+if dom_fatto -> dom_olmo_dopo
+if clara_fuga -> dom_olmo_vai
+set olmo_aperto
+olmo: Lei è di quelli. Si vede dalle scarpe.
+ivo: Signor Pace, volevo solo fare due chiacchiere.
+olmo: Sì, sì. Si sieda. Lo vuole un po'?
+- Mi taglia una fetta. Assaggio.
+olmo: Com'è?
+ivo: Buono.
+olmo: Buono. Cotto giusto. Io con mia moglie ci sono stato sposato trentanove anni e l'arrosto me l'ha sempre bruciato. Sempre. Si metteva a telefonare alla sorella e se lo dimenticava.
+clara: Olmo, si fredda.
+olmo: Ci litigavamo ogni domenica. Anche l'ultima.
+- Ha un pezzo di carta in mano, coi bordi neri. Lo piega, lo riapre.
+olmo: Era il quattordici marzo. Giovedì. Avevo da pagare il gas.
+emote C !
+music silenzio
+clara: Basta.
+glitch
+clara: Perché deve sempre... stavamo mangiando. Stavamo solo mangiando.
+olmo: Clara.
+clara: No. Se l'orologio sta fermo siamo ancora a pranzo. Basta che sta fermo.
+set clara_fuga
+refresh
+sfx porta
+- La sedia cade. La porta sbatte.
+olmo: È andata in piazza. Alla torre.
+olmo: Non le gridi. Si spaventa.
+music domenica
+end
+:: dom_olmo_vai
+--
+olmo: La torre, in piazza. Io con queste gambe...
+--
+olmo: Trentanove anni. Con questa undici. Un po' le voglio bene, è un guaio?
+~~
+olmo: Vada, per favore.
+olmo: Piano, eh.
+olmo: Non le gridi.
+==
+end
+:: dom_olmo_dopo
+if olmo_scelto&!olmo_sveglio -> dom_olmo_dom
+if olmo_scelto -> dom_olmo_fine
+olmo: Ha fatto rumore. L'ho sentito da qui.
+- Ha apparecchiato di nuovo. Mi guarda.
+olmo: Me lo dica lei, che giorno è. A me ormai girano tutti intorno.
+foto dom
+?
+> «È domenica, signor Pace.» -> dom_correggi
+> «È il quattordici marzo.» -> dom_verita
+:: dom_correggi
+set olmo_scelto
+olmo: ...
+olmo: Sì. Certo. Che sciocco.
+- Posa il pezzetto di carta nel piatto, accanto alla forchetta. Dopo un po' non lo guarda più.
+olmo: Bel sole, oggi.
+sospetto -5
+give torta
+ore 10
+-> dom_rientro
+:: dom_verita
+set olmo_scelto
+set olmo_sveglio
+olmo: Giovedì.
+ivo: Giovedì.
+if clara_viva -> dom_verita_viva
+olmo: E di là non c'è più nessuno, vero? In cucina.
+ivo: No.
+- Annuisce parecchie volte. Poi si mette la mano sulla faccia e piange come si starnutisce, senza riuscire a smettere.
+olmo: Scusi. Scusi, eh.
+-> dom_verita2
+:: dom_verita_viva
+clara: Olmo, io...
+olmo: Lo so. Lo so da un pezzo. Cos'è questa puzza?
+clara: L'arrosto. Mi sono messa a guardare fuori dalla finestra e me lo sono scordato.
+- Lui si mette a ridere. Lei non capisce perché, poi ride anche lei.
+-> dom_verita2
+:: dom_verita2
+olmo: Ho freddo ai piedi. È strano, qui non ho mai... Ho proprio freddo ai piedi.
+level 1
+sospetto 5
+- Si è addormentato sulla sedia. Gli rimetto il foglietto in mano.
+-> dom_rientro
+:: dom_rientro
+quiete: Lenti? Può risalire, grazie.
+-> rientro
+:: dom_olmo_fine
+--
+- Dorme.
+--
+- Ha la bocca un po' aperta. Gli tiro su il tovagliolo, per i piedi è corto.
+~~
+- Russa. Piano, poi si ferma, poi riprende.
+- Non lo sveglio.
+- Gli scivola il tovagliolo. Glielo rimetto.
+- Muove i piedi sotto la coperta che non c'è.
+- Tiene il foglietto tra due dita. Non gli cade.
+- Parla nel sonno. Una lista: pane, gas, Clara.
+- Gli si è fermata una mosca sulla mano. È la prima che vedo qui.
+==
+end
+:: dom_boss
+music silenzio
+- Ha incastrato un mestolo tra due ruote dentate. Lo tiene con tutte e due le mani.
+clara: Vada via.
+ivo: Clara, è già fermo.
+clara: Non si sa mai.
+ivo: Da quanto è fermo?
+clara: Io so fare tante cose, sa. So cucire, so fare i conti. Conosco tutte le sue camicie. Ma se lui si alza da tavola io non so cosa viene dopo. Non me l'hanno messo.
+- Sfila il mestolo. Me lo punta contro.
+battle clara
+set clara_ok
+if _r==1 | set clara_viva
+if _r==1 -> dom_boss_w
+- Il mestolo è rimasto per terra. Lo raccolgo, non so perché. Poi lo rimetto giù.
+end
+:: dom_boss_w
+clara: Faccia quello che deve fare. Io vado a vedere il forno.
+end
+:: dom_cardine
+if dom_fatto -> dom_cardine2
+if !clara_ok | call dom_boss
+- Il meccanismo, dietro il quadrante. C'è una fessura larga come un'unghia.
+?
+> Mettere la mano in tasca. -> dom_card_si
+> Lasciar stare. -> dom_card_no
+:: dom_card_no
+end
+:: dom_card_si
+call crepa
+set dom_fatto
+music domenica
+sfx leva
+- Tic.
+wait 0.8
+- Tac.
+end
+:: dom_cardine2
+- Una riga arancione, sottile. Si allunga.
+end
+
+:: dom_bimbo_d
+--
+bimbo: Mi è caduto un dente! Adesso, mentre stavo qui! C'è il sangue!
+ivo: Fa male?
+bimbo: Un po'! Guarda!
+--
+bimbo: Se cadono i denti vuol dire che ne ho otto. La bici non l'ho vista, però il dente è vero.
+--
+bimbo: Mia mamma aveva i capelli corti. Mi è venuto in mente adesso, per via del sangue. Quella che sta in casa ce li ha lunghi.
+~~
+bimbo: Otto!
+bimbo: Ci passo la lingua, nel buco.
+bimbo: Dopo domenica cosa c'è?
+==
+end
+
+:: dom_bimbo2d
+if greg_visto&!dis_5 -> dom_bimbo_dis
+--
+bimbo: Mi si è addormentata una gamba! È tutta formiche! Prima stavo qui da un sacco e niente.
+--
+bimbo: Se incontri Elio digli che non mi sono mosso. Al massimo la manica.
+~~
+bimbo: Ahi, ahi, le formiche.
+bimbo: Fa un po' freddo, nella siepe.
+==
+end
+
+:: dom_giardiniere2
+--
+vecchio: Sono le tre e dieci e non è ricresciuto niente. Adesso cosa faccio?
+ivo: Non so. Si siede?
+vecchio: E se poi mi piace?
+--
+vecchio: Di là dalla siepe s'è tirato su un pezzo di muro. Da solo, coi mattoni giusti. Dev'essere qualcuno che si ricorda casa sua.
+~~
+vecchio: Niente, non cresce.
+vecchio: Ho le mani verdi. Prima veniva via subito.
+==
+end
+
+:: dom_pasticcera2
+--
+donna: Ho mangiato un babà. Uno solo, e nel vassoio è rimasto il posto vuoto. Non è mica tornato.
+--
+donna: Mia madre lo sapeva che facevo finta di dormire. Mi lasciava un pezzetto di pasta cruda sul comodino, nello scottex. Mi è venuto su adesso, col sapore e tutto.
+~~
+donna: Dica. Di quelli ne sono rimasti undici.
+donna: Le metto quello di oggi.
+==
+shop domenica
+end
+
+// ------------------------------------------------ dopo il Cardine (sopralluoghi)
+:: dom_olmo_dom
+--
+olmo: Oh, quello delle scarpe. Ha già mangiato? Ne è avanzato, dell'arrosto.
+- Il foglietto coi bordi neri è ancora nel piatto, sotto la forchetta. Ci ha versato sopra il sugo.
+--
+olmo: Stamattina mi sono svegliato e sapevo già che era domenica, prima di aprire gli occhi. Una volta ci mettevo un po'.
+--
+olmo: Il gas l'ho pagato? Mi è venuto in mente stanotte. Poi mi sono detto: di domenica è chiuso tutto, anche il gas.
+--
+olmo: Sa che non mi ricordo più com'era la voce di mia moglie quando si arrabbiava? Quella di adesso non si arrabbia.
+ivo: E le manca?
+olmo: Mi manca che bruciasse l'arrosto. Che discorsi. Mangi, mangi.
+~~
+olmo: Si sieda, che stare in piedi mette fretta.
+olmo: Bel sole, oggi.
+olmo: Il pane lo porta lei, la prossima volta? Scherzo.
+==
+end
+
+:: dom_clara2
+if !olmo_scelto -> dom_clara_att
+if olmo_sveglio -> dom_clara_sv
+--
+clara: Oh, è tornato. Aggiungo un posto. Siamo sempre al primo.
+--
+clara: Le camicie erano dodici. Ne ho trovata una tredicesima, in fondo all'armadio. Ha un bottone diverso dagli altri. Non so di chi sia.
+--
+clara: Lui non me l'ha più detto, che giorno è. Io non glielo chiedo.
+--
+clara: Il forno adesso lo guardo sempre. Non mi allontano neanche per il telefono. Tanto non suona.
+~~
+clara: È quasi pronto.
+clara: Si accomodi, che lui è contento quando c'è gente.
+clara: Il mestolo l'ho ritrovato. Era nella torre.
+==
+end
+:: dom_clara_att
+--
+clara: Faccia quello che deve. Io sto qui col forno.
+--
+clara: Se le chiede che giorno è, lei glielo dica. Io dalla cucina non sento.
+~~
+clara: Vada di là.
+clara: Non mi guardi, che mi si brucia.
+==
+end
+:: dom_clara_sv
+--
+clara: Piano, che dorme.
+clara: L'arrosto è bruciato. Stavolta l'ho fatto apposta. Volevo vedere che faccia fa quando si sveglia.
+--
+clara: Lei sa se io resto anche dopo? Quando si sveglia tutto, dico. Le camicie le ho piegate, in caso.
+--
+clara: Nel sonno mi ha chiamata Clara. Lo so che non chiamava me. Va bene lo stesso.
+~~
+clara: Non lo tocchi, che ha freddo ai piedi.
+clara: Ho messo su l'acqua. Non so ancora per cosa.
+==
+end
+
+:: dom_disegno
+- Un foglio piegato in quattro, per terra, vicino al bordo. Lo apro.
+- Pastelli. Una casa con tre finestre, un signore seduto a tavola e una signora con un mestolo. Nel piatto del signore c'è un cerchio nero, ripassato così forte che la carta si è bucata.
+- In basso, storto: «LA SIGNIORA BRUCIA L'AROSTO». Firmato con una A.
+set dis_1
+nota Disegno: un signore a tavola, l'arrosto nero. Firmato A.
+call disegno_preso
+end
+:: dom_bimbo_dis
+set dis_5
+bimbo: Ssst. Tieni, prima che mi trovano.
+- Mi passa un foglio da dentro la siepe, senza uscire.
+bimbo: Me l'ha dato una che contava meglio di Elio. Capelli rossi. Ha detto di darlo a quello che conosce il mostro di Elio. Sei tu?
+ivo: Credo di sì.
+bimbo: Allora tienilo.
+- Una bambina coi capelli rossi conta contro un muro, le mani sugli occhi. Dietro di lei si nascondono dei bambini, poi dei grandi, poi così tanti che diventano solo righe.
+- In alto: «CHI NON SI È NASCOSTO PEGGIO PER LUI». Il «peggio per lui» è cancellato.
+nota Disegno: una bambina che conta, e tutti dietro.
+call disegno_preso
+end
+
+// a occhi chiusi, la prima volta (eco in dom_casa)
+:: dom_eco
+- Sul muro, vicino alla cucina, c'è un gancio d'ottone. Non regge niente.
+end

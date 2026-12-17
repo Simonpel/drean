@@ -1,0 +1,345 @@
+@@casa tiles=casa music=ufficio noblink=cap>=6 light=d8d4e8 fx=polvere amb=pioggia life=falena:2
+title Casa di Ivo — Settore 9
+---
+##################
+##################
+####w#*#q###w#####
+#!......CABEFGs..#
+#................#
+#......i.......LZ#
+#..............Y.#
+#........T...V...#
+#..S.....c.c.....#
+#................#
+#....K.........p.#
+########11########
+---
+1 door to=strada:1 need=pro_letto lock=casa_porta
+S save
+K obj spr=specchiocoperto dlg=casa_specchio
+// nel prologo, dopo lo spot, Ivo è a letto a occhi aperti (poi girato dall'altra parte); quando si alza è in Y
+L obj spr=letto w=2 dlg=casa_letto alt=_ivo_girato:letto_ivo2,_ivo_letto:letto_ivo
+Y spawn dir=down
+V obj spr=tv dlg=casa_tv
+T obj spr=tavolo w=2 dlg=casa_tavolo
+! prop id=fornello w=2
+* prop id=orologiomuro wall=1
+// la credenza si riempie: una cosa per ogni Distretto chiuso, diversa a seconda di come è andata
+C prop id=credenza w=6
+A obj spr=fetta alt=olmo_sveglio:tovagliolo if=dom_fatto su=20 dlg=casa_dom
+B obj spr=conchigliasecca alt=bruna_sveglia:pila if=mar_fatto su=20 dlg=casa_mar
+E obj spr=cappellozeno alt=registro_bruciato:fiammifero if=mer_fatto su=20 dlg=casa_mer
+F obj spr=spago alt=gregorio_amico:tazza if=arc_fatto su=20 dlg=casa_arc
+G obj spr=barattolo alt=tullia_viva&bia_fatto:braccialetto o=tullia_viva&bia_fatto;pegno_reso su=20 dlg=casa_bia
+// al cap. VI, a occhi chiusi: nel letto c'è qualcuno che dorme
+Z eco spr=eco_dorme if=cap>=6 dx=-8 su=2 dlg=casa_eco
+
+@@strada tiles=citta music=ufficio noblink=cap>=6 svuota=1 fx=pioggia dark=0.3 light=a8b4d8 amb=pioggia life=piccione:5,carta:2,falena:4 gente=impiegato,uomo,donna,impiegata:5
+title Via dei Lampioni
+---
+##############################################
+##############################################
+##w##1###w##w###w####w##w####22####w##w##w####
+#......l......l....l.......l.....l...%..G..l.#
+#....................E.......................#
+#====A======================B================#
+#============================================#
+#====+==================+==============+=====#
+#==================C=========================#
+#..@..........D.....@..............@.........#
+#.l....&..m..l....&.....l....k..l.....&...l..#
+##############################################
+---
+1 door to=casa:1
+2 door to=atrio:1 dir=down
+A npc spr=vecchio dlg=str_vecchio dir=down
+B npc spr=donna dlg=str_donna wander
+C obj spr=cartello dlg=str_cartello
+D npc spr=bimbo dlg=str_bimbo if=cap<6
+E obj spr=monitorgrande w=3 dlg=str_monitor
+G obj spr=bidone dlg=str_bidone
+% prop id=cassetta
++ prop id=tombino flat=1
+@ prop id=pozzanghera flat=1
+& prop id=panchina w=2
+
+@@atrio tiles=ufficio music=ufficio noblink=cap>=6 svuota=1 amb=ufficio gente=impiegato,impiegata,uomo:4
+title Torre DREAN — Atrio
+---
+##############################
+############Z#################
+###q#####22#x##q###M###q###*##
+#p..........................p#
+#.......====..............&..#
+#.......====.................#
+#...y...====...y.......y.....#
+#.......====.................#
+#.......====.................#
+#.......====......E..........#
+#...y...====...y.......y.....#
+#.......====..........L......#
+#.......================D....#
+#p......================.....#
+#............====...........p#
+#.%..........====.........%..#
+#############11###############
+---
+1 door to=strada:2
+2 door to=uffici:1 spr=ascensore dir=down need=cap<6 lock=tor_ascensore
+Z door to=tor_scale:1 dir=down if=cap==6
+E enemy id=collega if=cap==6
+L npc spr=lucilla dlg=atr_lucilla dir=down
+M obj spr=targa alt=sa_nome:targa_piena wall=1 dlg=atr_targa
+D obj spr=scrivania w=2 dlg=atr_lucilla
+* prop id=orologiomuro wall=1
+& prop id=boccione
+% prop id=fioriera w=2
+
+@@uffici tiles=ufficio music=ufficio noblink=cap>=6 svuota=1 amb=ufficio gente=impiegato,impiegata:2
+title Torre DREAN — Piano 13
+---
+########################################
+########################################
+####11####q#Z##*##w##Q##w###%###w##T####
+#p..................====..............p#
+#..................L====...............#
+#..d....d....d......====....d....d.....#
+#..c....c....cW.....====....c...Uc.....#
+#...A......H........====....K.....B...$#
+#....!....!....!....====.......!....!..#
+#..d....R....d......====....d....d.....#
+#..cV...c....c......====....cX...c.....#
+#.............C.....====..F............#
+#...................====...............#
+#m..S......J........====....I....O....p#
+#.....&.............====.............+.#
+####################33##################
+---
+1 door to=atrio:2 spr=ascensore dir=down
+Q door to=quiete:1 dir=down spr=porta
+T door to=tetto:1 dir=down spr=porta
+Z door to=tor_scale:2 dir=down if=cap==6 spr=porta
+3 door to=sala_veli:1
+H enemy id=collega if=cap==6
+I enemy id=fotocopia if=cap==6
+J enemy id=riunione if=cap==6
+K enemy id=collega if=cap==6&sospetto>=45
+A npc spr=dario dlg=uff_dario if=cap<6
+B npc spr=impiegata dlg=uff_impiegata dir=up if=cap<6
+C npc spr=impiegato dlg=uff_impiegato wander if=cap<5
+// la Veglia si svuota: dal secondo capitolo, accanto a una sedia per volta compare la scatola delle cose di chi è andato di sotto
+U obj spr=scatola dlg=uff_scatola1 if=cap>=2
+V obj spr=scatola dlg=uff_scatola2 if=cap>=3
+W obj spr=scatola dlg=uff_scatola3 if=cap>=4
+X obj spr=scatola dlg=uff_scatola4 if=cap>=5
+F npc spr=fermo dlg=uff_fermo if=cap<5
+L npc spr=nives dlg=uff_nives
+R obj spr=scrivania w=2 dlg=uff_scrivania
+O obj spr=fotocopiatrice dlg=uff_fotocopia
+S save
+m obj spr=macchinetta dlg=uff_macchinetta
+* prop id=orologiomuro wall=1
+% prop id=bacheca wall=1
+! prop id=cestino
+$ prop id=schedario
+& prop id=scatoloni w=2
++ prop id=boccione
+
+@@quiete tiles=ufficio music=ufficio noblink=cap>=6 light=f0e8ff amb=ufficio fx=polvere life=falena:1
+title Ufficio della Direttrice
+---
+######################
+#########ZZ###########
+###w#N###xx###w###*###
+#p..................p#
+#....................#
+#.......d............#
+#.........D..........#
+#......======...Y....#
+#......======........#
+#i.....======......s.#
+#......======........#
+#########11###########
+---
+1 door to=uffici:Q
+Z door to=tor_vuoto:1 dir=down if=cap==6&quiete_ok
+D npc spr=quiete dlg=qui_main dir=down
+N obj spr=ritratto alt=_quadro:ritratto_chiuso wall=1 dlg=qui_quadro
+* prop id=orologiomuro wall=1
+// al cap. VI, a occhi chiusi: Nives giovane che lava per terra nella stanza sette della clinica, qui sotto
+Y eco spr=eco_nives if=cap>=6 dlg=qui_eco
+
+@@sala_veli tiles=ufficio music=ufficio noblink=cap>=6 light=d8d0ff dark=0.25 amb=macchine fx=polvere life=falena:2
+title Sala dei Veli
+---
+############################
+############################
+####q##%####11####%##q######
+#..........====............#
+#..V....V..====..V....V....#
+#.....*....====.....*......#
+#..........====............#
+#..V....V..====..W....V....#
+#.....*....====.....*......#
+#..........====............#
+#p........I====...........p#
+############################
+---
+1 door to=uffici:3
+V obj spr=velo w=2 dlg=vel_altri
+W obj spr=velo w=2 dlg=vel_usa
+I npc spr=infermiera dlg=vel_infermiera dir=down
+* prop id=flebo
+% prop id=bacheca wall=1
+
+@@tetto tiles=citta music=tetto noblink=cap>=6 fx=pioggia dark=0.12 light=a8b0d0 sky=citta amb=vento life=piccione:7,carta:1 notop=1 camup=52
+title Il tetto
+---
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%~~~
+~~~........................................~~~
+~~~.*...................&....&.............~~~
+~~~..............................!.........~~~
+~~~.[1[....................................~~~
+~~~...................@..........,,,,,,,...~~~
+~~~.......+.....+................,,,$,,,...~~~
+~~~....................B.........,,,,,,,...~~~
+~~~..^.......@.............^...............~~~
+~~~......m.......(.(......@................~~~
+~~~%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
+1 door to=uffici:T dir=down spr=casotto
+B npc spr=brace dlg=tet_brace dir=down if=brace_nota fisso=1
+m obj spr=bidone dlg=tet_bidone
+% prop id=ringhiera
+* prop id=antenna
+& prop id=condizionatore w=2
+! prop id=lucernario w=3
++ prop id=ventola
+@ prop id=pozzanghera flat=1
+$ prop id=serbatoio w=2
+^ prop id=comignolo
+( prop id=tubo w=2
+[ prop id=-
+
+@@prova tiles=ufficio music=bianco fx=polvere light=e0d8ff amb=vento life=carta:3
+title Sogno di Addestramento
+---
+##################################
+##################################
+##q#####q######q######q######q####
+#...............................##
+#..1...========================.##
+#.....................F.........##
+######.....##########.....########
+     #.....#        #..M..#
+     #.===.#        #.....#
+     #.....#        #.....#
+     #..C..#        #######
+   ###.....#
+   #####.###   #################
+   #####.###   #################
+   #...EU#~~~~~#...............#
+   #....Ubbbbbb.....G..........#
+   #.....#~~~~~#...............#
+   #######     #...............#
+               #######.#########
+               #######T#########
+               #######B#########
+               #...............#
+               #...............#
+               #......2........#
+               #...............#
+               #################
+---
+1 spawn dir=right
+C npc spr=nessuno dlg=pro_cartello
+M enemy id=modulo dlg=pro_modulo
+E obj spr=cartello dlg=pro_cart_occhi
+F obj spr=cartello dlg=pro_cart_lotta
+G obj spr=cartello dlg=pro_cart_dopo
+U trig dlg=pro_ciglio if=sa_occhi
+T trig dlg=pro_tunnel
+B trig dlg=pro_brace_vista
+2 npc spr=brace dlg=pro_brace dir=down
+
+// ===================================================================== LA NOTTE DI DARIO
+// Dopo il rapporto del cap. IV si gioca Dario: scende con i suoi «venti minuti» (uff_dario2) a vedere Milo dal vetro.
+// Niente pausa, niente salvataggi, gli occhi non si chiudono (occhi=dar_occhi). Lo script è in 0_veglia.txt, «dar_».
+@@dar_piano tiles=ufficio music=silenzio noblink=mai occhi=dar_occhi nopausa=1 ivo=dario dark=0.55 light=9aa0d0 amb=ufficio fx=polvere life=falena:1
+title Torre DREAN — Piano 13
+---
+########################################
+########################################
+####11####q######*##w##Q##w###%###w#####
+#p..................====..............p#
+#......................................#
+#..D....d....d......====....d....d.....#
+#..c....c....cW.....====....c...Uc.....#
+#...A...............====...............#
+#....!....!....!....====.......!....!..#
+#..d....R....d......====....d....d.....#
+#..cV...c....c......====....cX...c.....#
+#...................====...............#
+#...................====...............#
+#m..................====.........O....p#
+#.....&.............====.............+.#
+########################################
+---
+1 door to=dar_sotto:1 spr=ascensore dir=down
+Q door to=quiete:1 spr=porta dir=down need=_mai lock=dar_quiete
+A spawn dir=down
+D obj spr=scrivania w=2 dlg=dar_scrivania
+R obj spr=scrivania w=2 dlg=dar_ivo
+U prop id=scatola
+V prop id=scatola
+W prop id=scatola
+X obj spr=scatola dlg=dar_scatola
+O obj spr=fotocopiatrice dlg=dar_fotocopia
+m obj spr=macchinetta dlg=dar_macchinetta
+* obj spr=orologiomuro wall=1 dlg=dar_orologio
+% prop id=bacheca wall=1
+! prop id=cestino
+& prop id=scatoloni w=2
++ prop id=boccione
+
+@@dar_sotto tiles=ufficio music=silenzio noblink=mai occhi=dar_occhi nopausa=1 ivo=dario dark=0.62 light=a8b8e0 amb=macchine fx=polvere life=falena:2
+title Livello -4
+---
+#################################
+#################################
+#######################G#########
+#...............................#
+#e..e..e..e..e..e..e..e..e..e...#
+#...............................#
+#...............................#
+#e..e..e..e..L..e..e..e..e..e...#
+#...............................#
+#...............................#
+#^^^^^A^^^^^^B^^^^^^C^^^^^^^^^^^#
+#...............................#
+#...........................FFF.#
+#...............................#
+#11##############################
+---
+1 door to=dar_piano:1
+^ prop id=vetro
+A obj spr=vetro dlg=dar_vetro1
+B obj spr=vetro dlg=dar_vetro2
+C obj spr=vetro dlg=dar_vetro3
+L obj spr=cuccettavuota w=2
+G prop id=occhimuro wall=1 w=4
+F trig dlg=dar_fine

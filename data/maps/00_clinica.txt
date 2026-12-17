@@ -1,0 +1,22 @@
+@@cli_stanza tiles=clinica music=silenzio noblink=mai ivo=andrea nopausa=1 occhi=cli_occhi light=a8b4e8 dark=0.5 amb=clinica fx=polvere
+title Stanza sette
+---
+##############
+####B###F#D###
+#............#
+#L..M.V......#
+#.S.......C.I#
+#............#
+#............#
+##############
+---
+// prologo, trentun anni prima: si gioca la bambina; nessuno dice chi è. Finisce quando si addormenta (cli_papa -> cli_fascia).
+S spawn dir=down
+L obj spr=lettino w=2 alt=_cli_letto:lettino7 dlg=cli_letto
+M obj spr=comodino416 alt=_cli_ora:comodino417 dlg=cli_sveglia
+V prop id=flebo
+C obj spr=cucitrice w=2 dlg=cli_papa
+I obj spr=lampada if=!_cli_buio dlg=cli_lampada
+F obj spr=finestra7 wall=1 dlg=cli_finestra
+D obj spr=disegni7 wall=1 dlg=cli_disegni
+B obj spr=murale_barca wall=1 dlg=cli_mare

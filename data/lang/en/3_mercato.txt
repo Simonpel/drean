@@ -1,0 +1,388 @@
+// DREAN — English: data/script/3_mercato.txt (Mercato delle Ore = the Hour Market).
+:: mer_dazio
+Toll.
+You pay first, then you go through.
+Come here, you can't go that way.
+Toll. Here even people who took a wrong turn pay.
+:: mer_guardia
+Ten hours.
+To get in?
+To get in.
+Pay.
+Show my ID card.
+Go through my pockets.
+:: mer_paga
+Go on. Don't stop in the middle.
+:: mer_tess
+Ah. Please, please. I didn't know.
+:: mer_povero
+How many have you got?
+Good grief. Go on, go on.
+:: mer_guardia2
+Move along.
+Are you one of the ones from upstairs? What's the rain like?
+Wet, more or less.
+Lucky you.
+I've still got to pay my own entry. I've been here seven years. I let the others in to work it off.
+Move along, please.
+Don't stand in the middle.
+I'm four thousand entries short.
+:: mer_merc1
+Half-hours! Quarter-hours! Sir, a quarter of an hour of Monday morning, nobody wants it, I'm practically giving it away!
+Mind you, a well-kept Monday morning looks very smart. This one's a tram driver's. The cold's still in it.
+The most expensive piece I ever had? Eleven seconds. A lady hearing the key in the door. I won't tell you who was coming home, because I don't know. But eleven seconds, you understand.
+Quarter-hours!
+Come back, maybe new stock'll come in.
+I'll put the Monday aside for you.
+:: mer_donna
+With forty thousand you can go back up for a weekend. I've got twelve. Not twelve thousand, mind. Twelve.
+I had thirteen. I spent one to hear the phone ring. I didn't answer, that cost more.
+The trick is not to count them. I count them.
+Twelve.
+I'm putting them by.
+A whole weekend, imagine.
+:: mer_vecchia
+I sold my wedding. Four hours, they gave me. I went up, sat on a bench. There was a man waving at me from across the street.
+Who knows who he was.
+He had a hat in his hand. He'd take it off and put it on. Then he came over, asked if I was feeling all right and called me by my name.
+I said to him: you're very kind. He started crying. I felt bad, a gentleman like that.
+Nice bench, anyway.
+If you see him, the man with the hat, say hello.
+Four hours go by.
+:: mer_bimbo
+Selling yawns. An hour each.
+I keep them in the pocket with the button. Otherwise they escape onto someone.
+I get them in the evening where there's a queue. People get them and leave them there.
+I've got one from a mum who's just put someone to bed. Same price, I can't do prices.
+Yawns!
+Want another?
+One hour. No discounts.
+Buy one.
+No.
+:: mer_sbad
+It comes from my belly. My eyes water.
+It comes slowly. Halfway through I think of an armchair.
+A short one, a bus-stop yawn.
+A long one. My jaw clicks.
+I start it and the boy finishes it.
+:: mer_sbad0
+Skinflint.
+But when you get one, don't come to me.
+Super skinflint.
+Doesn't matter. I never buy anything either.
+:: mer_bottega
+Have a look. Other people's stuff, but clean.
+The gavel belonged to a judge. He never sentenced anyone: he only banged it to hear the noise.
+I don't dream. I sell. At night I put the sheet over and wait for morning. You can't tell the difference here, but I put the sheet over.
+Touch, touch.
+Honest prices, nearly.
+You again!
+:: mer_uomo
+Sorry I'm late. Sorry. I'm late.
+If I stop, the late fee kicks in. Walk with me if you like, but don't slow me down.
+Where am I going? To the stall at the end. To get the hour I need to come back to the stall here.
+Excuse me, excuse me.
+Not now.
+Sorry.
+:: mer_uomo2
+The board's gone off. What do you do when it goes off?
+I don't know.
+I'll sit down a moment, then.
+My shoes are only worn at the toes. I'd never noticed.
+I'm sitting. I'm really sitting.
+It's nice, on the ground.
+:: mer_contabile
+Lotto? Don't know him. And anyway he's not here, he's round the back. Top right, the door with no number. Anyway, I don't know him.
+Want to know where the hours go? Nothing disappears. For every hour they pay in down here, someone up there lives an hour longer. There's one who's a hundred and forty and plays tennis.
+I can do the sums. Eleven billion giving and four hundred taking. I get a number so long it runs into the margin.
+No offence, but you're one of the few I can't find on either side. Your name sits in a column on its own.
+Don't distract me, I'll lose my place.
+The margin's full.
+A column on its own, I swear.
+:: mer_casinochiuso
+THE EYELID. Please turn a blind eye.
+THE EYELID. Entry by invitation only.
+Lotto mentioned the Pawn House.
+:: mer_quadro
+A birthday party. The price tag says three hours.
+:: mer_quadro2
+The chairs are empty. The price tag says free gift.
+
+:: mer_zeno
+Stop. DREAN, creditors or customers?
+DREAN.
+Ah, what a pleasure. Lotto Zeno. Lotto like the game, yes, only every now and then I come up. Sit on the crates, the ones on the left, the others tick.
+You're printing fake hours.
+I print them beautifully, have you seen them? I gave one to an old lady who wanted to see her old courtyard again. One hour. She came back down with mud on her shoes. Now you tell me who I've robbed.
+I have to bring back the ledger.
+The big one? I'd like it too. It's in the vault, under the Eyelid. I know how it opens; you've got the right face to get in: you look like someone who loses politely.
+You need an invitation. Usura makes them, at the Pawn House. Watch out, she doesn't want money.
+What does she want?
+She took something from me, but if I could tell you what, it would mean I still had it.
+:: mer_zeno_rip
+The Pawn House, down the street, the door nobody queues at. See you inside: I'll come in the back way, there's a gentleman out front I've owed money to for an hour and a half.
+What did I leave at the Pawn House? I told you: I don't know. I know that when I wash my hands I look round to see if someone's finished before me.
+I reckon it was a brother. But I'm guessing.
+Off you go, partner.
+The crates on the left, remember.
+I'm not here.
+:: mer_usura
+Good evening. Come closer, I can't see very well.
+I need an invitation to the Eyelid.
+Of course. What will you give me for it?
+How much do you want?
+No, no. Keep that. Tell me something you like remembering.
+:: mer_pegno_no
+As you like. I'm open.
+No hurry. They usually come back.
+Take your time.
+:: mer_pegno_a
+She puts two fingers on my temple, they're cold. There's the kitchen window, and her
+What?
+:: mer_pegno_b
+She puts two fingers on my temple, they're cold. Someone is holding me in their arms and from above there's coming down
+What?
+:: mer_pegno_c
+This one burns. Are you sure?
+Yes.
+She puts two fingers on my temple. A corridor, a row of low beds. A small hand, and me
+What?
+No. You didn't.
+I turn round. There's nobody.
+:: mer_pegnofine
+There we are. Your invitation, and the change.
+:: mer_usura2
+No refunds.
+Don't look at me like that. When people come in here they've already decided, I just keep the place open.
+Mine? Of course I sold mine. First. Otherwise how do you put a price on other people's.
+Good evening.
+It's somewhere warm, don't worry.
+No refunds, I said.
+:: mer_usura3
+They burnt my contracts. All of them. Thirty years' work.
+She doesn't seem angry. She takes a jar down from the top shelf and pushes it across the counter.
+Take it back. It means nothing to me.
+“Ivo! It's ready, how many times do I have to tell you!”
+Snow. My dad lifts me up and I stick my tongue out.
+A little girl, in the little ones' dormitory. Crying with the Veil on. I looked for the box on the form. There wasn't a box.
+:: mer_usura4
+I'm closing. Good evening.
+I opened my jar too. There was a beach and that was all. All that trouble for a beach.
+Good evening.
+It was a nice beach, though.
+:: mer_ricca
+You're not from round here. Neither am I. I come on Thursdays, lose two or three hundred hours and go back up for dinner.
+Up where?
+Up, dear. Home.
+There aren't many of us left. In the evenings we play a game where we turn on all the lights in the building, taking turns. So it looks like.
+Augusto never comes. Augusto doesn't sleep, let alone gamble. Thirty years with red eyes and nobody asks him why.
+I asked him once. He said: if I close my eyes I see her. I thought he meant a woman.
+Bet on me, dear, I'm happy to lose.
+Is it Thursday?
+We've never met, all right?
+:: mer_croupier
+Three eyes, one is awake. Five hours, pays fifteen.
+One is awake, the other two are pretending. You can pretend very well.
+There's a gentleman who's bet on the same one for eleven years. He says it'll wake up sooner or later.
+Three eyes, five hours.
+Where are you putting your finger?
+Are you playing?
+Play.
+No.
+:: mer_nogioco
+Next.
+Watch if you like. Watching's free, for now.
+Wise.
+:: mer_vince
+Ah. Wait, I'll call someone.
+:: mer_croupier3
+It's closed for you.
+Don't push it. They wrote me up.
+Closed.
+Watch the others, if you like.
+:: mer_caveau
+A reinforced door, with three number wheels.
+:: mer_zeno2
+Partner. Don't look at me, pretend you're losing.
+I am losing.
+Brilliant. The door at the end: four, one, seven.
+Seventeen minutes past four.
+Well, if you want to read it like that. Why, does it mean something to you?
+No.
+Vault: 4 1 7
+You go first. I'll watch your back. From here.
+:: mer_zeno2b
+At the end, the armoured door with the dials. I'll stay here and lose nice and slow, because if I win they look at me, and if they look at me they know me.
+There isn't a clock in the whole room, have you noticed? They sell hours and there isn't a clock.
+Go on, go on.
+I'm checking the exits. There's one. I've checked it.
+:: mer_zeno3
+He's holding the ledger in both arms, the way you'd hold a big baby.
+Open it. Any page.
+Names. Next to each name a number, and the number goes up while I'm looking.
+Your boss wants it back, right? I understand. I've got some matches in my pocket, just saying.
+“Give it to me.”
+“Lend me a match.”
+:: mer_consegna
+Ah.
+No, fair enough. You told me straight away. It was written on your face and I didn't read it.
+He takes off his hat before they put the cable ties on him. He puts it on the slot machine, neatly.
+You keep it, or they'll squash it.
+:: mer_brucia
+The first one goes out. The second doesn't.
+Outside the boards start coming down. Nobody says anything. Then someone sits down on the ground, and another.
+Holy mother of God.
+Can I hug you? No? Okay. Fair enough.
+:: mer_rientro
+Lenti, you can come back up.
+Go back up.
+One more moment.
+:: mer_zeno4
+He's sitting with cable ties on his wrists.
+Go on, go on. I've got company here.
+If someone comes asking for me, tell them I lost at the tables. It's less sad.
+He's looking at the hat, on the slot machine. It's turned the wrong way and he can't fix it.
+I turn his hat round. He nods.
+Back up?
+Go back up.
+One more moment.
+
+:: mer_disegno
+Under the shelf, on the floor, a folded sheet of paper. It's the only thing in here without a price tag.
+A pair of scales. On one side there's a bed, on the other a mountain of coins, and it tips towards the bed.
+In a corner, tiny, a man with yellow cufflinks covering his face with his hands.
+Drawing: a bed that weighs more than money.
+:: mer_boss
+Piles of hours up to the ceiling. They're ticking, but not together.
+A bulb lights up. Then another next to it. Then all of them.
+Er. Partner? The room moved.
+Yellow stuff is leaking out of the cracks. The safe is at the far end.
+:: mer_boss_w
+It gets up. It's got two skinny legs, like a side table. It goes out sideways because it won't fit through the door.
+:: mer_cardine
+Inside there's a pair of scales. On one side a pile of hours. On the other nothing, and it tips that way.
+Put my hand in my pocket.
+Leave it.
+:: mer_card_si
+The ledger was under there. Lotto took it before I turned round. He's upstairs.
+:: mer_cardine2
+The pans of the scales go up and down.
+
+:: mer_guardia3
+I looked at how much I've got left. The sheet is blank.
+That means you've finished.
+And who's going to collect the toll from people?
+My wife works at the stall at the end. Seven years I've been waving to her from here, because you don't leave your post. I've only ever seen her this small.
+Go through. We're all going through, go on.
+Must be forty steps. I'm going now.
+
+:: mer_merc1b
+I gave the eleven seconds back. There was a lady sitting there on the pavement, and when I opened the box she turned her head.
+And who was it coming home?
+She wouldn't tell me. Quite right.
+I opened the tram driver's Monday myself, nobody wanted it anyway. His gloves had holes in them, that man. Two fingers.
+I'm giving it all away. Nobody stops.
+If evening comes, I'll close. It's never come here, but if it does I'll close.
+
+:: mer_donna_b
+My twelve can't be found. I looked for them, and while I was looking a phone rang, back there.
+Did you answer?
+I don't know where it is. It rings and stops, rings and stops. Someone's insisting.
+With the one I spent I heard six rings. Who lets it ring six times? My sister did two and hung up.
+Shh. There it is.
+What would I have done with the weekend? Slept, I reckon.
+
+:: mer_vecchia_b
+She's stood up. She's taller than I thought.
+Attilio. I bought him that hat, his ears got cold.
+I said to him “you're very kind”. To my husband.
+The day we got married he was late because of the dog, which had eaten a shoe. He came into church in odd shoes. My mother didn't speak to him for a year.
+Up there, how do you get up, on foot?
+I don't know if you can.
+He came to that bench every Thursday. He never told me who he was, so as not to frighten me.
+Attilio, Attilio.
+Odd shoes. One brown.
+
+:: mer_bimbo3
+Look at them, they're yawning on their own. For free. They've ruined me.
+He takes out the last one and puts it in my hand.
+This is the mum's one. You keep it, it makes me want to go home.
+I got one myself. I'd never had one. Can you see it inside my throat?
+I'm a bit sle... nothing. Nothing.
+My pockets are empty, look.
+
+:: mer_bottega2
+When the boards went off I put the sheet over and lay down under the counter. Five minutes. I dreamt I was selling.
+The judge came by to get his gavel back. He said to keep it, but he banged it once.
+You name the price, I don't know any more.
+Other people's stuff. If they come, they come.
+
+:: mer_contabile2
+All I've got left is the margin. I drew a boat in it. I haven't drawn a boat in twenty years.
+The one who plays tennis, though. If they stop paying in down here, how much is he left with?
+I couldn't say.
+What he had at the start, I suppose. One set.
+Your column didn't burn. It wasn't in the ledger, it was on a separate sheet, with only one signature. Yours, I thought.
+It needs a sail.
+I don't count any more. I look.
+
+:: mer_usura0
+Buying or leaving something?
+Looking.
+Then come back when you know what you need.
+You won't see anything in the jars, no point standing in front of them. You only see who brought them.
+If you're not buying or leaving, you're blocking my light.
+Don't touch the one at the top.
+Still nothing? It happens.
+:: mer_usura1
+You've had second thoughts. I'm not asking for the big one, you know, as long as you like it.
+Some people bring their first kiss. I've got a whole shelf. They all look alike, believe me.
+So, what?
+You don't have to say it out loud.
+I'm still open.
+
+:: mer_usura_sc
+My mother calling me when it's ready.
+The first time I saw snow.
+A hand poking out from under a blanket.
+Let's forget it.
+
+:: mer_usura5
+The scales underneath are wobbling, I can feel it through the floor. I haven't told anyone, it's none of my business.
+As long as it's written in the ledger, that jar is mine. The ledger is precise and I go along with it.
+No refunds, as long as it's written there.
+Good evening.
+
+:: mer_ricca2
+Everything stopped just as I was winning. I'd never won before. How tiresome.
+Who's going to tell my husband? His hours came from here. If his knee hurts tomorrow he'll want the name of whoever's responsible.
+I'm going back up. Tonight I'll turn the lights on.
+I won't report you, dear. I'd be bored.
+
+:: mer_perde
+Sorry.
+It was the one next to it.
+It was asleep. Snoring, even.
+No. But you had a good look.
+
+:: mer_zeno4a
+Staying? Make yourself at home. Look at that, you can't hear a single clock.
+I washed my hands and turned round to see if he'd finished. There was a little boy with a pudding-bowl haircut, soap up to his elbows. Livio.
+Your brother.
+My brother Livio. He kept lookout while I nicked cherries and he always fell asleep. Give me a minute.
+Usura paid me thirty-six hours for him. Thirty-six, Livio. I spent them in a week.
+Go on up, partner. There's sweeping to do here.
+Livio Lotto. Sounds good, eh?
+Back up?
+Go back up.
+One more moment.
+
+:: mer_eco
+On the floor, in front of the counter, there's a bit of sand. There's nothing in here that comes from the sea.
+:: mer_attraversa
+CROSSING. Please turn a blind eye.
+:: mer_attraversa2
+CROSSING. Please turn a blind eye. Both, if you're in a hurry.
+:: mer_carretto
+Nobody's pushing it.
+There's a price written on the handle. Per minute.

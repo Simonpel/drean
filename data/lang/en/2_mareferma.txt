@@ -1,0 +1,252 @@
+// DREAN — English: data/script/2_mareferma.txt (Mareferma = Stillsea).
+:: mar_barca
+There's a name on the hull. RETURN.
+:: mar_barca2
+NO RETURN.
+:: mar_vecchio
+Nothing bites here.
+What about you?
+I bit, nine years ago.
+The hook is resting on the water. On top of it, like on a table.
+At night, though, something moves, over by the lighthouse. On, off. On.
+When they brought us here it moved, you know? Then a lady started crying because she'd seen a big wave. One, two, three. Stopped. As if someone had heard her.
+Someone small, I mean. A grown-up wouldn't have stopped all of it.
+Nothing.
+I'll lend you the rod if you like. Not like it matters.
+One, two, three.
+:: mar_vecchio2
+Pull! Oh! Give us a hand, pull!
+Gone! Gone, did you see? It was this big!
+Come back, come back.
+Quiet, you'll scare them.
+Look at the float bob.
+:: mar_bagnante
+Excuse me, is this four thousand one hundred and seventeen? No? Sorry. They're all the same.
+I left my towel to keep my place. There's an identical one on every deckchair.
+I'll tell you, I don't mind it. It's just every so often I get up and don't know why I got up.
+Not this way. Not that way either.
+I'll find it eventually.
+What number are you?
+:: mar_chiosco
+Want some ice? It doesn't melt, I'm telling you now.
+I make the salt sweets myself. With real salt, I had a bag in my pocket when they put the Veil on me. It's the last of it.
+I don't know if it's still in my pocket. The real one, I mean.
+What'll it be?
+An hour, a day, it's all the same to me.
+Shall I wrap it all?
+:: mar_donna
+I used to be scared of high water. It's gone. I can't remember what it felt like.
+The first day I cried. Over nothing, a wave. Then I heard a little girl's voice saying: is that all right?
+I said yes. I didn't know she'd do it forever.
+If you meet that little girl, tell her I didn't mean to be any trouble.
+So peaceful.
+It wasn't even that big.
+Do you swim?
+:: mar_donna2
+It touched my foot! It's cold!
+I'm scared! Look, my hands are shaking! Look!
+Another one. Another one coming!
+Don't stop it.
+:: mar_bimbo
+Don't tread on the castle. I made it when I got here.
+When?
+Before.
+If you go to the rocks there's one with a funny head who's crying. I threw a stone at him, but gently.
+He wasn't crying because of the stone. He was already crying.
+I asked if he wanted to play and he asked how many beds I've got. One, I said. And he's got zero.
+Mind the tower.
+If you see him, say sorry about the stone.
+I made the flag out of a rubber.
+:: mar_bandiera
+Red flag. No swimming.
+:: mar_bandiera2
+Red flag. No.
+:: mar_grottabuia
+A cave. Two steps in, I can't see my hands.
+
+:: mar_pim
+Hello. You're not going to throw stones at me?
+No.
+Okay.
+He has a lantern instead of a head. Inside, it's almost out.
+What are you doing here?
+Being here. Have you got a bed?
+...Yes. At home.
+I haven't. I asked everyone and they've all got one, upstairs. I looked and there isn't one.
+My wick fell inside the broken ship. It's dark and I won't go in. Will you get it for me?
+:: mar_pim_att
+It's white. This long.
+When I was born I didn't know I'd been born. There was someone dreaming of a harbour in the fog and they thought: it needs a lantern. And it was me.
+Then they turned over and the harbour went away. I didn't.
+In the broken ship.
+Don't be long, it's getting dark inside me.
+I'll wait here.
+:: mar_pim_dai
+Is this it?
+Yes!
+He puts it in from the top. It takes a while. Then it catches.
+Now I can see your face. You're old!
+Thanks.
+Can I come with you? You're going to the lighthouse. Everyone goes through the cave to the lighthouse, but nobody ever gets there.
+:: mar_pim_dopo
+I'll stay behind you. Walk, walk.
+Do you turn your light off at night?
+No.
+Then we're work friends.
+The cave!
+You go first, you're tall.
+I can see the back of your head.
+:: mar_leva_no
+They all snap back.
+:: mar_leva_ok
+Something opens, in the big hold.
+:: mar_relcart
+The ship's log. “6:10, cast off to the west. 7:00, anchor up, to the east; it wouldn't come. 7:40, sail.”
+After 7:40 the pages are blank.
+:: mar_stoppino
+Inside the crate there's a handkerchief, and inside the handkerchief a wick.
+:: mar_stoppino0
+A crate. Three cables run from the lid off into the dark.
+:: mar_stoppino2
+The crate is empty.
+:: mar_relitto
+Only the end of the name can be read. “...ANDREA”.
+:: mar_pim2
+Bruna lives there. At night she switches on and I answer. Short, long, short.
+What does it mean?
+I don't know. But then she does the same back.
+I never told her it was me. Maybe she thought it was her daughter and she'd be sad.
+When people wake up, where does what they dreamt go?
+I don't know, Pim.
+Nobody else does either.
+Go on, go on. I'll watch the lighthouse.
+It's like me but big.
+Short, long, short.
+:: mar_pim3
+Hear that? It goes ssss. Does it always do that?
+Always.
+And doesn't it bother you?
+My shadow moved! On its own!
+Ssss.
+Here comes another. How does it know when?
+I'll stay here a bit longer.
+:: mar_brace
+You've made a friend.
+I needed the light.
+Mm-hm. Did you ask him where he sleeps?
+He doesn't sleep anywhere.
+There you go.
+I'm about to ask her what she means. Then it comes to me on its own.
+:: mar_brace2
+What? I didn't say anything.
+There are loads of them, you know. The ones without beds. Nobody's counted them because they don't answer the register.
+The old woman's waiting for you.
+He's sweet, the little lamp.
+Think it over, no rush. There's a bit.
+:: mar_portafondo
+Where are you going? That way goes down. Tell me what you want first.
+You come here first and talk. Then we'll see.
+The door won't run off. Come here.
+Do you always walk into other people's houses like this?
+:: mar_bruna
+Wipe your feet.
+Bruna Salis?
+Who else would I be. They've sent you about the lamp.
+They say you're sending signals.
+Dot, dash, dot. It's something we did with my daughter, with the torch, from one room to the other. It means “are you there?”.
+She stayed up there. She had good hands, they took her on to do the glass, the tall buildings. Ada. Twenty-nine, she is now. Thirty in June.
+And does she answer?
+No. The light goes as far as there, see? It hits the sea and comes back. Like a ball against a wall. It's because it doesn't move.
+The sea.
+There's a lock, under here. They put it there. I tried with a crowbar, but I'm sixty-eight and there's that thing guarding it.
+She looks at my jacket pocket. Then she looks away.
+The door's that one. I'll make the coffee meanwhile.
+:: mar_bruna_vai
+It's down there. Hold the rail, it's slippery.
+I gave her the torch when she was eight. She was supposed to be asleep and instead she'd signal at me from under the door. I took the batteries out. Imagine, how mean.
+Then I gave them back. The next night, but I gave them back.
+The coffee's on.
+Go down, go down.
+Watch out for that thing.
+:: mar_bruna_scelta
+Quiet a moment. Listen.
+Nine years.
+She's sat down on the first step. The lamp turns above us. The knob is within reach.
+Well? That's what they sent you for.
+Switch it off.
+Turn it the other way, all the way.
+:: mar_spegni
+It makes a small click.
+Ah.
+No, nothing. It's just I'd got used to the light. Wait, I'll find you the door.
+It's gone out. Will it come back on?
+I don't answer him.
+:: mar_accendi
+The lamp hums, then whistles. The beam goes straight out over the water and keeps going. It doesn't come back.
+Short, long, short. You do it, my hands are shaking.
+I do it. Then we wait. The coffee's gone cold.
+Over there, behind the line of the sky. Long. Short. Long.
+“Where have you been,” she says. Where have I been! Listen to her!
+She laughs and wipes her face with the tea towel.
+:: mar_rientro
+Lenti? When you've finished.
+:: mar_bruna_fine
+Go on, go on. Everything's fine here.
+Salis, the surname. In dialect it's salt. We were born in the middle of it.
+In the evening I sit here and look at where the light was. Out of habit. Then I go to bed early.
+Wrap up, it's damp.
+Safe journey.
+:: mar_bruna_vs
+Oh, it's you. Last night she answered three times. The third time she did long, long and that was it. I think she fell asleep with the torch in her hand.
+I asked her if she's eating. She said yes in a way that means no. I know her, I made her.
+I make coffee for two now. I throw the second one away, but I make it.
+Sit down. The sea makes a noise now. I've got to get used to it.
+Tonight I'll ask her about June. Thirty, in June.
+:: mar_disegno
+A folded sheet of paper, wedged between two stones. It's dry.
+The sea done in blue lines, all straight, with a ruler. On the beach a small lady is crying, and the tears are bigger than she is.
+Above, in a different colour: “IS THAT ALL RIGHT?”. Underneath, in pencil, someone has written “yes” and circled it.
+Drawing: the sea in straight lines. “Is that all right?”
+:: mar_boss
+A floodgate as tall as a building. Something is pressing behind it.
+The sand moves. The whole seabed moves.
+Ivo. Ivo. Ivo.
+It doesn't move any more. I walk round the legs.
+:: mar_boss_w
+He moves to let me past. A step forward, sideways. He takes another.
+:: mar_cardine
+The lock machinery. Near the pivot the cast iron is chipped.
+Put my hand in my pocket.
+Leave it.
+:: mar_card_si
+A thread of water comes out of the floodgate. Then two.
+Above me, far off, a long noise.
+:: mar_cardine2
+A smell of salt comes from the crack.
+
+:: mar_bagnante2
+It's wet! The towel! It's the only wet one in the whole row, so it's mine!
+I got up and I knew why. I wanted to see if it came up this far.
+It's coming, it's coming. Move back.
+I'll pull the deckchair back a metre. Then we'll see.
+
+:: mar_chiosco2
+It's melting! The ice! Quick, get something while it lasts!
+I put a finger in the water and tasted it. It's salty. I'm keeping the bag, though.
+What'll it be, quick, everything's dripping here.
+I've been drying the counter for half an hour. Isn't it lovely.
+
+:: mar_bimbo2
+It came and knocked my castle down!
+I'm sorry.
+No! Did you see? It went splash and then it wasn't there!
+Now I'll build it further back. If it doesn't get it, it's boring, if it gets it straight away, same. I have to find the right spot.
+Here. No, more this way.
+Here it comes, here it comes, here it comes!
+
+:: mar_eco
+Under the door the dust is disturbed. Two marks from elbows, small ones.
+:: mar_traghetto
+FERRY TO THE ROCKS. Leaves when nobody is looking.
+:: mar_traghetto2
+FERRY TO THE ROCKS. The ferryman is at home. It leaves anyway, when nobody is looking.

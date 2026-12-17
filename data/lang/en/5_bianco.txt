@@ -1,0 +1,203 @@
+// DREAN — English: data/script/5_bianco.txt (the White Ward).
+// The name puzzle keeps the letters I, V, O: in English the I is the word “I”, which works even better.
+:: bia_infermiera
+Good morning. Name?
+I open my mouth.
+Never mind. Take your time.
+It was three letters. I'm almost sure.
+:: bia_infermiera2
+Have you thought about it?
+Patients collect them, letters. They're not supposed to. But if they're no trouble I let them.
+I had one too. A name. It rhymed with something.
+Take your time.
+Try having a walk round the rooms.
+Name?
+:: bia_infermiera3
+Ah, you remembered it. Shame, I thought you looked rested.
+Say it out loud. No, quietly. No, don't say it.
+Enjoy your stay.
+Window. It rhymed with window.
+:: bia_paziente
+Do you happen to know if I've eaten?
+No.
+All right. Thank you.
+I was one of you lot. Corsi, I think. I broke two and then they asked me if I was tired. I said a bit.
+Never say a bit.
+Have I eaten?
+You get used to the white. That's the bad part.
+What time do you make it?
+:: bia_portanome
+An empty nameplate, where the surname usually goes.
+:: bia_portanome2
+On the nameplate.
+OVI
+IVO
+VOI
+:: bia_nome_no
+No. I wouldn't turn round if I heard it.
+:: bia_nome_voi
+VOI. Like void, with the end missing. No.
+:: bia_nome_num
+For a moment it opens. Then it doesn't.
+:: bia_nome_si
+Ivo.
+Ivo Lenti.
+:: bia_vecchio
+I found one under my pillow. Look: it stands up on its own.
+I think it's mine.
+Could be. And what did you do with it?
+It's still here, I stood it up on the bedside table. What did you use it for, you said?
+At the bakery we used it to start sentences. That was all.
+Well? What did you do with it?
+Think again. Such a short thing.
+“I used it to say I.”
+“I signed with it.”
+“I don't remember.”
+:: bia_i_no
+Well, then it could be anyone's.
+Hmm. I'm not convinced.
+Everybody does that.
+:: bia_i_si
+I. Lord, how long's it been. I.
+Here, take it.
+An I. It's light.
+:: bia_vecchio2
+I. I, I, I. Sorry.
+I was a baker. See? With that in front, the other words come too.
+I'm fine, and you?
+I. I don't get tired of it.
+:: bia_donna
+It came in through the window. There aren't any, but that's where it came in.
+If it's yours, tell me a word that starts like this. A nice one, mind.
+I held it against my ear all night. It whistles. Will you tell me a word?
+A word. Not the one from before.
+Go on, go on. It has to be nice.
+“Velvet.”
+“Vacation.”
+“Veil.”
+:: bia_v_no
+No. No, not that one. Go away.
+I've already got that one on.
+I said a nice one.
+Again? It's ugly even said quietly.
+There are lots of others, think.
+:: bia_v_si
+Yes. I like it. Say it again.
+A V. It's prickly.
+:: bia_donna2
+Do you feel it too, on the back of your neck?
+Velvet, vinegar, violin, Vittorio. Vittorio! Who's Vittorio?
+Vittorio.
+Soft, soft.
+:: bia_lavandaia
+Ninety degrees and everything comes out. Not this one. Look.
+On the sheet there's a brown circle. A cigarette burn.
+It belongs to one who worked for you lot. He burnt the pillowcase, the first day. Six years.
+Did he smoke in bed?
+No, he was asleep. Do you want it? I need the sheet.
+An O. It's still warm.
+:: bia_lavandaia2
+If you've got any more, bring them in the evening, it's quieter.
+Gravy stains come out. Coffee ones too. The ones from people who woke up suddenly, no. I put them aside. Look how many.
+A pile as tall as me.
+Ninety degrees.
+Will you fold them for me? No? Never mind.
+:: bia_elio
+Hi. I'm twenty-two.
+Twenty-two what?
+Years old. I say it straight away because otherwise people get confused.
+They put me here because I kept asking about someone. Under the bed.
+They say he was never there. So who was I talking to?
+What's your name?
+Elio.
+:: bia_elio_g
+He's got a mug.
+He says hello.
+He's still there? I told him to go, I'd be late.
+He starts laughing and covers his face with the pillow. He doesn't come out again.
+:: bia_elio2
+My nan does the cleaning. If you see her, the cake tasted of washing-up liquid, I never told her.
+I was playing hide and seek. I'd got to ninety. There was someone hiding in the hedge, you could see his sleeve but I pretended.
+If you find him, tell him he can come out.
+Ninety.
+Twenty-two. Years.
+There's nobody under this bed, I looked.
+:: bia_chiusa
+Not that way. Turn round first.
+I said no. Look at me when I'm talking.
+Let's finish here first.
+I can see you anyway, you know.
+:: bia_tullia
+Stop there. There's a line.
+I look at the floor. There's nothing.
+I can see it. That's enough.
+Tullia, it's Ivo. From thirteen.
+Ivo. The one with the mug.
+Yes.
+They sent you for the switch. How many have you done?
+Four.
+I did three. Then I started thinking, that's what did it.
+I don't talk much because if I waste words I'll run out. Listen. They're coming down, the Hinges, yes. And the people who are asleep, where do they go?
+They wake up.
+With the door locked?
+There's a lock. One of us made it, a good one. It only opens from where she is, the one who's dreaming.
+Who's she?
+I don't know. And then the stairs. When you go back up. Count them.
+Nives says she's still marking them.
+...Twenty-six. Months. Tell her twenty-six.
+She looks at the switch. It's next to my hand, they put it at the right height.
+Press it.
+Give her my hand.
+:: bia_spegni
+Ah, okay.
+It's an ordinary switch. Like the one at home.
+:: bia_salva
+I can't, there's the...
+I step over it myself. She looks at my feet, then at hers.
+You're an idiot. It was the only thing I had.
+But she comes.
+:: bia_tullia_fine
+She's sitting as before. Looking at the switch, or maybe the wall.
+I still can't see the line on the floor. I walk round it anyway.
+Her hands are in her lap, one on top of the other.
+She hasn't moved.
+:: bia_boss
+A single bed, in the middle. The sheets pulled tight, the corners.
+You do the corners the same way. I've noticed.
+Boss.
+Five. I should have stopped you at the first.
+Why didn't you?
+You've switched off more than me. In a year. Have you done the sums?
+You talk to them. I've heard you. In twenty years I never talked to them.
+Take your jacket off, if you like. I'll keep mine on.
+:: bia_cardinale
+Under the sheet, in the middle, the mattress has come unstitched.
+Put my hand in my pocket.
+Leave it.
+:: bia_card_si
+The ceiling's coming down. No, it's the light.
+Seventeen minutes past four.
+VI
+Again
+
+:: bia_paziente2
+Arena came past, on her feet. She was walking looking at the floor and saying numbers. I'd never seen her standing.
+I'm hungry. I told the nurse. She looked on the form and there was nowhere to write it.
+Corsi Pietro. I said it just like that, and the Pietro came out too.
+I'm hungry. Properly hungry.
+Pietro. What a short name.
+
+:: bia_elio3
+Nine to quarter past nine, still? Then I'll wait for him tonight. I don't know what time it is, but I'll wait for him.
+He liked the triceratops, you could tell a mile off. He said diplodocus to make me happy, and I said diplodocus because I thought he cared about it.
+My nan does the cleaning. If you see her, the cake tasted of washing-up liquid, I never told her.
+I was playing hide and seek. I'd got to ninety. There was someone in the hedge, you could see his sleeve but I pretended. Tell him he can come out.
+Triceratops. Fancy that.
+Ninety.
+
+:: bia_eco
+On the cot's pillow there's a black hair, as long as an arm.
+:: bia_cartcorr
+CORRIDOR. Please do not switch the light on. Staff know the way.
+:: bia_cartcorr2
+CORRIDOR. Please do not switch the light on. Staff walk it with their eyes closed.

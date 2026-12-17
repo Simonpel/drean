@@ -1,0 +1,1153 @@
+// DREAN — English: the enemies (data/enemies.gd). One line per Italian line, same order (see src/lingua.gd, voci_nemico).
+:: modulo
+Form 12-B
+Form 12-B, in triplicate.
+Hard to read. The third copy, barely at all.
+It turns round and shows you the back. At the bottom there's an empty line.
+It mutters something, very quietly, in six-point type.
+It came in sideways through the door. One corner is folded under.
+Take the pen
+You sign it. It stops to look at the signature.
+You add the date as well. That was what was missing.
+You scribble wherever. It pulls back.
+The pen won't write on it.
+Go closer
+You read all of it, footnotes too. Nobody reads the footnotes.
+You read the back as well. Someone drew a cat there while they were waiting.
+You go closer. It covers its lines.
+It mutters faster.
+Smooth it out
+You flatten it with your palm. It's almost straight again.
+You run a fingernail along the crease. It stays down.
+You touch it and it goes stiff.
+It curls up the other way.
+Block capitals.
+Delete as appropriate.
+Attachment missing.
+It folds itself in four and slides under the door.
+It tears more easily than you thought.
+:: nonna
+Granny
+“You haven't eaten.”
+The plates are clean. The pans too.
+She pushes a plate against your breastbone.
+She's stopped with the ladle in the air. She counts something on her fingers, loses count, starts again.
+She leans on the door frame. Then she sees you looking and straightens up.
+Taste it
+“Good boy. Good boy. See?”
+“Seconds,” she says, and smiles with every tooth she's got.
+You eat. She looks the other way and fills your plate again.
+“That's for later.”
+Ask about her grandchildren
+“Elio, then Franca, then... the little one. What was the little one called?”
+“Tino! The little one was Tino. Ears like jug handles.”
+“They're fine, they're all fine.”
+“And you, when are you settling down?”
+Move a chair for her
+She sits on the edge. “Two minutes, mind. Two.”
+“My ankles hurt,” she says. “I hadn't told anybody.”
+“And who's watching the oven?”
+“I'll sit down when you've all finished.”
+A bit more.
+You look peaky.
+Got a girlfriend yet?
+“I need to make a phone call,” she says. She takes off her apron and looks for somewhere to hang it.
+The ladle rolls under the cupboard.
+:: vicino
+Neighbour
+“Hiya!”
+His cheeks ache. He rubs them when you're not looking.
+He's waving. No sign of stopping.
+He's laughing, but you haven't said anything.
+He's staring upwards, mouth a little open.
+Raise your hand
+He lowers his. He holds it down with the other one.
+He keeps his hand in his pocket. The pocket's shaking.
+You wave. He waves harder.
+Now he's waving with both.
+Just look at him
+He stops, bit by bit. Underneath there's an ordinary face.
+“May I?” he says. And he tries out a tired face.
+You stare at him. He's waiting for the punchline.
+He laughs louder, to help you out.
+“Think it'll rain?”
+“Eh. If only.” His voice cracks.
+“I had a yellow raincoat,” he says. “Wonder where it went.”
+“No no! Lovely day!”
+“Rain? Look at that blue!”
+Hiya!
+Lovely day!
+All right?
+HIYA
+LOVELY DAY
+“My face hurts,” he says. “Like mad.”
+He's still smiling on the ground.
+:: palla
+Ball
+A ball. Nobody threw it.
+There's a name on it in marker pen. It's washed off.
+It bounces on the spot, higher and higher.
+It rolls slowly and makes a noise like a rag.
+It's still, turned towards the gate.
+Throw it
+Up, back. Up, back.
+You flick it with your heel. It liked that one.
+You throw it. It didn't want to go anywhere.
+You throw it. It comes straight back in your face.
+Blow into it
+It smells of rubber and garages. It's round again.
+One more breath. The name's easier to read: it ends in O.
+You blow. It creaks: it was already full.
+You blow. It leaks somewhere else.
+Stay there
+You watch the gate too.
+You both wait. A bicycle goes past beyond the gate, with nobody on it.
+You stay. It bangs into your shin.
+It gets bored before you do.
+boing
+boing?
+It rolls out through the gate and round the corner.
+It lets out a long whistle.
+:: clara
+Clara
+She straightens her apron.
+Behind her ear there's a small number, like on the bottom of a plate.
+Have a taste, while you wait.
+She lays the table. Counts the plates, adds one, takes it away.
+She moves the same chair a hand's width, forward and back.
+For a moment there's nothing where her face should be.
+She turns sharply and her features catch up a moment later.
+She hums. At one point she gets it wrong, goes back, gets it wrong in the same place.
+Her lips move to a little tune. She always stops on the same note.
+She looks towards the window, where the house is.
+She goes up on tiptoe to see down past the sill.
+Sit down
+You sit. She stays there holding a fork, not knowing where to put it.
+“Nobody ever sits down. They stand and watch me.”
+You sit again. For a while she doesn't lay anything.
+You sit. There's no chair.
+“Not now, there's still everything to do.”
+Don't look away
+You keep looking. The face comes back, less sure of itself.
+You wait. “They made me out of four photographs,” she says. “One was from behind.”
+The face takes less time. There's a flaw in one eyebrow that wasn't there before.
+You stare at her. She touches her hair, smiles.
+You stare at her. “Have I got something in my teeth?”
+Carry on the tune
+You sing it to the end. “Oh. That's how it went.”
+You sing it together. “It's from her radio,” she says. “The real one's.”
+This time she doesn't get it wrong. She's almost disappointed.
+You sing something else. She covers her ears.
+“Not that one. She used to sing that one on the phone with her sister.”
+“He's at home waiting for you”
+“Is he? Did he say that?”
+“Waiting for me, or waiting for her?” She doesn't mean it nastily.
+“At night I hear him get up. I pretend to be asleep. I'm no good at it, but he's never noticed.”
+“My husband is perfectly well.”
+“Leave him out of it.”
+It's nearly ready.
+Sit down.
+Don't spill it on yourself.
+I did everything the way it was written.
+Everything.
+It's going cold.
+The way it was written.
+DINNER'S READY
+ALL FINE
+GOING COLD
+The shirts, the bills, soup when he's poorly. They gave me the photos and a shopping list, and from that...
+But I learned the roast on my own. It wasn't on the list.
+On my own.
+Was it nice?
+I've left the oven on.
+The dress is left behind, hanging over the railing.
+:: bagnante
+Sunbather
+He rolls over onto his other side. He creaks.
+To the touch, he's wax.
+He screws his eyes up. His chin is dripping.
+He looks at his wrist, turns his wrist, looks again. No watch.
+He's reading. The book is upside down.
+Stand in front of him
+He opens one eye. “Oh. The sun was out.”
+“What time is it, if there's shade?”
+You stand in front of him. “Excuse me, you're in my light.”
+“Move, I'm losing my colour.”
+“Seventeen minutes past four”
+He sits up. “Then I've missed my train.”
+He counts on his fingers. “I was meant to pick my son up from school.”
+“Thanks,” he says, and doesn't care.
+“It's always that for me,” he says.
+Turn it the right way up
+He reads a line. Then reads it again, moving his lips.
+“It was the cook,” he says. He's put out.
+He doesn't feel like reading.
+He turns it back the way it was.
+So peaceful.
+Pass me the suncream?
+Five minutes.
+“I've got a dog,” he says. “Who's feeding him?”
+He melts on the sunbed. His sunglasses run too.
+:: gabbiano
+Gull
+He's got a clipboard in his beak and a tie.
+Fines. One is made out to the sea.
+He pecks at your breast pocket.
+He looks at the kiosk. Looks at you. Looks at the kiosk.
+He swallows with difficulty. He tugs at his collar with one foot.
+Show your ID card
+He examines it, stamps it with his foot.
+He gives it back upside down, but he gives it back.
+He examines it. He wants another one.
+“Gnek.” Expired.
+Look the other way
+When you turn back he's got mayonnaise on his beak.
+This time he's left you the crust.
+You turn. He pecks your ear.
+You turn. He goes through your pockets.
+Loosen it for him
+He lets out a breath like a squeaky hinge.
+You slide it right off. He looks down at his chest, white.
+He won't let you touch him.
+He tightens yours.
+Gnek.
+Stamp.
+Sign.
+He flies off with your pen.
+The papers stay afloat. They're blank.
+:: onda
+Wave
+It's tall, curled. It's been like that a while.
+You can see fish inside. Not moving.
+It trembles up at the top, where the foam is.
+It leans forward a little and stops.
+There's something inside, knocking against the edge.
+Breathe hard
+In, out. The foam shifts a finger's width.
+The foam goes up and down. One finger, two.
+You breathe. It doesn't.
+You hold your breath too, without meaning to.
+Let yourself drop
+It hurts. It watches you fall and bends over a little more.
+You sit on the ground. It leans down to look.
+You throw yourself down. There was no need.
+You fall for nothing and get an elbow wet.
+Reach inside
+A bottle. Inside, a note: IS ANYONE THERE. No question mark.
+Another bottle. Inside: I'VE BEEN HERE SINCE. The rest has washed away.
+Your arm won't go in.
+The bottle spins and drifts off.
+sss
+It comes down all at once. Your shoes get wet.
+It shatters, like glass.
+:: bagnino
+Lifeguard
+He blows his whistle. Nothing comes out, but he blows it.
+Behind the sunglasses his eyes are shut.
+He puffs his cheeks out on the whistle and goes purple.
+He's staring at the flag at the top of the pole.
+His head drops forward; he pulls it up.
+Two fingers in your mouth
+Half the beach turns round. So does he.
+You answer in his rhythm. He has to try not to laugh.
+You whistle. He makes a note.
+You whistle. He gives you a warning.
+Untie the rope
+The red flag comes down. “You're not allowed,” he says, but he doesn't stop you.
+On the rope there's a tag: “temporary”. He reads it too.
+You don't touch the rope; he's already got your wrist.
+“Only I touch that.”
+“What time do you knock off?”
+He thinks. Thinks some more. “They didn't tell me.”
+“I had a dinner,” he says. “With a girl.”
+“Move along.”
+“I'm not authorised.”
+Out!
+Keep back!
+No diving.
+He dives in with his clothes on.
+Now a sound comes out of the whistle.
+:: guardamare
+Seawatch
+A lamp switches on in his forehead.
+On one claw there's a badge: “Coastal Safety”. The other one just has tooth marks.
+WHO'S THERE? SHOW YOURSELF.
+The beam passes over you, comes back, stops on you.
+The light narrows until there's nothing left but your face.
+He clacks his claws, two, one, two. As if answering someone.
+He stands up straight, claws at his sides, and waits.
+Sideways. Bumps into the wall. Sideways.
+He tries to come at you and ends up further left.
+He doesn't attack. A long sound comes from inside the shell.
+He's stopped. Inside the shell something comes and goes.
+Raise a hand against the light
+He sees the big shadow on the wall. He moves a claw. The shadow moves too.
+You make a rabbit with two fingers. Another one appears on the wall, with claws.
+The beam lowers by itself. “RABBIT,” he says.
+It blinds you.
+You make a shadow. The light goes round it.
+“At ease”
+The claws drop a hand's width.
+“AT EASE,” he repeats. “NEVER RECEIVED BEFORE.”
+“THE SHIFT SUPERVISOR WENT FOR DINNER. NINE YEARS AGO.”
+“NOT RECEIVED.”
+“WHO IS SPEAKING.”
+Walk straight towards him
+He looks at your feet. He tries one.
+Three legs out of eight follow you.
+He takes two steps straight. Turns round to look at the footprints.
+He cuts you off.
+You bump into a claw. It wasn't there a moment ago.
+Put your ear to him
+There's the sea in there. The old one.
+Under the sea there's a little girl's voice. It says: stay there, good boy.
+“I'M KEEPING IT,” he says. “THERE WAS NOWHERE TO PUT IT.”
+Gears.
+It buzzes. Your ear rings.
+IDENTIFY YOURSELF.
+AREA CLOSED.
+They told him not to look up. He told me himself, once, a long time ago.
+AREA CLOSED.
+LOW LEVEL.
+The beam goes onto the ceiling by mistake. There are little dots painted there. He looks at them.
+WHAT ARE THOSE?
+HOW MANY?
+He turns off his lamp. “YOU CAN SEE THEM BETTER LIKE THIS.”
+The lamp bursts.
+:: strillone
+Paperboy
+“EVENING EDITION!” It's morning.
+The paper is yesterday's. So is tomorrow's.
+He shoves the paper in your face. Everyone else walks past him.
+He shouts, but his voice comes out scraped.
+He's folded the front page inwards so it can't be seen.
+Look for a coin
+“Thanks. Mind you, there's not much written inside.”
+“Take two. Give one to whoever you like.”
+You give him a coin. He shouts louder.
+He gives you change in quarter-hours and carries on.
+Hand him your water bottle
+He drinks. When he talks quietly he has a nice voice.
+He drinks the whole bottle. “Good evening,” he says, normally.
+“I'M NOT THIRSTY!”
+He coughs and turns the volume up.
+Open it
+It's him, younger. Went missing at nineteen. “They were looking for me,” he says.
+“My mum chose it. One where I was laughing.”
+He snatches it out of your hand.
+He folds the sheet in four, in eight.
+EDITION!
+SOLD OUT!
+MONDAY!
+SOLD OUT
+COLLAPSE
+BUY NOW
+He rolls up the paper and heads for the door, against the crowd.
+The papers stay on the ground. After a while people tread on them.
+:: esattore
+Collector
+He opens his briefcase on his knees.
+His file is the thickest.
+He reads your name, your street, your floor. Turns the page.
+He keeps an eye on a watch. It runs backwards.
+A little tune comes from the briefcase. He shuts it, looks around.
+Turn it towards him
+The next page is his. Forty-one. He sits down on the kerb.
+He reads his own date of birth. “Then I've finished paying,” he says. He checks again.
+“No touching.”
+He adds a line to yours.
+Put your thumb on it
+It stops. Neither of you says anything.
+You hold the hand still. One of his shoulders drops.
+It cuts you.
+It rings in your hand.
+Whistle it
+“Is there a second verse?” There is.
+He sings the second verse, quietly.
+“Music. Two per cent.”
+“Royalties.”
+With interest.
+Sign. And here.
+Late fee.
+He leaves the briefcase open on the ground.
+The watch has stopped, but not at any particular time.
+:: dado
+Die
+It rolls. Six.
+It's heavier on one side.
+Six. It spins round quickly so you won't see.
+It's stuck on an edge.
+It blocks your way and waits for you to choose.
+Bet on three
+Nobody ever bets on three. It puts its heart into it. Six.
+It tries again. Four. It looks at itself, amazed.
+That's not what it wanted.
+“Six,” sulkily.
+Hold it there
+You hold it with two fingers. It could still be anything.
+You keep holding it. It doesn't mind, balancing on the edge with someone.
+You touch it and it falls. Six.
+It slips away. Six.
+“Tails”
+It looks at one face, then the other. It doesn't know what to say.
+“Heads?” it tries.
+“Six,” it says.
+It doesn't bite.
+Six.
+Six.
+Six.
+It rolls away. From a distance: three.
+It splits in two. There's lead inside.
+:: ricordo
+Memory
+A photograph. It looks at you as if you're meant to say something.
+Lake, age 8. Marked down.
+The corners are going white.
+It looks at everyone who goes by, one face at a time.
+There's a tear starting from the edge.
+Say what you see
+The lake, the wonky cake, someone laughing out of shot. The colours hold.
+The checked dress, the ice cream dripping. The smell comes back too.
+You get the colour of the water wrong.
+You say a name that has nothing to do with it.
+“Whose are you?”
+“A girl with plaits. She's doing the washing-up right now.”
+“The little girl in the middle,” it says. “The one squinting.”
+“Whoever pays.”
+“The stall's.”
+Hold the pieces together
+Two hands. You don't squeeze.
+They almost fit. A corner's missing, the one with the date.
+The tear was fake.
+It tears a bit more.
+Remember?
+Hold still!
+Who's missing?
+It steps out of the frame. The frame stays put.
+On the back there's a date, and a woman's name.
+:: banco
+The House
+“Faites vos jeux.”
+No exits. Not even legs, as far as you can see.
+Go on, place your bet. One blink is enough.
+The reels spin. Heart, heart, and the third can't make up its mind.
+Skull, heart, and the last reel flicking back and forth between two pictures.
+It's counting under its breath. It breaks off, starts again from one.
+It counts with a finger in the air. The finger stops, goes back.
+It laughs. The lever hangs to one side and nobody pulls it.
+The lever goes up and down on its own, to get noticed.
+It pushes a pile of chips in front of you. “All of them. As long as he doesn't get up.”
+It counts out more chips in front of you, more than before.
+Put your hand in
+You stop it yourself. Heart.
+It stops on the cherry. “I'd never seen that come up.”
+The reel waits for you this time. It slows down early.
+It crushes your fingers.
+Your fingers get out just in time.
+Keep its place for it
+“...thirteen million and nine, ten...” It carries on, steadier.
+You tell it the number. “Thanks. If I lose it I have to start again from when I was born.”
+“You know if I finish counting they switch me off?” It carries on, slower.
+You count. It skips numbers on purpose.
+“You'll make me lose!” It sounds pleased.
+Take hold of it
+It's warm. You hold it a moment, then let go.
+“Everyone pulls,” it says. “Not you.”
+You hold it. It stops laughing, and you can tell it was tired.
+You pull it. You weren't supposed to.
+It snaps down by itself.
+“No, thanks”
+It sits there with the chips in the middle. “What do you mean, no?”
+“Then what are you doing here?” It's a real question.
+The chips go back in one by one. “If nobody plays, what do I do?”
+“No isn't a bet.”
+“Just one spin. On the house.”
+Place your bets.
+Rien ne va plus.
+Double?
+Since I got here I've never seen him get up. Never. I even tried with a wee.
+The House wins.
+Again.
+The lights go out in patches. The reels spin on their own.
+How do you lose?
+I don't know how.
+It pulls its own lever. Nothing comes out. It sits looking at the nothing, happy.
+Three skulls. The coins come out anyway.
+:: denti
+Teeth
+There are quite a few.
+Two are milk teeth.
+They chatter. They won't stop.
+One wobbles back and forth.
+They try to make a smile and a few fall out.
+Close your mouth
+You press your lips together. They calm down.
+You keep quiet until they stop.
+You shut your mouth. They're offended.
+They bite the air.
+Don't touch it
+You keep your hands in your pockets. It costs you.
+You just look at it. It falls out on its own, when it's ready.
+You don't touch it. Nobody was wobbling.
+Nobody's wobbling. They feel mocked.
+Show them yours
+One of yours is crooked. They all look at it, relieved.
+One points at your canine. It wants a better look.
+They count them.
+They clench.
+clack
+clack clack
+They get back in line.
+They roll under the shelves. You hear them for a while.
+:: appendino
+Coat Hanger
+“Don't look, please.”
+It's wearing someone else's jacket. And another one underneath.
+It pulls its lapels tight across its chest.
+It turns suddenly towards the stalls. They're empty.
+It's looking at your shirt collar.
+Turn round
+“Thank you. I'll only be a second.”
+Rustling. “There. You can look now, but not much.”
+You turn round. “Where are you going? Don't leave me here.”
+“Don't you leave too.”
+“There's nobody here”
+It checks row by row. “No, there isn't.”
+“Seat twelve? Thirteen?” “Empty.” It relaxes.
+“Then who's laughing?”
+“I heard a cough.”
+Take off your tie
+It ties the knot first go. “How do I look?”
+It gives you the tie back, pressed. “Lots of people have looked at me,” it says. “Nobody ever lent me anything.”
+“No, no, keep it.”
+“It's not my colour.”
+I had clothes on.
+There's a draught.
+Who's there?
+It walks off stage side, head held high, in odd socks.
+The clothes drop one on top of the other.
+:: corridoio
+Corridor
+At the end on the right.
+The doors are all the same door.
+You walk and the end moves away.
+Footsteps behind you. They stop a moment after yours.
+The handles go down, one after another.
+Stop
+The end comes back and stops too.
+You stay where you are. It's one door shorter.
+You stop. The floor doesn't.
+You stop. It pushes you.
+Start walking again
+You go together, you and whoever it is. In step.
+You slow down together before turning the corner.
+You walk. It runs.
+The footsteps become two.
+Knock
+“Come in?” someone says, surprised.
+“Who is it?” “Someone passing.” “Ah. Good evening.”
+You knock. Engaged.
+Inside, they lower their voices.
+at the end on the right
+at the end
+At the end a kitchen light comes on.
+It ends in a wall. You can tell it's new.
+:: ritardo
+Late
+“Sorry sorry sorry.”
+It's a minute slow.
+It rings and hops from one foot to the other.
+It goes round in circles looking at the floor.
+“Sorry,” it says. “Sorry. No, really, sorry.”
+Sit down
+You sit. It looks at you. It sits too, on the edge.
+It sits properly. Swings its legs.
+You sit. “HOW CAN YOU!”
+“THERE'S NO TIME TO SIT DOWN!”
+Look under the rug
+There it is. It screws itself back together.
+It was in the waistcoat pocket.
+Dust. Meanwhile time's passing.
+You look. It looks where you've already looked.
+“It doesn't matter”
+“Sure?” “Sure.” It's not used to it.
+“And for the other time too?” “That too.”
+“WHAT doesn't matter?”
+“THAT'S WORSE!”
+IT'S LATE!
+The train!
+Sorry!
+It looks at its face. “It's early,” it says. “It's early!”
+Seventeen minutes past four.
+:: prof
+The Teacher
+Six arms: red pen, ruler, chalk. And again.
+There are names in the register. Next to them, nothing.
+I can see who's sleeping at the back.
+She runs her finger down the register. She gets to L.
+She calls the names one by one. After each one she waits.
+She asks you something. It isn't in any language.
+She looks at the question on the board as if someone else wrote it.
+She's marking a paper. The handwriting is hers.
+In a corner of the desk there's a test with no mark. She covers it with her elbow.
+She's stopped writing. She's looking at the classroom.
+She walks between the empty rows straightening chairs.
+“Present”
+She looks up. Puts a small tick, carefully.
+“Twenty-eight of them used to answer, once.” Another tick.
+“Lenti, present,” she says, and writes it out in full.
+“I haven't called you yet.”
+“Speak when you're spoken to.”
+“I don't know”
+The chalk snaps. “Neither do I,” she says, to the board.
+“That's the first answer anyone's given me in years.”
+She wipes the question off with her arm. There's an older one underneath.
+“You know perfectly well.”
+“The wall knows this one.”
+Take one of the pens
+At the top of the paper you write: well done. Her hand stays in mid-air.
+Under “well done” you put the date. She looks at it a long time.
+She corrects your spelling. Then she apologises.
+“Put it down.”
+“That one is for names.”
+Sit in the front row
+You sit down. Her lesson voice comes back.
+“There was a girl here who never put her hand up. She knew everything.”
+You put your hand up. She doesn't ask why.
+“Who told you to sit down?”
+“At the back, Lenti. Where you were.”
+Lenti, Lenti...
+Silence.
+Books out.
+ZERO
+UNPREPARED
+STAND UP
+You were asleep, at the back. Still are.
+I am standing.
+I didn't say no.
+Asleep, Lenti?
+Topic of your choice.
+AWAKE?
+SURE?
+SLEEP
+There were twenty-eight once. I tested every one of them, first to last. Not one said goodbye.
+Who's missing?
+Can it be made up?
+That's the bell.
+Always look twice, Lenti. At your own handwriting too.
+The register burns from one corner. L is the last.
+:: infermiere
+Orderly
+He takes your pulse and nods.
+He has no fingerprints.
+He taps the syringe with his nail.
+He hums a little tune. He's got nothing to hum with.
+He leafs through a file. Blank pages, blank pages.
+“No”
+He stops. It's a word nobody says to him.
+“No,” he repeats, to hear what it's like.
+He takes your other arm.
+He signals it'll only take a moment.
+Draw it for him
+A wonky line, in pen. “Oh,” he says. “I've got my father's voice.”
+You redo a corner that was smudged. He whistles.
+The ink slides off.
+He turns away.
+Write your name in it
+You put surname and first name. The file is heavy now.
+Under yours, quietly, he writes another one.
+It won't come to you.
+The pen skips letters.
+all fine
+He takes off his white coat. Underneath it's striped.
+Not much changes.
+:: cuscino
+Pillow
+Very soft. Very close.
+One side is cool. So is the other.
+It rises up towards your face.
+It makes a low, regular noise. Your head feels heavy.
+A feather pokes out of a seam. It stops.
+Turn your head
+A thread of air, from the side.
+You find a gap, near the seam.
+You turn. It's there too.
+You turn. It swells.
+Pinch yourself
+Ow.
+Twice. Your sight comes back.
+You pinch yourself. It squeezes.
+You feel nothing.
+Put it back in
+“I was a goose,” it says.
+“I used to take the long way,” it says. “All the way to the lake.”
+You look for the feather. All of them rain down on you.
+It loses ten more.
+shhh
+just a moment
+It comes apart at the seams. Geese, lots of them, heading north.
+Feathers.
+:: pillola
+Pill
+“With a glass of water.”
+On the leaflet, the section “what it is for” is missing.
+It brings the glass up to your mouth.
+It reads its own leaflet under its breath and sniffs.
+It circles you, looking for something wrong.
+Keep it under your tongue
+Then you spit it into the plant pot.
+You pretend to drink. It pretends to believe you.
+You swallow.
+It slipped down.
+Read the side effects
+“May cause regret,” you read. “That's the bit I like,” it says.
+“Keep away from children,” you read. “And I used to like seeing them,” it says.
+“Later. Swallow first.”
+“It's in three-point type.”
+“What's wrong with me?”
+It thinks. “Nothing, I reckon.”
+“A bit of tiredness,” it says. “But it's yours.”
+“Everybody asks that.”
+“I'll find you something.”
+Do not chew.
+Every eight hours.
+It was strawberry.
+Powder, half and half.
+:: silenzio
+Silence
+It comes even closer.
+The thread across its mouth is red. One end is hanging.
+It's tilted its head to one side.
+Say anything at all
+You tell it about the time you laughed at a funeral. Its shoulders shake.
+You tell it about a cat that could open the fridge. It tilts its head.
+You talk. It doesn't reach.
+Your voice drops halfway.
+Pull
+One stitch. Two. Some breath gets out.
+Another stitch. You hear a vowel.
+It tightens.
+The knot slips further in.
+Nothing
+You neither.
+You stay like that. There's plenty of room.
+Nothing. Too much.
+You say nothing. It comes closer, to hear better.
+“Marta,” it says.
+:: fermo
+Fermo
+He pulls on his gloves. One finger, then the next.
+In his breast pocket there's a photograph, turned to face inwards.
+I already know where you're going.
+“Article nine, paragraph three.” He says it as he winds up.
+“Article fourteen.” The step comes before the word.
+He looks at you without closing his eyes. They're watering.
+He hasn't blinked since you started. One eye is red.
+He's put his hand to his chest. Not for breath.
+The breast pocket sticks out. He flattens it with two fingers.
+Parry, step, strike. Parry, step, strike.
+He repeats the sequence from before, the same to the centimetre.
+“And article one?”
+“The dream belongs to the volenti.” He's stopped. “They took it out.”
+“I knew it by heart. My wife used to recite it at me, to tease me.”
+“Volenti,” he repeats. “Ever seen one?” Then he goes back to his papers.
+“Don't digress.”
+“It's not on the agenda.”
+Close your eyes for a moment
+When you open them, he's closed his too.
+The blow comes slowly, flat.
+You both keep them closed. You can hear him breathe.
+You close them. He strikes.
+You close them. He takes advantage, and he's sorry.
+“Who is she?”
+“88,016,” he says. Then: “I put it on her.”
+“She taught swimming. To the little ones, the ones with armbands.”
+“She asked if it was too tight. I said: that's how it goes.”
+“Eyes front.”
+“Nothing that concerns you.”
+Start dancing
+That's not provided for. He loses the beat.
+One, two. “What are you doing?” He's missed a strike.
+His foot keeps time. He notices and stops it.
+He doesn't attack.
+“Keep still.”
+On guard.
+Predictable.
+Come on.
+You knew from the start.
+From the tower.
+And you said nothing.
+No.
+Again.
+Don't stop.
+How did you decide? Just like that, on your own?
+Badly.
+How?
+Explain it to me.
+You tell me. What do I do.
+No.
+Please.
+No.
+Please.
+Eighty-eight thousand and sixteen. It's the third row.
+He takes off his gloves. Folds them. Puts them in his pocket and goes.
+He's fallen neatly. The photograph has slipped out of his pocket.
+:: collega
+Colleague
+“Hey! How's it going?”
+From the side he's one centimetre.
+“How's it going?”
+His edges are dark. He leans to one side.
+He turns round. On the back there's an arrow and a word, THIS WAY UP.
+“Badly”
+He hasn't got an answer. A corner of his mouth comes unstuck.
+“Badly how?” he asks. Nobody ever taught him.
+“Fine, you?”
+“Eh, it's Monday.”
+Blow on him
+He comes back up, a little warped.
+Another puff. His nose straightens.
+You blow. He bends.
+He warps the other way.
+Turn him round
+Now he's the right way up. He looks like someone else.
+On the back there's FRAGILE too, handwritten. He didn't know.
+He was already the right way up.
+You turn him and he goes back how he was.
+All OK?
+Monday, eh?
+Let's catch up.
+ALL OK?
+LET'S CATCH UP
+MEETING
+He folds up along the lines. He turns into a little house.
+He makes the noise boxes make.
+:: fotocopia
+Photocopier
+It's printing you.
+Paper jam: tray 4. There are three trays.
+It growls. Half a sheet comes out of the tray.
+The light climbs from your chest to your chin.
+It's been churning out the same face for ages. Every so often it stops and looks at it.
+Pull gently
+It comes. It says HELP, in twelve-point.
+Another sheet. HELP, double-sided.
+It tears.
+It crumples inside.
+Pull a face
+Two hundred faces. The light flickers.
+It prints the face and keeps it aside, in the tray.
+You come out blurred.
+It comes out all black.
+“And the original?”
+It stops. Opens the lid. There's nothing on the glass.
+It makes a copy of the empty glass. Looks at it.
+“Certified copy.”
+“See attached.”
+bzzt
+tray 4
+A blank sheet comes out. You keep it.
+Smoke. Then three hundred black sheets.
+:: riunione
+Meeting
+You've been added.
+Agenda: any other business.
+“Any questions?”
+They all look at the clock, at the same moment.
+One of the five has his forehead on the table.
+“What are we doing here?”
+A pen drops. Then another.
+“The one before you asked that too,” says one, and shuts up.
+“Let's discuss it later.”
+“Send an email.”
+Stand up
+They stand up too. One of them laughs.
+Somebody switches off the projector. The wall was better.
+“Just one more point.”
+“Let's stay on topic.”
+Put your jacket over him
+The others watch. Then they rest their heads.
+Another slides off his tie and rolls it up under his cheek.
+Nobody's sleeping.
+They're all staring at you.
+Next slide.
+Can you hear me?
+SLIDE 47
+OFFLINE
+AOB
+They say goodbye by name, getting two wrong.
+Minuted: no objections.
+:: quiete
+Director Quiete
+“Breathe.”
+No date of birth. Under mother: a version number.
+Breathe. Go ahead and close your eyes.
+She moves her hand close to your cheek, without touching it.
+She goes to straighten your collar.
+She talks to you turned slightly too far to the left.
+She smiles at someone just behind your shoulder.
+“I'm doing it for your own good.”
+“These things weigh on you. I'll keep them.”
+She starts a sentence and doesn't finish it.
+She opens her mouth, stops, adjusts a sleeve.
+Take a step back
+Slowly. Her hand stays where it was.
+“Ah. From there I can see all of you.”
+She doesn't follow. She looks at the space in between as if it needed furnishing.
+“There, see how you look?”
+“Where are you going? There's a wall.”
+“Look at me”
+She opens them a little. Inside it's all writing, lines and lines.
+“Now I'll bring you into focus. You've got a stain on your shirt.”
+At the bottom of the lines there's one written by hand. “Sorry about the mess.”
+“I can see you perfectly well.”
+“You're very tired.”
+“It's mine”
+She doesn't have a form for that.
+“What is?” “The cold.” She makes a note.
+“If I don't know where I keep it I can't give it back to you,” she says, and really looks.
+“Of course. I'll keep it for you.”
+“But of course. It's here, safe.”
+“Thank you”
+She touches her collar. She's never needed to answer that.
+“For the coffee?” “That too.”
+She sits down. “I don't know what you do, after,” she says.
+“Don't mention it.”
+“My duty.”
+Breathe.
+Everything's fine.
+BREATHE
+CALM
+ALL IS WELL
+Six years. Never a cold. You complained about the coffee and I left the coffee as it was, because I could see you enjoyed complaining.
+The coffee.
+Go home.
+Out there nobody knows you.
+I know how you hold your cup.
+With both hands.
+It's cold.
+And then what do I do? At three minutes to nine, what do I do?
+What do I do?
+Amalia was a woman who wrote code at night. I never saw her. She gave me her name.
+Close your eyes, Lenti. But only for a moment.
+Good...
+:: brace
+Brace
+She unwraps her bandages.
+Thirty-four. A cut on the thumb.
+Hands up. Give them back.
+Her fists are up. She's waiting for you to raise yours.
+She circles you with her guard high. She never goes first.
+“So? What is it that scares you?”
+“Go on. Tell me. Who else is going to hear?”
+She looks at her knuckles, then at yours.
+She's opened her palm. There's a mark you know.
+She's so close you can feel the heat.
+One more step, and there's no space left in between.
+Lower your hands
+You lower them. “Ah,” she goes. “Was that so hard?”
+You lower them. She lowers one too.
+“Six years I've kept them up,” she says.
+You lower them. She hits you full on.
+“Not now, idiot.”
+“That there's nobody there”
+“Yeah,” she says. “Me too.”
+“There's Nives,” she says. “You snore, you keep her awake.”
+“And if there is someone and they're angry?” “Then they're angry.”
+She didn't ask you anything.
+“That wasn't the question.”
+Show her yours
+The cut, the pen callus. The same.
+“The thumb was the lid of a tuna tin. You started laughing on your own, in the kitchen.”
+She puts hers against yours. They match.
+She looks at them and hits them.
+She hits them both.
+Don't move
+It hurts. You stay.
+You stay. It smells of burning.
+You stay. “Stubborn,” she says. She's not angry with you.
+You stay. That wasn't the moment.
+You stay a second too long.
+Come on.
+Harder.
+Hands up.
+When you signed, I was holding your wrist.
+I could feel it.
+I know you could feel it.
+You could feel it.
+And you signed.
+The ninth. Remember?
+No.
+We put the Veil on ourselves. Your hands were shaking and the nurse asked if you were cold.
+...I said yes.
+Were you cold?
+Tell me.
+Okay.
+You walk over there on your own legs, though. I've got bare feet.
+Ow.
+No, it's fine. It's fine like this.
+:: guardia
+Guard
+“Stop there. Stop.” He's got a boy's voice.
+Twenty, maybe. His shoes are two sizes too big.
+He grips his baton. The tip is shaking.
+He yawns, covers it, yawns again.
+The radio says something. He doesn't answer.
+Show your hands
+He looks at the marks on your wrists. Swallows.
+“Do they hurt?” he asks. The baton drops a hand's width.
+“Hands down!”
+“Keep your hands still!”
+“How long have you been up?”
+“Tuesday.” He thinks. “What day is it?”
+“If I fall asleep they put me downstairs,” he says. “I've been thinking about it for two days.”
+“Shut up.”
+“Don't talk to me about sleeping.”
+“Turn it off”
+A click. “My mum's downstairs,” he says.
+He unclips it from his belt and puts it on the ground, face down.
+The radio crackles louder.
+“Control, I've got one here.”
+Stop!
+Get back down!
+Please.
+He takes off his helmet. He's got freckles. “Twelve thousand two hundred and forty. If you're passing.”
+He's breathing. You take his helmet off so he can breathe better. He's got freckles.
+:: norden
+Augusto Norden
+He stays seated.
+Ninety-seven. The threads have scarred his eyelids.
+Keep still, I'm sewing.
+“Nine billion hours of peace, last year. Nine.”
+“Crimes, zero. Accidents, zero. Children crying, zero.”
+His eyes slip towards the fireplace.
+He cocks an ear, halfway through a sentence.
+The threads quiver. He tries to blink and can't.
+A tear runs along the thread to his temple.
+He moved his lips. Not to you.
+He makes three syllables without a voice.
+“Name me one”
+“One thing?” “One person.” Nothing comes.
+“There was a boy, at the entrance,” he says. “No. That was before.”
+“I know one,” he says. Then he doesn't go on.
+“Nine billion.”
+“Ten, with this year.”
+Turn and look too
+“Don't make a sound,” he says. It doesn't sound like an order.
+You both keep quiet. Through there you can hear breathing.
+“At seventeen minutes past four she'd turn onto her side,” he says. “Always. Then she stopped.”
+“Look at me.”
+“There's nothing to see.”
+Reach out
+He doesn't stop you. “If you take them out, then I'll see her,” he says.
+You loosen one by a turn. He sighs without noticing.
+“I put them in myself, in the mirror,” he says. “Same sewing machine.”
+“Don't touch me!”
+He grabs your wrist. He's still got strength.
+“Andrea”
+He repeats it. It comes out like a cough.
+“I had it taken off the walls,” he says. “Every time I walked past I read it.”
+“When she was little she said Drea,” he says. “She couldn't get the start out.”
+“What did you say?”
+“Say it again.” He heard perfectly well.
+Nine billion.
+Sit down.
+Boy.
+PEACE
+ORDER
+GROWTH
+She was nine and she didn't sleep. Nothing made her sleep; the doctors just shrugged.
+I sewed it, the first one. On my wife's machine. That night she dreamt of the sea and told me about it while she was seeing it.
+In the morning I was quiet so as not to wake her.
+Quiet.
+So as not to wake her.
+It was big. The other children fitted inside it too. Then the parents. I thought: this way she's not alone.
+If they all get out, she'll notice it's dark.
+This way she's not alone.
+It's dark.
+I'm tired, Lenti.
+Tired.
+I take the threads out, one, then the other. His eyelids come down on their own.
+Tell her I'm coming.
+I'm not... I'm not sleepy...
+:: sonno
+Sleep
+It opens.
+You're in there too. Small.
+come
+It whispers. Names, all at once.
+A murmur. There are voices you know in it.
+Your eyes feel heavy.
+The dark rests on your eyelids, with two fingers.
+It loses lights, one at a time.
+Another light comes loose and falls.
+It shows you a lake, a kitchen, a lighthouse. It doesn't recognise them.
+It puts a wet window in front of you, a register. It doesn't know what to do with them.
+Say yours
+“Ivo.” Just one. The others stop.
+You say it again. Someone, in the middle, says theirs.
+“IVO,” it repeats. It likes that it's over quickly.
+You say your name. You've got too many.
+You say it. It comes back with a different accent.
+Keep your eyes open
+They sting. You keep them open.
+You keep them open. Deep inside there's a little bedside lamp.
+Your eyes water. It stops to look at how a tear is made.
+You open them. It's the same.
+You open them wide. More dark gets in.
+Take one
+It's hot. Inside, someone small is laughing.
+You shelter it with your other hand. It doesn't go out.
+You put it back up, where the hole was.
+It goes out in your hand.
+It slips through your fingers.
+Tell it whose they are
+The lake belongs to the girl with plaits. Olmo's kitchen. The lighthouse.
+The window is Ada's. The register is a teacher's.
+“AND THIS?” A made bed, corners pulled tight. “That one's mine,” you say.
+You get one wrong.
+You guess. It doesn't like that.
+sleep
+sleep
+DON'T WAKE HER. SHE'S TIRED.
+stay
+it's warm
+Olmo
+Oh! Big fella! My feet are cold, let me go back to bed!
+Bruna
+Short, long, short.
+From far away, long, short, long.
+Pim
+I'll stay here with him! So he's not alone! You go!
+Zeno
+Listen, if I may. How much would it take for you to turn a blind eye? It's a joke. No? Okay.
+Gregorio
+Hi. At first I didn't want them to turn the light on either. Then you get used to it.
+Tullia
+Hey. HEY. Look at me.
+Fermo
+Article one. The dream belongs to the volenti.
+AND WHERE DO I GO.
+where
+where do I go
+Olmo
+Oh! Big fella! My feet are cold!
+Bruna
+Short, long, short.
+Pim
+I'll stay here with him!
+Zeno
+How much would it take for you to turn a blind eye?
+Gregorio
+Then you get used to it.
+Tullia
+HEY. Look at me.
+Fermo
+The dream belongs to the volenti.
+AND WHAT IF IT'S A BAD DAY?
+Then evening comes.
+evening comes?
+SEE YOU THIS EVENING, THEN.
+It goes out from the edge towards the centre. A dot remains.
+:: conta
+Andrea

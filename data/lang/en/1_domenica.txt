@@ -1,0 +1,310 @@
+// DREAN — English: data/script/1_domenica.txt (Domenica = Sunday).
+:: dom_cartello
+BELL AVENUE. Today: Sunday. Tomorrow: Sunday.
+:: dom_cartello2
+BELL AVENUE. Today: Sunday. Yesterday:
+:: dom_vecchia
+Good afternoon! Off to church?
+I'm looking for Mr Pace.
+Ah, Olmo. The front door in the middle of the avenue. But they'll be eating now. They eat late, that pair.
+:: dom_vecchia2
+You're right to worry. The other day he tasted the coffee and pulled a face... And I make good coffee.
+I came here on my own. My husband didn't want to. He said Sunday is nice because afterwards there's the rest.
+I told him: at least come and visit. But I don't know if you're allowed. Do you know if you're allowed?
+The door in the middle.
+I'm going to church. Or coming back.
+Lovely sunshine, isn't it?
+:: dom_vecchia3
+Did you hear what the clock's doing? It made me think of my sister. She had an alarm clock with that same noise, drove us all mad.
+I hadn't thought of her since... well.
+Anna. Her name is Anna. Is she alive? She'd be eighty.
+Tick, tock. Listen.
+Anna. Anna, Anna.
+I'll write to her later.
+:: dom_uomo
+Like it? I've just washed it.
+Very nice.
+I wash it every afternoon. It gets dirty, you know.
+It's dry and clean.
+I was a surgeon by trade. My hands, see? If I don't keep them busy they start doing things.
+My last operation was a little girl. No, I didn't manage. There was nothing to operate on: she just didn't sleep.
+Anyway, the path came out nicely.
+Careful, it's wet. No, it's dry.
+Take care.
+I'll do it again tomorrow.
+:: dom_uomo2
+Look here. A leaf.
+I'll leave it, shall I. I'll leave it there.
+Red hair, she had. Her father asked me: what would you do? And I said: I'd never wake her. To comfort him. I said it to comfort him.
+There's another one.
+It's there on its own, the leaf.
+:: dom_bimbo
+How old are you?
+Thirty-four. And you?
+Seven. When I turn eight I'm getting a bike.
+And when's that?
+Tomorrow.
+I want it red. Before I wanted it blue. I thought about it loads.
+The swing doesn't go because there's no seat. But if you keep still it feels like it's going.
+Tomorrow!
+Red, I said.
+Want to play the game where you keep still?
+:: dom_bimbo2
+Shh! We're playing hide and seek!
+Who's counting?
+Elio. Well, he was counting. Then I don't know where he went.
+His jumper only comes down to above his belly button.
+If you want I'll show you a place. In the corner up there, there's a door leaning on the hedge. Behind it's horrible.
+:: dom_bimbo2b
+Go away, they'll find me!
+Elio counted to a hundred. He'd got to ninety. Then two men came and I heard him say wait, I haven't finished.
+If I come out now I've lost, haven't I? So I'm staying.
+Shh.
+Ninety-one, ninety-two...
+It's a good spot, this.
+:: dom_giardiniere
+I cut them at three. Then they grow back.
+When?
+At three.
+They made this place for one person, you know? For Mr Pace. One house, one street. Then the others came and they put up the fronts.
+The houses haven't got backs. I prune the front, the back I let go.
+Mind the branches.
+Six hundred today.
+If you want to get past, get past.
+:: dom_portachiusa
+On the doorbell: PACE. Someone, in pen, has added “rest in” in front of it.
+We're eating! Come back later, thank you!
+We're still on the first course!
+No, look, we've got everything! Even the hoover!
+I said later!
+It's the roast now!
+Cutlery, through there. Then an old man's voice, and a chair moving.
+:: dom_pastporta
+The cake shop window, with the counter out in the square. The rum babas are all turned the same way, towards me.
+:: dom_pasticcera
+What can I get you? It's all fresh.
+You again! You know you don't put on weight here. It's the only good thing about it.
+My mother really did have a cake shop. At four in the morning she'd be kneading. I'd wake up from the smell and pretend to be asleep.
+I don't know why I told you that. What can I get you?
+The usual?
+There you go.
+Want a bag?
+:: dom_vecchio
+Every so often I think the hand gives a little jump. Then I look properly and nothing.
+My wife says it's my eyes.
+I used to mend them, clocks. That one would run perfectly well. Something's holding it.
+Do you know what my master told me? You can tell a stopped clock by the noise it doesn't make. Here it's an enormous noise.
+Three o'clock.
+Three o'clock, still.
+Sit down, if you like. There's room.
+:: dom_vecchio2
+One minute past three.
+Two minutes past. Oh, Lord.
+It gains two seconds an hour. It ought to be adjusted. I wouldn't touch it if my life depended on it.
+Hear that?
+It's going, it's going.
+And now it'll get dark. Imagine.
+:: dom_fontana
+There are coins on the bottom. All heads up.
+:: dom_fontana2
+Now they're all tails up. I take a few.
+:: dom_torrechiusa
+The tower door. Instead of a handle there's a painted wooden plug.
+:: dom_torrefuori
+The clock tower. The hands move now. The big one jumps forward, and you can hear it from here.
+The clock tower. It's three o'clock. It was three o'clock when I got here, too.
+:: dom_versoretro
+It's a real door, with a frame. Only there's no house behind it.
+:: dom_brace
+Nice, isn't it? From the front.
+The houses stop.
+Nearly all of them. The one at the end is whole. It's even got a box room.
+Why that one?
+Dunno. Ask him.
+:: dom_brace2
+I'm not going over there, it makes me dizzy.
+Did you know Olmo remembers the whole house? Even the step that creaks. What was your home like?
+...There was a kitchen.
+Good.
+Go on, it's getting cold.
+Watch your feet.
+A kitchen, you say.
+:: dom_retrocart
+DO NOT LEAN OUT
+:: dom_retrocart2
+LEAN OUT
+:: dom_tavola
+The table is laid for two. There's a third plate, upside down.
+:: dom_tavola2
+The table is laid for three.
+:: dom_clara
+Oh! I didn't hear you knock. Come in, I'll set another place. Do you like roast? Everyone likes roast.
+Olmo's a bit down. It's the weather.
+Do we know each other? No. It's just you look at me like someone who knows someone else.
+I was counting the shirts. Twelve. It's always twelve, but I like counting them.
+Sit down, sit down.
+It's nearly ready.
+Talk to my husband, I'll see to the oven.
+:: dom_olmo
+You're one of them. I can tell from your shoes.
+Mr Pace, I only wanted a little chat.
+Yes, yes. Sit down. Want some?
+He cuts me a slice. I taste it.
+How is it?
+Good.
+Good. Done just right. I was married to my wife thirty-nine years and she always burnt the roast. Always. She'd get on the phone to her sister and forget it.
+Olmo, it's going cold.
+We argued about it every Sunday. The last one too.
+He's got a scrap of paper in his hand, with black edges. He folds it, opens it again.
+It was the fourteenth of March. A Thursday. I had the gas bill to pay.
+Stop it.
+Why must you always... we were eating. We were only eating.
+Clara.
+No. If the clock stays stopped, it's still lunchtime. As long as it stays stopped.
+The chair falls. The door slams.
+She's gone to the square. To the tower.
+Don't shout at her. She gets frightened.
+:: dom_olmo_vai
+The tower, in the square. Me, with these legs...
+Thirty-nine years. Eleven with this one. I'm a bit fond of her, is that a problem?
+Go, please.
+Gently, mind.
+Don't shout at her.
+:: dom_olmo_dopo
+It made a noise. I heard it from here.
+He's laid the table again. He looks at me.
+You tell me what day it is. They all go round and round on me now.
+“It's Sunday, Mr Pace.”
+“It's the fourteenth of March.”
+:: dom_correggi
+Yes. Of course. Silly me.
+He puts the scrap of paper on his plate, next to the fork. After a while he stops looking at it.
+Lovely sunshine today.
+:: dom_verita
+Thursday.
+Thursday.
+And there's nobody through there any more, is there? In the kitchen.
+No.
+He nods, several times. Then he puts his hand over his face and cries the way you sneeze, unable to stop.
+Sorry. Sorry, eh.
+:: dom_verita_viva
+Olmo, I...
+I know. I've known for a while. What's that smell?
+The roast. I started looking out of the window and forgot about it.
+He starts laughing. She doesn't understand why, then she laughs too.
+:: dom_verita2
+My feet are cold. That's odd, here I've never... My feet are really cold.
+He's fallen asleep in his chair. I put the scrap of paper back in his hand.
+:: dom_rientro
+Lenti? You can come back up, thank you.
+:: dom_olmo_fine
+Asleep.
+His mouth is slightly open. I pull the napkin up over his feet; it's too short.
+He snores. Softly, then stops, then starts again.
+I don't wake him.
+The napkin slips. I put it back.
+He moves his feet under the blanket that isn't there.
+He holds the scrap of paper between two fingers. It doesn't fall.
+He talks in his sleep. A list: bread, gas, Clara.
+A fly has landed on his hand. It's the first one I've seen here.
+:: dom_boss
+She's jammed a ladle between two cogs. She's holding it with both hands.
+Go away.
+Clara, it's already stopped.
+You never know.
+How long has it been stopped?
+I can do lots of things, you know. I can sew, I can do the accounts. I know all his shirts. But if he gets up from the table I don't know what comes next. They didn't put that in.
+She pulls the ladle out. She points it at me.
+The ladle's been left on the floor. I pick it up, I don't know why. Then I put it back down.
+:: dom_boss_w
+Do what you have to do. I'm going to check the oven.
+:: dom_cardine
+The mechanism, behind the clock face. There's a slot as wide as a fingernail.
+Put my hand in my pocket.
+Leave it.
+:: dom_card_si
+Tick.
+Tock.
+:: dom_cardine2
+An orange line, thin. It's getting longer.
+
+:: dom_bimbo_d
+My tooth fell out! Just now, while I was standing here! There's blood!
+Does it hurt?
+A bit! Look!
+If your teeth fall out it means you're eight. I didn't see the bike, but the tooth's real.
+My mum had short hair. I just remembered, because of the blood. The one in the house has long hair.
+Eight!
+I keep putting my tongue in the gap.
+What comes after Sunday?
+
+:: dom_bimbo2d
+My leg's gone to sleep! It's all pins and needles! Before I was here for ages and nothing.
+If you meet Elio tell him I didn't move. Only my sleeve, at most.
+Ow, ow, pins and needles.
+It's a bit cold, in the hedge.
+
+:: dom_giardiniere2
+It's ten past three and nothing's grown back. What do I do now?
+I don't know. Sit down?
+And what if I like it?
+Behind the hedge a bit of wall has gone up. On its own, with the right bricks. Must be someone who remembers their house.
+Nothing, it isn't growing.
+My hands are green. It used to come straight off.
+
+:: dom_pasticcera2
+I ate a rum baba. Just one, and the space in the tray stayed empty. It didn't come back.
+My mother knew I was pretending to sleep. She'd leave me a bit of raw dough on the bedside table, in kitchen roll. It just came back to me, taste and all.
+What'll it be? There are eleven of those left.
+I'll give you one of today's.
+
+:: dom_olmo_dom
+Oh, the one with the shoes. Have you eaten? There's some roast left over.
+The black-edged scrap of paper is still on the plate, under the fork. He's poured gravy over it.
+This morning I woke up and knew it was Sunday before I opened my eyes. It used to take me a while.
+Did I pay the gas? It came to me in the night. Then I thought: on Sundays everything's shut, even the gas.
+Do you know I can't remember what my wife's voice sounded like when she was cross? This one never gets cross.
+And do you miss it?
+I miss her burning the roast. The things I say. Eat, eat.
+Sit down, standing up makes people hurry.
+Lovely sunshine today.
+Will you bring the bread next time? I'm joking.
+
+:: dom_clara2
+Oh, you're back. I'll set a place. We're still on the first course.
+There were twelve shirts. I found a thirteenth, at the back of the wardrobe. It's got a different button from the others. I don't know whose it is.
+He hasn't told me again what day it is. I don't ask him.
+I always watch the oven now. I don't even go off for the phone. It never rings anyway.
+It's nearly ready.
+Do sit down, he's happy when there are people.
+I found the ladle again. It was in the tower.
+:: dom_clara_att
+Do what you have to. I'll stay here with the oven.
+If he asks you what day it is, tell him. I can't hear from the kitchen.
+Go on through.
+Don't look at me, I'll burn it.
+:: dom_clara_sv
+Quietly, he's asleep.
+The roast is burnt. This time I did it on purpose. I wanted to see his face when he wakes up.
+Do you know if I stay afterwards too? When everything wakes up, I mean. I've folded the shirts, just in case.
+In his sleep he called me Clara. I know he didn't mean me. It's fine anyway.
+Don't touch him, his feet are cold.
+I've put the water on. I don't know what for yet.
+
+:: dom_disegno
+A sheet of paper folded in four, on the ground, near the edge. I open it.
+Crayons. A house with three windows, a man sitting at a table and a lady with a ladle. On the man's plate there's a black circle, gone over so hard the paper has torn.
+At the bottom, wonky: “THE LADDY BERNS THE ROST”. Signed with an A.
+Drawing: a man at the table, the roast black. Signed A.
+:: dom_bimbo_dis
+Shh. Here, before they find me.
+He passes me a sheet of paper from inside the hedge, without coming out.
+A girl who counted better than Elio gave it to me. Red hair. She said to give it to the one who knows Elio's monster. Is that you?
+I think so.
+Then keep it.
+A little girl with red hair counts against a wall, hands over her eyes. Behind her children are hiding, then grown-ups, then so many they turn into just lines.
+At the top: “READY OR NOT, HERE I COME”. The “here I come” is crossed out.
+Drawing: a little girl counting, and everyone behind.
+
+:: dom_eco
+On the wall, near the kitchen, there's a brass hook. It isn't holding anything.

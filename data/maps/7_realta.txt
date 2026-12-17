@@ -1,0 +1,211 @@
+@@rea_dorm tiles=reale music=veglia noblink=mai ivo=ivo2 light=c8d0d0 dark=0.6 fx=polvere amb=macchine life=topo:4
+title Dormitorio 9 — Livello -4
+---
+################################################
+################################################
+################################################
+#e..e..e..e..e..e....e..e..e..e..e..e..e..e....#
+#..............................................#
+#..............................................#
+#e..e..e..e..e..e....e..e..e..e..e..e..e..e..z.#
+#..............................................#
+#.....................................D........#
+#e..e..L..N.....e....e..e..e..e..e..e..e..e....#
+#..............................................#
+#................S.==..........................#
+#..................==..........................#
+#e..e..e..e..e..e..==e..e..e..e..e..e..e..e....#
+#..................==..........................#
+#..................==..........................#
+#e..e..e..e..e..e..==e..e..e..e..e..e..e..e..z.#
+#..................==..........................#
+###################11###########################
+---
+1 door to=rea_corr:1
+L obj spr=cuccetta w=2 dlg=rea_letto
+N npc spr=dormiente dlg=rea_nives dir=left if=!nives_sveglia&!dopo
+D npc spr=dario2 dlg=rea_dario dir=down fisso=1 if=!dopo
+S save
+
+@@rea_corr tiles=reale music=veglia noblink=mai ivo=ivo2 light=d0d0c8 dark=0.5 amb=macchine life=topo:4
+title Livello -1 — Manutenzione
+---
+############################################
+##1#########################################
+#...........#.............#................#
+#...........#...k...k.....#................#
+#....z......#.............#.....A..........#
+#...........#.............#................#
+#...................E............##.########
+#................................##.########
+#...........#.............#......#.........#
+#######.#####.............#......#.........#
+#######.#####......########......#....V..k.#
+#...........#......########......#.........#
+#..k....................................####
+#..................G....................####
+#..N...........................z........####
+#...........#...........................####
+#...S.......#...................k.......####
+#...........#...........................####
+###########################2################
+---
+1 door to=rea_dorm:1 dir=down
+2 door to=rea_citta:1
+A enemy id=guardia if=!dopo
+E enemy id=guardia if=!dopo
+G obj spr=cartello dlg=rea_cartello
+V chest item=espresso
+N npc spr=nives dlg=rea_nives2 dir=down if=nives_sveglia&!dopo
+S save
+
+@@rea_citta tiles=reale music=veglia noblink=mai ivo=ivo2 fx=neve light=c8d4e4 dark=0.22 amb=vento life=coniglio:6,piccione:4,carta:3
+title Via dei Lampioni — quella vera
+---
+######################################################
+######################################################
+##w##1###w##w###w####w##w####22####w##w##w##w#########
+#......l......!....l.......l.....l.............l...l.#
+#..............................===...................#
+#..*.......%...................===.........&.....^...#
+#====================================================#
+#====================================================#
+#====================================================#
+#......C..............A...Q..Y.DM.O..Z......B......$.#
+#...+..............+...............l.................#
+#.l..........G.l..^.....*....V...T...F..N...+...S....#
+#.........................................l........%.#
+######################################################
+---
+1 door to=rea_corr:2 dir=down
+2 door to=rea_atrio:1 dir=down
+A npc spr=vecchia dlg=rea_vecchia dir=down
+B npc spr=donna dlg=rea_ada dir=left
+C npc spr=uomo dlg=rea_uomo dir=down
+G npc spr=mercante dlg=rea_banchetto dir=up
+V chest ore=40
+S save
+O npc spr=olmo dlg=rea_olmo_d dir=down if=finale
+D npc spr=dario2 dlg=rea_dario_d dir=right if=finale
+M npc spr=milo dlg=rea_milo_d dir=left if=finale
+Z npc spr=zeno dlg=rea_zeno_d dir=down if=finale
+T npc spr=tullia dlg=rea_tullia_d dir=up if=finale&tullia_viva
+F npc spr=fermo dlg=rea_fermo_d dir=up if=finale&fermo_sveglio
+N npc spr=nives dlg=rea_nives_d dir=up if=finale
+Q npc spr=bruna dlg=rea_bruna_d dir=down if=finale
+Y npc spr=dormiente dlg=rea_sveglio_d dir=down if=finale
+* prop id=auto w=3
+! prop id=cassetta
+% prop id=macerie w=2
+& prop id=tendone w=2
++ prop id=falo
+^ prop id=orto w=2
+$ prop id=gabbia
+
+@@rea_atrio tiles=attico music=veglia noblink=mai ivo=ivo2 light=e8e0d8 dark=0.2 amb=vento fx=polvere life=carta:2,topo:1
+title Torre DREAN — Marmo
+---
+##############################
+##############################
+####q#####T#####22#####q##*###
+#p..............==..........p#
+#...............==...........#
+#...y......y....==..y....y...#
+#...............==...........#
+#......A........==...........#
+#...............==......B....#
+#...............==...........#
+#...y......y....==..y....y...#
+#...............==...........#
+#p...........S..==..........p#
+################11############
+---
+1 door to=rea_citta:2
+2 door to=rea_attico:1 dir=down spr=ascensore need=guardie_ok lock=rea_ascensore
+T obj spr=targa_piena wall=1 dlg=rea_targa
+A enemy id=guardia after=rea_guardie dlg=rea_guardia1
+B enemy id=guardia after=rea_guardie
+S save
+* prop id=orologiomuro wall=1
+
+@@rea_attico tiles=attico music=norden noblink=mai ivo=ivo2 light=ffe8d8 dark=0.25 amb=vento fx=polvere life=falena:3
+title Attico
+---
+####################################
+####################################
+##w##N##w######F#####K####w##w##w###
+#..................................#
+#...,,,,,,,.....======...,,,,,,,...#
+#...,,,,,,,.....======...,,,,,,,...#
+#...,,R,,,,.....======...,,,$,,,...#
+#...,,,,,,,.....======...,,,,,,,...#
+#...............======.............#
+#........V......======.............#
+#...............======.............#
+#...............======..........s..#
+#p..............======.......S....p#
+#...............======.............#
+##################11################
+---
+1 door to=rea_atrio:2
+F obj spr=camino wall=1 w=2 giu=15 dlg=rea_camino
+K door to=rea_nucleo:1 dir=down spr=porta need=norden_ok lock=rea_portanucleo
+R npc spr=ricca dlg=rea_ricca dir=down
+N obj spr=finestra wall=1 dlg=rea_finestra
+V obj spr=norden_poltrona alt=dopo:poltrona,norden_vivo:norden_dorme,norden_ok:poltrona dlg=rea_norden o=!dopo;finale==2
+S save
+$ prop id=poltrona o=!dopo;finale==2
+
+@@rea_nucleo tiles=reale music=andrea noblink=mai ivo=ivo2 light=c8c0f0 dark=0.6 amb=macchine life=lucciola:6
+title Il Nucleo
+---
+######################
+######################
+##########1###########
+#....................#
+#....................#
+#..M..............Q..#
+#....................#
+#........====........#
+#........====........#
+#........=A.=........#
+#........====........#
+#....................#
+#..z...S.........z...#
+#....................#
+######################
+---
+1 door to=rea_attico:K dir=down
+A obj spr=culla w=2 dlg=rea_culla
+M obj spr=macchina w=2 dlg=rea_macchina
+Q obj spr=macchina w=2 dlg=rea_macchina
+S save
+
+@@nuc_mare tiles=nucleo music=andrea amb=mare fx=stelle light=e0d8ff sky=stelle life=lucciola:16
+title Dove si sogna per tutti
+---
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~..Q.~~~~~~~~~~~....~~~~~~~~~~~~~....~~~~~~~
+~~~.1..bbbbbbbbbbb.C..bbbbbbbb.....bbbb.D..~~~
+~~~....~~~~~~~~~~~....~~~~~~~~.....~~~~....~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.E...~~~~~b~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.....~~~~~b~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~b~~~~~
+~~~~~~.....~~~~~~~....~~~~~~~~~~~~~~~~.....~~~
+~~~~~~.....bbbbbbb....bbbbbbbbbb......bb.F.~~~
+~~~~~~..A..~~~~~~~.G..~~~~~~~~~~......~~...~~~
+~~~~~~.....~~~~~~~....~~~~~~~~~~..S...~~~~~~~~
+~~~~~~.....~~~~~~~~~~~~~~~~~~~~~......~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
+1 spawn dir=right
+C npc spr=olmo dlg=nuc_olmo if=olmo_sveglio&!dopo dir=down
+D npc spr=bruna dlg=nuc_bruna if=bruna_sveglia&!dopo dir=down
+E npc spr=gregorio dlg=nuc_greg if=gregorio_amico
+F npc spr=zeno dlg=nuc_zeno if=zeno_amico&!dopo dir=left
+G npc spr=pim dlg=nuc_pim if=pim_amico
+A npc spr=andrea dlg=nuc_andrea dir=right
+Q npc spr=quiete dlg=nuc_quiete_d dir=down if=dopo&quiete_viva
+S save

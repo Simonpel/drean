@@ -1,0 +1,187 @@
+@@dom_viale tiles=domenica music=domenica fx=petali light=fff0dc amb=uccelli life=farfalla:8,piccione:4
+title Domenica — Viale delle Campane
+---
+################################################
+################################################
+####w###w######w###O###w######w###w##w######22##
+#.a....f....a....f...f....a......f.....a...====#
+#..........................................====#
+#==============================================#
+#======S=========A================B============3
+#==============================================3
+#==============================================#
+#..............................................#
+#%%%%%%%%%%%..C...%%%%%%%%%%%%...%%%%%%%%%%%%..#
+#.....f...............f..............f.........#
+#..f.......&...a..........!....a............f..#
+#......E.............D.................G.......#
+#...........f.......................f..........#
+#.f....a..........f....a.......a.........f.....#
+################################################
+---
+S save
+O door to=dom_casa:1 dir=down spr=porta need=olmo_aperto lock=dom_portachiusa
+2 door to=dom_giardini:1 dir=down
+3 door to=dom_piazza:1
+A npc spr=vecchia dlg=dom_vecchia wander
+B npc spr=uomo dlg=dom_uomo dir=down
+C obj spr=cartello dlg=dom_cartello
+D npc spr=bimbo dlg=dom_bimbo wander
+E enemy id=palla
+G enemy id=vicino
+% prop id=staccionata
+& prop id=dondolo w=2
+! prop id=barbecue
+
+@@dom_piazza tiles=domenica music=domenica fx=petali light=fff0dc amb=uccelli life=piccione:9,farfalla:5 gente=donna,uomo,vecchia:3
+title Domenica — Piazza del Pomeriggio
+---
+########################################
+##############O#########################
+####w####w####KK####w####w#####P########
+#.a....f....======....f......l.=.....a.#
+#...........======.............=.......#
+#======================================#
+1======================================#
+1=============.....====================#
+#=============..F..====================#
+#=============.....====================#
+#======================================#
+#..c..c..........l...n.........&.....l.#
+#l.t..t................N.........V.....#
+#......................................#
+#......E......!....a.......f....!......#
+#..a........f............a.........a...#
+########################################
+---
+1 door to=dom_viale:3
+K door to=dom_torre:1 dir=down need=clara_fuga lock=dom_torrechiusa
+P obj spr=finestra wall=1 dlg=dom_pastporta
+F obj spr=fontana w=3 dlg=dom_fontana
+N npc spr=donna dlg=dom_pasticcera dir=down
+V npc spr=vecchio dlg=dom_vecchio dir=left
+E enemy id=nonna
+& prop id=panchina w=2
+! prop id=fioriera w=2
+O obj spr=orologio wall=1 w=2 giu=32 dlg=dom_torrefuori
+
+@@dom_giardini tiles=domenica music=domenica fx=petali light=fff0dc amb=uccelli life=farfalla:12,lucciola:2
+title Domenica — Giardini Comunali
+---
+################################################
+#hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh#
+#h....h.........h.......h..........h.....h....h#
+#h.A..h..hhhhh..h..hhh..h..hhhhhh..h..h..h.R..h#
+#h....h..h...h..h..h.......h....h.....h.......h#
+#h.hhhh..h.V.h..h..h..hhhhhh....hhhhhhh..hhhh.h#
+#h....h..h...h.....h..h.....................h.h#
+#h....h..hh.hh..hhhh..h..G..h....hhhhhhh....h.h#
+#hhh..h.........h.....h.....h....h.....h....h.h#
+#h....hhhhhhhhhhh..hhhhhhhhhhhhh.h..C..hhhhhh.h#
+#h......................................h.....h#
+#h..hhhhhhhhhhhhhh..hhhhhhhhhhhhhhh.....h..E..h#
+#h..h................h....................hhhhh#
+#h..h...f.......f....h.......f.......f........h#
+#h.....................B......................h#
+#hhhhhhhhhhhhhhhhhhhhh....hhhhhhhhhhhhhhhhhhhhh#
+######################1111######################
+---
+1 door to=dom_viale:2
+A enemy id=palla
+V chest item=sciarpa
+G enemy id=nonna
+C npc spr=bimbo dlg=dom_bimbo2 dir=down
+E enemy id=vicino
+B npc spr=vecchio dlg=dom_giardiniere dir=down
+R door to=dom_retro:1 spr=porta dir=down dlg=dom_versoretro
+
+@@dom_retro tiles=domcasa music=domenica fx=polvere light=e0c8e8 sky=nuvole amb=vento life=carta:4
+title Domenica — Il Retroscena
+---
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+######1#########~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#..............~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#..k......%....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#.......C......bbbbbbb.....~~~~~~~~~~~~~~~~~~~~~
+#..............~~~~~~~.....~~~~~~~~~~~~~~~~~~~~~
+#....k.k......D~~~~~~~..V..~~~~~~~~~~~~~~~~~~~~~
+################~~~~~~.....~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~b~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~.....~~~~~~b~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~..W..bbbbbbbbbbbbb......~~~~~~~~~~~
+~~~~~~~~~~~~~.....~~~~~~~~~~~~~......~~#######~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~......~~###2###~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..E...bb.......~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~......~~.......~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
+1 door to=dom_giardini:R dir=down
+2 door to=dom_casa:2 dir=down spr=porta
+C npc spr=brace dlg=dom_brace dir=down if=!dom_fatto
+D obj spr=disegno flat=1 dlg=dom_disegno if=dom_fatto&!dis_1
+V obj spr=cartello dlg=dom_retrocart
+W chest item=torta
+E enemy id=vicino
+% prop id=faretto
+
+@@dom_casa tiles=domcasa music=domenica light=ffe8c8 amb=uccelli life=farfalla:1
+title Casa Pace
+---
+############################
+############################
+##w###Y#*##22##w###Y##w#####
+#...........====.M......!..#
+#i..........====...........#
+#...........====......L....#
+#...........====..O........#
+#...........====...........#
+#s..P.......====.T....C....#
+#...........====c..c.......#
+#...........====...........#
+#.p.........====......S..v.#
+############11##############
+---
+1 door to=dom_viale:O
+2 door to=dom_retro:2 dir=down spr=porta
+O npc spr=olmo dlg=dom_olmo dir=down
+C npc spr=clara dlg=dom_clara dir=left if=!clara_fuga
+L npc spr=clara dlg=dom_clara2 dir=down if=clara_viva
+T obj spr=tavolo w=2 dlg=dom_tavola
+S save
+! prop id=fornello w=2
+* prop id=orologiomuro wall=1
+P prop id=poltrona w=2
+Y prop id=foto wall=1
+// a occhi chiusi: la moglie vera, al telefono con la sorella
+M eco spr=eco_moglie dlg=dom_eco
+
+@@dom_torre tiles=domcasa music=archivio light=ffd8b0 dark=0.4 amb=cripta life=topo:1,falena:2
+title Domenica — Torre dell'Orologio
+---
+####################
+####################
+####################
+####################
+#########K##########
+#..................#
+#.k..............k.#
+#...%..........%...#
+#......======......#
+#......======......#
+#..i...======...i..#
+#CCCCCCCCCCCCCCCCCC#
+#......======......#
+#......======......#
+#........==........#
+#...S....==......k.#
+#........==........#
+#########11#########
+---
+1 door to=dom_piazza:K
+K obj spr=quadrante dlg=dom_cardine wall=1 giu=15
+C trig dlg=dom_boss if=!clara_ok
+S save
+% prop id=pendolo

@@ -1,0 +1,87 @@
+// DREAN — English: data/script/6_torre.txt (chapter VI, Again).
+:: tor_ascensore
+The button is drawn on. Nicely, too.
+
+:: cap6_quiete
+Lenti. Your hair's a mess.
+She's holding a Form 7. She turns it towards me, so I can see the signature.
+You left it on my desk this morning. I'll read it to you, so you can hear how it sounds.
+“White Ward. Arena Tullia: switch pressed, no reaction. Auditor Fermo: on duty. Notes: none.”
+I didn't press it.
+It says here you did. It's your handwriting, commas and all.
+I say nothing. The commas are where I put them.
+I broke them all.
+I know. That's what we put them there for.
+Don't take it badly. Every six or seven years someone like you comes along. If you tell him no, he gets sad. If you give him five things to break, he breaks them, gets it out of his system, and on Monday he's back here. Arena stopped at three.
+Back where?
+At work.
+How long since I ate?
+Don't get worked up.
+What did I eat yesterday?
+Lenti, you have a nice flat, a window, colleagues who are fond of you. It rains, fine, but you like rain. It took us a long time to find the right rain.
+Dario too?
+He's forty metres from the boy. It couldn't be any closer; I told them myself to put them in the same wing.
+Your reports were terrible, you know. I laughed so much.
+I used to reread your reports. I was sorry when they ended.
+Let me through.
+There's a wall behind me.
+Then move.
+You don't remember what it's like, outside. I've never seen it, but they tell me it's cold. Go home, go on.
+In the drawer there are my reports. All of them. In date order.
+:: cap6_w
+Wrap up.
+:: cap6_dopo
+The pen is still rolling, on the desk.
+:: cap6_dopo_v
+Excuse me, I feel a little dizzy. Is that normal, when you change your mind?
+Amalia worked at night, with the radio on. I found it written at the end of a line, between two slashes. “Sorry about the mess.”
+Who was she saying it to?
+To me, I think. There was nobody else.
+Out there, what time do they get up?
+It depends.
+It depends! And how do they manage?
+Go. I'll redo the diary.
+Wrap up, really.
+:: tor_fascicolo
+A filing cabinet up to the ceiling. On every drawer: NOLENTI. NOLENTI, A-AB. NOLENTI, AC-AD.
+The last one at the bottom is small, like a cutlery drawer. No label.
+I open it. Inside there's a single card.
+“LENTI Ivo. Sleep Security Div. Project: block on spontaneous awakening (CH-1). Sole author.”
+“Activated on the 8th. On the 9th the author requests the Veil for himself, with removal of the related memories. Granted.”
+There's the signature.
+90,417. CH-1. Sole author.
+:: tor_fascicolo2
+A single card, in the whole drawer. I read it again. And again.
+It doesn't change.
+
+:: tor_brace
+You took your time.
+Did you read it too?
+I didn't need to.
+Over my shoulder.
+From a bit closer than that.
+She looks at her hands. I look at them too. She has a cut on her thumb, the same one, in the same place.
+That morning. When I pressed enter.
+I told you no. Not loudly, because we were in the office.
+You should have said it loudly.
+Yeah. Now I know.
+“What should I do?”
+“I'm tired.”
+Say nothing.
+:: tor_b1
+See? Still asking.
+:: tor_b2
+No, you're not tired. It's the opposite.
+:: tor_b3
+There, that's new.
+:: tor_b4
+Do your knuckles hurt? No? Through there they will.
+You talked to the others. With me it's harder, I already know the answers.
+Hands up.
+It hurts.
+My back. My teeth. The light.
+VII
+The Waking
+There's a metal sheet, a hand's width from my face. A number, backwards.
+I try to move my fingers. My toes take longer.
+I'm cold.
