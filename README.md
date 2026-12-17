@@ -2,6 +2,8 @@
 
 A 2D pixel-art narrative RPG about the company that owns everyone's sleep. By Simone Pellegrini.
 
+**[Play it in the browser](https://simonpel.github.io/drean/)** (keyboard needed, about 80 MB to load)
+
 ![Title screen](media/titolo.png)
 
 Almost everyone on Earth lives asleep in a dream run by one company. You play Ivo Lenti, who enters dreams on its behalf and is trying to bring it down. Dodge attacks inside an eye, close your eyes to find hidden paths, and spare everyone if you want.
